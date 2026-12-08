@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MONOist 신사업 뉴스 | 2026.12.09</title><style>
+:root{
+  --navy:#102a43;
+  --blue:#1d4ed8;
+  --green:#047857;
+  --red:#b91c1c;
+  --orange:#b45309;
+  --gray:#64748b;
+  --bg:#f4f6f8;
+  --line:#e2e8f0;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg);
+  color:#1f2937;
+  font:14px/1.75 -apple-system,BlinkMacSystemFont,
+       "Segoe UI","Noto Sans KR",sans-serif;
+}
+.wrap{max-width:1100px;margin:auto;padding:0 18px}
+header{
+  background:linear-gradient(135deg,var(--navy),var(--blue));
+  color:#fff;
+  padding:36px 0;
+}
+header h1{font-size:29px;margin:5px 0}
+header p{margin:4px 0;color:#dbeafe}
+main{padding:22px 0 50px}
+.box,.card{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:22px;
+  margin:16px 0;
+}
+h2,h3{color:var(--navy)}
+.top{
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  align-items:flex-start;
+}
+.tag,.badge{
+  display:inline-block;
+  padding:4px 9px;
+  border-radius:18px;
+  font-size:12px;
+  font-weight:700;
+  margin:2px;
+}
+.tag{background:#eff6ff;color:var(--blue)}
+.missed{background:#fef3c7;color:#92400e}
+.high{background:#fef2f2;color:var(--red)}
+.medium{background:#fff7ed;color:var(--orange)}
+.low{background:#f1f5f9;color:#475569}
+.meta{color:var(--gray);font-size:13px}
+.summary{
+  background:#f8fafc;
+  padding:16px;
+  border-radius:9px;
+  margin:14px 0;
+}
+.summary p{margin:8px 0}
+.posco{
+  background:#ecfdf5;
+  border-left:4px solid var(--green);
+  padding:15px;
+  border-radius:8px;
+  margin:14px 0;
+}
+.link{
+  display:inline-block;
+  background:var(--navy);
+  color:#fff;
+  padding:8px 13px;
+  border-radius:7px;
+  text-decoration:none;
+  font-weight:700;
+}
+.insight,.rank{
+  padding:11px 0;
+  border-bottom:1px solid var(--line);
+}
+.none span{
+  display:inline-block;
+  background:#f1f5f9;
+  padding:5px 8px;
+  margin:3px;
+  border-radius:7px;
+  font-size:12px;
+}
+.filters{display:flex;flex-wrap:wrap;gap:7px;margin:15px 0}
+.filters button{
+  border:1px solid #cbd5e1;
+  background:#fff;
+  border-radius:8px;
+  padding:7px 12px;
+  cursor:pointer;
+}
+.filters button.active{
+  background:var(--navy);
+  color:#fff;
+  border-color:var(--navy);
+}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.stat{
+  background:rgba(255,255,255,.13);
+  padding:9px 14px;
+  border-radius:8px;
+}
+.stat strong{font-size:21px;display:block}
+@media(max-width:650px){
+  .top{display:block}
+  header h1{font-size:23px}
+  .box,.card{padding:16px}
+}
+
+/* Archive briefing layout */
+body{font-size:14px}main.wrap{padding-top:4px}
+h2{font-size:22px;line-height:1.45;margin:12px 0 16px}
+.summary p{margin:9px 0}.summary b{margin-right:6px}
+.top>div{min-width:0}.top>.badge{flex-shrink:0}
+dd{margin:0}dl{display:grid;grid-template-columns:140px 1fr;gap:9px;margin:18px 0}
+dt{font-weight:700;color:#334155}
+.link.secondary{background:#eff6ff;color:var(--blue)}
+.card-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}
+.scope{margin-top:22px;padding:16px 20px}
+.scope summary{font-weight:700;cursor:pointer;color:var(--navy)}
+.scope p{margin:9px 0}.scope-note{font-size:12px}
+.toolbar{padding:16px 0 2px}.filters{margin:10px 0}
+.filter-label{color:var(--gray);font-size:12px;width:65px;align-self:center}
+.search-row{display:flex;gap:8px;margin:10px 0;align-items:center}
+.search-row input{font:inherit;flex:1;min-width:0;border:1px solid #cbd5e1;border-radius:8px;padding:10px 12px;background:white}
+.search-row button{font:inherit;border:1px solid #cbd5e1;border-radius:8px;padding:10px 12px;background:#fff;cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #60a5fa;outline-offset:3px}
+[hidden]{display:none!important}
+#resultCount{margin:4px 0;color:var(--gray);font-size:13px}
+.empty{text-align:center;padding:28px;border:1px dashed #cbd5e1;background:white;border-radius:12px}
+.rank{display:flex;gap:12px;align-items:center;justify-content:space-between}
+.rank a{color:var(--navy);text-decoration:none}.rank a:hover{text-decoration:underline}
+footer{color:var(--gray);padding:18px 0;font-size:12px}footer a{color:var(--blue)}
+@media(max-width:650px){dl{display:block}dt{margin-top:10px}h2{font-size:20px}.rank{align-items:flex-start}.filter-label{width:100%}.top>.badge{margin-top:8px}.scope{padding:14px}.stats{gap:7px}.stat{flex:1;min-width:64px;padding:8px 11px}.filters button{padding:7px 10px}}
+@media print{header{background:#fff;color:#102a43;padding:15px 0}header p{color:#334155}.stat{border:1px solid #cbd5e1}.toolbar{display:none}.card{break-inside:avoid}body{background:#fff}.scope{display:none}}
+
+.card h2,.card dd,.rank a{overflow-wrap:anywhere}
+</style></head><body>
+<header><div class="wrap"><small>JAPAN NEW BUSINESS INTELLIGENCE</small><h1>MONOist 신사업 뉴스 브리핑</h1><p>2026.12.09 · 08:46 JST 기준</p><p>신규 9건 + 누락 보완 1건</p><div class="stats"><div class="stat"><strong data-stat="all">10</strong>전체 기사</div><div class="stat"><strong data-stat="High">2</strong>High</div><div class="stat"><strong data-stat="Medium">4</strong>Medium</div><div class="stat"><strong data-stat="Low">4</strong>Low</div></div></div></header>
+<main class="wrap"><section class="box"><h2>오늘의 핵심 시사점</h2><div class="insight"><b>① 암모니아 전소는 공정 성능을 입증했으나 상용 경제성은 미확인임</b><br>시험로의 수율·열효율 유지와 상용 규모 장기 운전은 별개임. 그룹 검토의 우선 질문은 청정 연료 조달가, NOx 및 전과정 배출임.</div><div class="insight"><b>② 설비도면의 개정 검증은 현장 AX의 단기 검토 과제임</b><br>도면 자동 작성과 개정 탐지는 별도 기능임. 고위험 설계 승인에 적용하기 전, 표본 도면에서 검수 공수와 누락률을 수작업과 비교해야 함.</div><div class="insight"><b>③ 상용차 배터리 수요는 차종·운행 조건별로 분리 필요</b><br>현대차의 일본 출하 일정과 ZF의 용량별 모사는 근거 수준이 다름. 일본 법인차 등록과 공개 셀 조달 자료 없이 소재 물량을 외삽하지 않아야 함.</div></section>
+<nav class="toolbar" aria-label="기사 필터"><div class="filters" data-group="priority"><span class="filter-label">우선순위</span><button type="button" data-value="" aria-pressed="true" class="active">전체</button><button type="button" data-value="High" aria-pressed="false" class="">High</button><button type="button" data-value="Medium" aria-pressed="false" class="">Medium</button><button type="button" data-value="Low" aria-pressed="false" class="">Low</button></div><div class="filters" data-group="coverage"><span class="filter-label">기사 구분</span><button type="button" data-value="" aria-pressed="true" class="active">전체</button><button type="button" data-value="신규" aria-pressed="false" class="">신규</button><button type="button" data-value="누락 보완" aria-pressed="false" class="">누락 보완</button></div><div class="filters" data-group="category"><span class="filter-label">분야</span><button type="button" data-value="" aria-pressed="true" class="active">전체</button><button type="button" data-value="이차전지" aria-pressed="false" class="">이차전지</button><button type="button" data-value="AI·로보틱스·AX" aria-pressed="false" class="">AI·로보틱스·AX</button><button type="button" data-value="GX·전력인프라" aria-pressed="false" class="">GX·전력인프라</button><button type="button" data-value="항공우주·방산·첨단기술" aria-pressed="false" class="">항공우주·방산·첨단기술</button></div><div class="search-row"><input id="query" type="search" aria-label="기업·기술·본문 검색" placeholder="기업명·기술 키워드·기사 본문 검색"><button id="reset" type="button">초기화</button></div><p id="resultCount" aria-live="polite">전체 10건 중 10건 표시</p></nav><p id="empty" class="empty" hidden>선택 조건에 해당하는 기사가 없음.</p>
+<article class="card" id="20261209-1" data-category="GX·전력인프라" data-coverage="신규" data-priority="High"><div class="top"><div><span class="tag">신규</span><span class="tag">GX·전력인프라</span><h2>NEDO·미쓰이화학 등, 나프타 분해 시험로에서 암모니아 100% 전소 확인</h2><div class="meta">실제 공개일: <time datetime="2026-12-08T13:30:00+09:00">2026-12-08 13:30 JST</time></div></div><span class="badge high">High</span></div>
+<div class="summary"><p><b>1.</b> NEDO와 미쓰이화학 등 4사는 나프타 분해 시험로 전체를 열량 기준 암모니아 100%로 운전했다고 발표했음. 9월 발표의 혼소율 85%에서 나머지 가열 지점의 연료도 전환한 결과임.</p><p><b>2.</b> 시험에서 에틸렌·프로필렌 수율은 기존 오프가스 방식과, 열효율은 기존 설비와 동등한 수준으로 확인했음. 수율과 열효율의 실증 결과이며 연료 조달부터 소비까지의 온실가스 감축량을 뜻하지 않음.</p><p><b>3.</b> 다음 단계는 장기 운전, 열 공급 안정성 및 질소산화물 배출 평가임. 상용 규모 적용 일정, 장기 실적 및 연료 단가는 확인되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>산업 고온 공정의 암모니아 연료 전환과 화염·열공급 제어</dd><dt>사업화 단계</dt><dd>분해 시험로 전소 실증, 장기 평가 및 상용 규모 적용 검토</dd><dt>관련 기업·고객·PoC</dt><dd>NEDO · 미쓰이화학 · 마루젠석유화학 · 도요엔지니어링 · 소지츠머시너리</dd></dl>
+<div class="posco"><b>POSCO그룹 관점 시사점</b><p>[분석] 제철소 공정 가열의 연료 전환을 비교할 때 열효율뿐 아니라 제품 품질, NOx, 연료 공급망을 함께 볼 근거임. 나프타 시험로의 성능을 철강 가열로나 제철 원료 환원에 그대로 적용할 수는 없음.</p></div>
+<p><b>Follow-up:</b> 장기 NOx와 보조설비 소비, 청정 암모니아 인도 원가와 전과정 배출을 기존 연료와 비교</p><div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/08/news041.html" target="_blank" rel="noopener noreferrer">원문 보기</a><a class="link secondary" href="https://www.nedo.go.jp/news/press/AA5_101983.html" target="_blank" rel="noopener noreferrer">공식 발표</a></div></article>
+<article class="card" id="20261209-2" data-category="AI·로보틱스·AX" data-coverage="신규" data-priority="High"><div class="top"><div><span class="tag">신규</span><span class="tag">AI·로보틱스·AX</span><h2>시스템인테그레이터, 의도하지 않은 PDF 도면 변경까지 찾는 SEKEY 검도 베타 공개</h2><div class="meta">실제 공개일: <time datetime="2026-12-08T15:00:00+09:00">2026-12-08 15:00 JST</time></div></div><span class="badge high">High</span></div>
+<div class="summary"><p><b>1.</b> 시스템인테그레이터는 SEKEY 리뷰에 CAD에서 내보낸 신·구 PDF 도면의 차이를 찾는 기능을 추가했음. 12월 8일 베타 제공과 무상 평가 도입 문의 접수를 시작했음.</p><p><b>2.</b> 선·문자·치수·부품표의 추가·수정·삭제를 목록과 도면에서 확인하며 위치만 이동한 요소는 따로 표시함. 비교 처리는 이용 기업의 서버 안에서 이루어져 도면을 외부로 보낼 필요가 없다고 설명했음.</p><p><b>3.</b> 정확한 변경인지 여부는 설계자가 판단하며 자동 승인 기능은 아님. DXF·DWG 대응은 향후 계획이고 검출률과 실제 고객의 검토시간 절감 수치는 미공개임.</p></div>
+<dl><dt>핵심 기술</dt><dd>PDF 벡터·텍스트·부품표 비교 및 기업 서버 내 처리</dd><dt>사업화 단계</dt><dd>베타 제공, 무상 평가 도입 접수</dd><dt>관련 기업·고객·PoC</dt><dd>시스템인테그레이터 · SEKEY 리뷰 · SEKEY 나비, 실명 고객 미공개</dd></dl>
+<div class="posco"><b>POSCO그룹 관점 시사점</b><p>[분석] 어제 브리핑의 진베이 기능이 도면 작성이라면 이번 사례는 개정 검증임. 설비 변경 승인에 바로 적용하기보다 비식별 도면으로 누락과 오경보를 비교하고 사람 승인 절차를 유지할 필요가 있음.</p></div>
+<p><b>Follow-up:</b> 대표 PDF 개정 쌍을 이용해 미지적 변경의 재현율, 불필요 경보, 검토시간과 형상 제약을 측정</p><div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/08/news060.html" target="_blank" rel="noopener noreferrer">원문 보기</a></div></article>
+<article class="card" id="20261209-3" data-category="AI·로보틱스·AX" data-coverage="신규" data-priority="Medium"><div class="top"><div><span class="tag">신규</span><span class="tag">AI·로보틱스·AX</span><h2>다이헨, 대형 반도체 패널 운반을 로봇 단품에서 통합 시스템으로 확대</h2><div class="meta">실제 공개일: <time datetime="2026-12-08T16:30:00+09:00">2026-12-08 16:30 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> 다이헨은 선단 패키지용 장비 전면 이송 모듈(EFEM) PLT 시리즈를 발표했음. 12월 9일 수주 개시 일정과 사양별 희망가격 3000만~5000만 엔(세전)을 제시했음.</p><p><b>2.</b> 대형 패널을 카세트에서 꺼내 공정장비로 옮기는 흐름을 기존 진동 억제 로봇과 전용 외함으로 통합함. 고객 장비별 옵션을 붙이는 구조로 기판 대형화에 따른 저진동 운반과 청정도 관리에 대응함.</p><p><b>3.</b> 연간 50식은 판매 목표이며 공개 수주 잔고나 판매 실적이 아님. 실명 고객과 생산 현장의 파손률 개선 수치는 확인되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>대형 패널 저진동 이송 로봇 · 장비 전면 모듈 · 청정도 관리</dd><dt>사업화 단계</dt><dd>제품 시장 투입·수주 개시 일정 공개</dd><dt>관련 기업·고객·PoC</dt><dd>다이헨 · SPR-AD020BPN · 패키징 장비 제조사(대상), 고객 미공개</dd></dl>
+<div class="posco"><b>POSCO그룹 관점 시사점</b><p>[분석] 로봇 부품보다 관리 가능한 공정 단위를 판매하는 사례임. 철강·전지소재 설비에 기술을 바로 옮기기보다는 모듈 단위 유지보수와 이송 불량 관리 방식을 비교할 사안임.</p></div>
+<p><b>Follow-up:</b> 양산라인 설치 여부, 패널 파손률, 공정장비 연동 범위, 모듈 유지가격 확인</p><div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/08/news065.html" target="_blank" rel="noopener noreferrer">원문 보기</a></div></article>
+<article class="card" id="20261209-4" data-category="항공우주·방산·첨단기술" data-coverage="신규" data-priority="Medium"><div class="top"><div><span class="tag">신규</span><span class="tag">항공우주·방산·첨단기술</span><h2>AGC, 반도체 장비용 PFA 불소 원료의 재활용 함량 제3자 검증 완료</h2><div class="meta">실제 공개일: <time datetime="2026-12-08T14:30:00+09:00">2026-12-08 14:30 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> AGC는 PFA 제품 Fluon PFA에 사용하는 불소 원료에 대해 UL 2809 절차에 따른 제3자 검증을 마쳤다고 발표했음. 검증은 재활용 원료 함량 주장에 관한 것이며 확인일은 11월 24일임.</p><p><b>2.</b> 회사는 공장 폐기물의 불소를 회수하고 산업 폐기물에서 재자원화한 인공 형석도 조달하고 있음. 이는 천연 형석 사용량을 줄이고 공급선을 보완하는 접근임.</p><p><b>3.</b> 제3자 검증은 원료 사용 및 크레딧 관리의 타당성 확인임. 개별 제조 로트의 물리적 함량이나 탄소배출 감축 효과로 확대 해석할 수 없으며, 고객별 구매량도 확인되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>폐기물 유래 불소 회수 · 인공 형석 · 재활용 함량 클레임 제3자 검증</dd><dt>사업화 단계</dt><dd>기존 소재의 원료 순환 및 검증 완료, 수요처별 도입 현황 미공개</dd><dt>관련 기업·고객·PoC</dt><dd>AGC · UL Solutions · 반도체 장비 소재 수요처(용도)</dd></dl>
+<div class="posco"><b>POSCO그룹 관점 시사점</b><p>[분석] 그룹 순환소재에서도 공급망 추적과 재활용 함량 증빙이 판매 사양이 될 수 있음을 보여줌. 불소수지 검증 방식을 전지재에 그대로 전용할 수는 없어 고객별 증빙 단위를 먼저 확인해야 함.</p></div>
+<p><b>Follow-up:</b> 검증 적용 품목·회계 경계·기간 및 고객 조달규정에서의 활용 여부 확인</p><div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/08/news059.html" target="_blank" rel="noopener noreferrer">원문 보기</a><a class="link secondary" href="https://www.agc.com/news/detail/1212853_2148.html" target="_blank" rel="noopener noreferrer">공식 발표</a></div></article>
+<article class="card" id="20261209-5" data-category="항공우주·방산·첨단기술" data-coverage="신규" data-priority="Medium"><div class="top"><div><span class="tag">신규</span><span class="tag">항공우주·방산·첨단기술</span><h2>미쓰비시전기, 반도체 장비용 자기부상 액추에이터의 나노미터급 정지 정밀도 확인</h2><div class="meta">실제 공개일: <time datetime="2026-12-08T14:00:00+09:00">2026-12-08 14:00 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> 미쓰비시전기는 반도체 제조·검사장비용 6자유도 자기부상 액추에이터 개발을 발표했음. 사내 평가에서 X축 ±1nm, Y축 ±2nm, Z축 ±4nm 이하의 정지 정밀도를 확인했음.</p><p><b>2.</b> 기계 가이드에 의한 마찰·마모를 줄이는 비접촉 방식이며 위치와 자세를 한 스테이지에서 제어함. 긴 이동과 정렬을 별도 스테이지로 나누던 구성을 단순화하려는 방향임.</p><p><b>3.</b> 2030년 장비 고객 제공은 회사 목표이며 현 단계는 요소 기술 연구임. 양산 장비의 택트타임, 실제 부하에서의 장기 반복 성능, 채택 고객은 확인되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>자기부상 비접촉 구동 · 6자유도 정밀 위치 제어</dd><dt>사업화 단계</dt><dd>사내 정지 정밀도 검증, 2030년 고객 제공 목표</dd><dt>관련 기업·고객·PoC</dt><dd>미쓰비시전기 · SEMICON Japan 2026, 채택 장비사 미공개</dd></dl>
+<div class="posco"><b>POSCO그룹 관점 시사점</b><p>[분석] 반도체 장비의 정밀도 개선 사례이며 철강 현장에 필요한 정밀도와는 차이가 큼. 장비사 모터·자성 부품의 수요가 검증되기 전에는 소재 매출 가능성을 유보하는 것이 타당함.</p></div>
+<p><b>Follow-up:</b> 고객사 장비 평가, 부하별 정지·반복 정밀도, 처리량과 유지보수 조건 추적</p><div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/08/news061.html" target="_blank" rel="noopener noreferrer">원문 보기</a></div></article>
+<article class="card" id="20261209-6" data-category="이차전지" data-coverage="신규" data-priority="Medium"><div class="top"><div><span class="tag">신규</span><span class="tag">이차전지</span><h2>현대차, 84kWh 배터리 탑재 스타리아 EV 일본 출시…법인·지자체 수요 겨냥</h2><div class="meta">실제 공개일: <time datetime="2026-12-09T06:30:00+09:00">2026-12-09 06:30 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> 현대차 일본법인은 대형 미니밴 스타리아 EV의 일본 출시를 발표했음. 3인승 화물 밴과 7·9인승 모델의 일본 출하는 2027년 봄부터 순차 개시 예정임.</p><p><b>2.</b> 84kWh 구동 배터리를 탑재하며 WLTC 공표 주행거리는 밴 560km, 승용 등록 모델 525km임. 400V와 800V 충전 대응을 제시했으나 공표 거리는 법인 운행의 실측치가 아님.</p><p><b>3.</b> 법인과 지자체가 주 수요처이며 회사는 밴 비중을 60%로 예상함. 예상 판매 비중은 실적이 아니고 판매 목표 대수, 이 기사 기준 셀 공급사와 소재 조성은 미공개임.</p></div>
+<dl><dt>핵심 기술</dt><dd>상용 밴용 84kWh 배터리 팩 · 400V/800V 충전</dd><dt>사업화 단계</dt><dd>일본 출시 발표, 2027년 봄 출하 예정</dd><dt>관련 기업·고객·PoC</dt><dd>Hyundai Mobility Japan · 법인·지자체(예상 수요처), 고객 계약 미공개</dd></dl>
+<div class="posco"><b>POSCO그룹 관점 시사점</b><p>[분석] 일본의 법인 상용 EV 팩 수요를 추적하는 자료임. 판매 대수와 운행·충전 기록이 없으므로 양극재 소재 수요와 직접 연결하거나 조성을 추정하지 않는 것이 타당함.</p></div>
+<p><b>Follow-up:</b> 등록·출하 대수, 법인 차량 운행거리·충전 가동률, 공개 셀 조달 정보 추적</p><div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/09/news051.html" target="_blank" rel="noopener noreferrer">원문 보기</a></div></article>
+<article class="card" id="20261209-7" data-category="이차전지" data-coverage="신규" data-priority="Low"><div class="top"><div><span class="tag">신규</span><span class="tag">이차전지</span><h2>ZF, 일본 상용차 전동화 전략에 SiC 기반 하이브리드 구동 모듈 제시</h2><div class="meta">실제 공개일: <time datetime="2026-12-09T07:30:00+09:00">2026-12-09 07:30 JST</time></div></div><span class="badge low">Low</span></div>
+<div class="summary"><p><b>1.</b> ZF는 일본에서 상용차의 자동화·전동화 계획을 발표했음. 장거리 운송용 TraXon Hybrid는 변속기, 전기모터, SiC 인버터와 제어 소프트웨어를 결합함.</p><p><b>2.</b> 중간 충전이 있는 유럽 운행 모사를 전제로 100kWh·220kWh 배터리 조건에서 이산화탄소를 각각 28%·47% 줄이는 결과를 제시했음. 제조사 시뮬레이션이며 일본 실차 운전값이나 전과정 감축률은 아님.</p><p><b>3.</b> 별도 기존 제품인 TraXon 2의 히노 버스 채택과 신형 하이브리드의 채택을 혼동하면 안 됨. 일본 내 하이브리드 차량 공급 일정과 배터리 조달처는 기사에서 확인되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>상용 HEV·PHEV 변속기 모듈 · SiC 인버터 · 운행 조건별 배터리 설정</dd><dt>사업화 단계</dt><dd>일본 전략 및 제품 구성 공개, 신형 모듈 채택 미확인</dd><dt>관련 기업·고객·PoC</dt><dd>ZF Japan · 히노자동차(TraXon 2에 한함)</dd></dl>
+<div class="posco"><b>POSCO그룹 관점 시사점</b><p>[분석] 대형 상용차의 전지 용량이 충전 여건과 운행 경로에 따라 달라질 수 있음을 보여주는 가설임. 국내 채택과 운행 자료 없이는 전지 물량 또는 소재 계약으로 해석할 수 없음.</p></div>
+<p><b>Follow-up:</b> 일본 실증 노선, 운행 데이터, 완성차 SOP와 배터리 공급사 공개 여부 확인</p><div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/09/news040.html" target="_blank" rel="noopener noreferrer">원문 보기</a></div></article>
+<article class="card" id="20261209-8" data-category="항공우주·방산·첨단기술" data-coverage="신규" data-priority="Low"><div class="top"><div><span class="tag">신규</span><span class="tag">항공우주·방산·첨단기술</span><h2>와세다대, AR 콘택트렌즈용 초단초점 메타렌즈 광학 원리 검증</h2><div class="meta">실제 공개일: <time datetime="2026-12-09T06:00:00+09:00">2026-12-09 06:00 JST</time></div></div><span class="badge low">Low</span></div>
+<div class="summary"><p><b>1.</b> 와세다대 연구팀은 눈 표면에 가까운 영상을 멀리서 오는 빛처럼 전달하는 광학 방식을 제안했음. 1mm각 메타렌즈의 초점거리를 실측한 결과 104.5μm였음.</p><p><b>2.</b> 연구진은 사람 눈 대신 스마트폰 카메라를 사용해 렌즈에서 0.1mm 떨어진 미세 패턴을 촬영했음. 실험은 단색광으로 진행됐으며 콘택트렌즈에 탑재해 착용한 시험이 아님.</p><p><b>3.</b> 논문이 공개됐고 관련 특허는 출원 상태임. 박형·유연 기판, 컬러 표시, 구동부 통합 및 안전성 검증은 후속 과제로 남았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>메타표면 나노구조 · 무한원 결상 · 초단거리 광학</dd><dt>사업화 단계</dt><dd>학술 원리 검증·특허 출원, 착용과 상용화 미실증</dd><dt>관련 기업·고객·PoC</dt><dd>와세다대 · npj Nanophotonics, 기업 고객 미공개</dd></dl>
+<div class="posco"><b>POSCO그룹 관점 시사점</b><p>[분석] 직접 사업 접점은 낮으며 광학 소자 공급망 관찰 대상임. 고객 실증과 생산 수율이 나오기 전에는 소재 수요를 가늠하기 어려움.</p></div>
+<p><b>Follow-up:</b> 유연기판 공정, 컬러·시야각 검증, 기업 공동개발 여부 확인</p><div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/09/news019.html" target="_blank" rel="noopener noreferrer">원문 보기</a></div></article>
+<article class="card" id="20261209-9" data-category="항공우주·방산·첨단기술" data-coverage="신규" data-priority="Low"><div class="top"><div><span class="tag">신규</span><span class="tag">항공우주·방산·첨단기술</span><h2>야노경제연구소, 일본 CAD·EDA 시장 2026년도 2593.58억 엔 전망</h2><div class="meta">실제 공개일: <time datetime="2026-12-08T13:00:00+09:00">2026-12-08 13:00 JST</time></div></div><span class="badge low">Low</span></div>
+<div class="summary"><p><b>1.</b> 야노경제연구소는 2025년도 일본 CAD·EDA 시장을 2449.5억 엔, 전년 대비 6.2% 증가로 집계했음. 기계 CAD·EDA·플랜트 CAD를 포함한 시스템업체 출하금액 기준임.</p><p><b>2.</b> 2026년도는 2593.58억 엔으로 전년 대비 5.9% 증가를 전망했음. 연구소는 미세공정, AI 서버 투자 및 칩렛 설계에 따른 설계·검증 복잡성이 EDA 성장을 이끈다고 설명했음.</p><p><b>3.</b> 출하액에는 서비스·보수가 포함되며 하드웨어는 제외됨. AI 적용에 관해 데이터 정비와 인간 검토가 필요하다는 조사기관의 판단이며 특정 고객의 절감 실적은 아님.</p></div>
+<dl><dt>핵심 기술</dt><dd>반도체 설계 자동화·검증 EDA · 설계 AI와 데이터 정비</dd><dt>사업화 단계</dt><dd>상용시장 조사, 2026년도 수치는 전망</dd><dt>관련 기업·고객·PoC</dt><dd>야노경제연구소 · 일본 CAD·EDA 공급사(시장 조사)</dd></dl>
+<div class="posco"><b>POSCO그룹 관점 시사점</b><p>[분석] 반도체 생태계의 참고 지표이며 EDA 성장률을 그룹 전산화의 수익률로 해석할 수 없음. 설계 AI는 대상 공정의 데이터 정비와 검증 비용을 별도로 평가해야 함.</p></div>
+<p><b>Follow-up:</b> 실적 확정치에서 EDA 증가율 및 서비스 포함 여부를 비교하고 가격·물량 효과 분리</p><div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/08/news016.html" target="_blank" rel="noopener noreferrer">원문 보기</a></div></article>
+<article class="card" id="20261209-10" data-category="AI·로보틱스·AX" data-coverage="누락 보완" data-priority="Low"><div class="top"><div><span class="tag missed">누락 보완</span><span class="tag">AI·로보틱스·AX</span><h2>로크웰, 제어와 데이터 처리를 묶은 산업 엣지 하드웨어 공개</h2><div class="meta">실제 공개일: <time datetime="2026-12-08T07:30:00+09:00">2026-12-08 07:30 JST</time></div></div><span class="badge low">Low</span></div>
+<div class="summary"><p><b>1.</b> 로크웰은 미국 Automation Fair 2026에서 제어와 데이터 처리용 하드웨어를 소개했음. 11월 발표한 LogixEdge 컨트롤러는 산업용 PC 위에 제어와 컨테이너 기반 애플리케이션을 함께 실행하는 구성임.</p><p><b>2.</b> 10월 출시한 CompactLogix 5390과 11월 출시한 모듈형 HMI PanelView Pro를 별도로 제시했음. 화면과 연산부를 분리한 HMI는 고장 시 부분 교체를 지원하는 방식임.</p><p><b>3.</b> 이는 기존 브리핑의 FactoryTalk Conductor AI 에이전트 소프트웨어와 구분되는 하드웨어 보완 기사임. 일본 제공 일정과 고객 현장의 운영비 절감치는 별도로 확인되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>소프트웨어 정의 자동화 · 산업용 PC의 로컬 애플리케이션 · 모듈 HMI</dd><dt>사업화 단계</dt><dd>일부 장치 출시, 신규 엣지 제품 발표·전시</dd><dt>관련 기업·고객·PoC</dt><dd>Rockwell Automation · Automation Fair 2026, 일본 고객 미공개</dd></dl>
+<div class="posco"><b>POSCO그룹 관점 시사점</b><p>[분석] 설비 제어와 분석 앱을 한 플랫폼에서 운영하는 대안 사례임. 현장 단독 운전과 교체 용이성을 우선하며 비용 절감은 가동 사례를 근거로 평가할 필요가 있음.</p></div>
+<p><b>Follow-up:</b> 일본 상용 공급 일정, 기존 제어기와의 호환, 모듈비 및 유지관리 계약 확인</p><div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/08/news038.html" target="_blank" rel="noopener noreferrer">원문 보기</a></div></article>
+<section class="box"><h2>우선순위 종합</h2><div class="rank"><div><a href="#20261209-1"><b>1. NEDO·미쓰이화학 등, 나프타 분해 시험로에서 암모니아 100% 전소 확인</b></a><br><span class="meta">전소와 제품 수율 유지가 확인됐으나 전과정 배출·상용 원가는 미검증임.</span></div><span class="badge high">High</span></div><div class="rank"><div><a href="#20261209-2"><b>2. 시스템인테그레이터, 의도하지 않은 PDF 도면 변경까지 찾는 SEKEY 검도 베타 공개</b></a><br><span class="meta">기존 설비도면으로 위험을 낮춘 단기 검증이 가능함.</span></div><span class="badge high">High</span></div><div class="rank"><div><a href="#20261209-3"><b>3. 다이헨, 대형 반도체 패널 운반을 로봇 단품에서 통합 시스템으로 확대</b></a><br><span class="meta">대형 패널 이송의 시스템화 동향에 주목함.</span></div><span class="badge medium">Medium</span></div><div class="rank"><div><a href="#20261209-4"><b>4. AGC, 반도체 장비용 PFA 불소 원료의 재활용 함량 제3자 검증 완료</b></a><br><span class="meta">순환원료 함량 증빙을 고객 조달에 연결하는 사례임.</span></div><span class="badge medium">Medium</span></div><div class="rank"><div><a href="#20261209-5"><b>5. 미쓰비시전기, 반도체 장비용 자기부상 액추에이터의 나노미터급 정지 정밀도 확인</b></a><br><span class="meta">나노 정지 정밀도는 사내 시험이나 장비 요구 수준을 보여줌.</span></div><span class="badge medium">Medium</span></div><div class="rank"><div><a href="#20261209-6"><b>6. 현대차, 84kWh 배터리 탑재 스타리아 EV 일본 출시…법인·지자체 수요 겨냥</b></a><br><span class="meta">일본 상용 EV의 구체적 사양과 출하 일정 제시가 확인됐음.</span></div><span class="badge medium">Medium</span></div><div class="rank"><div><a href="#20261209-7"><b>7. ZF, 일본 상용차 전동화 전략에 SiC 기반 하이브리드 구동 모듈 제시</b></a><br><span class="meta">일본 실차·조달 결과가 없는 조건부 시뮬레이션임.</span></div><span class="badge low">Low</span></div><div class="rank"><div><a href="#20261209-8"><b>8. 와세다대, AR 콘택트렌즈용 초단초점 메타렌즈 광학 원리 검증</b></a><br><span class="meta">착용 제품이 아닌 초기 광학 실증임.</span></div><span class="badge low">Low</span></div><div class="rank"><div><a href="#20261209-9"><b>9. 야노경제연구소, 일본 CAD·EDA 시장 2026년도 2593.58억 엔 전망</b></a><br><span class="meta">EDA 업황의 참고 지표이며 직접 수주와 연결되지 않음.</span></div><span class="badge low">Low</span></div><div class="rank"><div><a href="#20261209-10"><b>10. 로크웰, 제어와 데이터 처리를 묶은 산업 엣지 하드웨어 공개</b></a><br><span class="meta">하드웨어 상용 사례로 보되 그룹 적용 시 성과는 미확인임.</span></div><span class="badge low">Low</span></div><p class="meta">High는 검토 순서이며 투자 추천이 아님. 시험 성능, 상용 실적, 회사 목표를 구분했음.</p></section>
+<section class="box none"><h2>조사 범위 내 신규 기사 미확인 분야</h2><p><span>이차전지: 상용차 수요 기사 외 셀·축전지·전고체·LFP·LMR·NCM·양음극재·전해질·분리막·전지 제조장치·재활용 신규 미확인</span></p><p><span>AI·로보틱스: 휴머노이드·모바일 매니퓰레이터·머신비전 관련 새 상용화·실증 미확인</span></p><p><span>GX: CCUS·수소 생산·저장·SAF·e-Fuel·페로브스카이트·전력망·ESS 신규 미확인</span></p><p><span>첨단기술: 항공우주·방산소재·핵융합·양자 신규 미확인</span></p><p><span>일본 딥테크 스타트업: 별도 투자·신규 PoC 기사 미확인</span></p><p class="meta">기사 미확인은 해당 산업에 신규 활동이 없다는 뜻이 아님.</p></section>
+<details class="box scope"><summary>조사 범위·출처 확인 기준</summary><p>2026-12-08 08:38 JST 이후 ~ 2026-12-09 08:46 JST. 12월 8일자 실제 검색 종료 이후의 공개 기사 9건을 수록했음. 종료 이전 공개된 로크웰 하드웨어 기사 1건은 기존 에이전트 소프트웨어 기사와 내용이 달라 누락 보완했음.</p><p>MONOist <a href="https://monoist.itmedia.co.jp/">홈페이지</a>와 <a href="https://monoist.itmedia.co.jp/mn/subtop/archive/">12월 기사 목록</a>, 분야별 웹 검색, 기사 원문을 대조했음. 최근 아카이브의 URL·제목과 비교하고 편집후기, 일반 해설 및 범위 외·중복 기사를 제외했음. 암모니아 전소와 PFA 검증은 기관·기업 발표를 교차 확인했음.</p><p class="meta">모든 공개 시각은 일본 시간이며, 기업 발표일과 기사 공개일은 구분했음. 포스코그룹 시사점은 공개자료에 근거한 분석임.</p></details>
+<footer><a href="../index.html">← 뉴스 아카이브</a> · 공개일과 발표일을 구분해 작성했음.</footer></main>
+<script id="report-data" type="application/json">{"report_date":"2026-12-09","generated_at":"2026-12-09T08:47:55+09:00","search_window":{"start":"2026-12-08T08:38:38+09:00","end":"2026-12-09T08:46:11+09:00","timezone":"Asia/Tokyo","note":"12월 8일자 실제 검색 종료 이후의 공개 기사 9건을 수록했음. 종료 이전 공개된 로크웰 하드웨어 기사 1건은 기존 에이전트 소프트웨어 기사와 내용이 달라 누락 보완했음."},"articles":[{"id":"20261209-1","category":"GX·전력인프라","coverage":"신규","title":"NEDO·미쓰이화학 등, 나프타 분해 시험로에서 암모니아 100% 전소 확인","published_at":"2026-12-08T13:30:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/08/news041.html","summary":["NEDO와 미쓰이화학 등 4사는 나프타 분해 시험로 전체를 열량 기준 암모니아 100%로 운전했다고 발표했음. 9월 발표의 혼소율 85%에서 나머지 가열 지점의 연료도 전환한 결과임.","시험에서 에틸렌·프로필렌 수율은 기존 오프가스 방식과, 열효율은 기존 설비와 동등한 수준으로 확인했음. 수율과 열효율의 실증 결과이며 연료 조달부터 소비까지의 온실가스 감축량을 뜻하지 않음.","다음 단계는 장기 운전, 열 공급 안정성 및 질소산화물 배출 평가임. 상용 규모 적용 일정, 장기 실적 및 연료 단가는 확인되지 않았음."],"core_technology":"산업 고온 공정의 암모니아 연료 전환과 화염·열공급 제어","commercialization_stage":"분해 시험로 전소 실증, 장기 평가 및 상용 규모 적용 검토","related_entities":"NEDO · 미쓰이화학 · 마루젠석유화학 · 도요엔지니어링 · 소지츠머시너리","posco_implications":"제철소 공정 가열의 연료 전환을 비교할 때 열효율뿐 아니라 제품 품질, NOx, 연료 공급망을 함께 볼 근거임. 나프타 시험로의 성능을 철강 가열로나 제철 원료 환원에 그대로 적용할 수는 없음.","priority":"High","follow_up":"장기 NOx와 보조설비 소비, 청정 암모니아 인도 원가와 전과정 배출을 기존 연료와 비교","supporting_url":"https://www.nedo.go.jp/news/press/AA5_101983.html"},{"id":"20261209-2","category":"AI·로보틱스·AX","coverage":"신규","title":"시스템인테그레이터, 의도하지 않은 PDF 도면 변경까지 찾는 SEKEY 검도 베타 공개","published_at":"2026-12-08T15:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/08/news060.html","summary":["시스템인테그레이터는 SEKEY 리뷰에 CAD에서 내보낸 신·구 PDF 도면의 차이를 찾는 기능을 추가했음. 12월 8일 베타 제공과 무상 평가 도입 문의 접수를 시작했음.","선·문자·치수·부품표의 추가·수정·삭제를 목록과 도면에서 확인하며 위치만 이동한 요소는 따로 표시함. 비교 처리는 이용 기업의 서버 안에서 이루어져 도면을 외부로 보낼 필요가 없다고 설명했음.","정확한 변경인지 여부는 설계자가 판단하며 자동 승인 기능은 아님. DXF·DWG 대응은 향후 계획이고 검출률과 실제 고객의 검토시간 절감 수치는 미공개임."],"core_technology":"PDF 벡터·텍스트·부품표 비교 및 기업 서버 내 처리","commercialization_stage":"베타 제공, 무상 평가 도입 접수","related_entities":"시스템인테그레이터 · SEKEY 리뷰 · SEKEY 나비, 실명 고객 미공개","posco_implications":"어제 브리핑의 진베이 기능이 도면 작성이라면 이번 사례는 개정 검증임. 설비 변경 승인에 바로 적용하기보다 비식별 도면으로 누락과 오경보를 비교하고 사람 승인 절차를 유지할 필요가 있음.","priority":"High","follow_up":"대표 PDF 개정 쌍을 이용해 미지적 변경의 재현율, 불필요 경보, 검토시간과 형상 제약을 측정"},{"id":"20261209-3","category":"AI·로보틱스·AX","coverage":"신규","title":"다이헨, 대형 반도체 패널 운반을 로봇 단품에서 통합 시스템으로 확대","published_at":"2026-12-08T16:30:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/08/news065.html","summary":["다이헨은 선단 패키지용 장비 전면 이송 모듈(EFEM) PLT 시리즈를 발표했음. 12월 9일 수주 개시 일정과 사양별 희망가격 3000만~5000만 엔(세전)을 제시했음.","대형 패널을 카세트에서 꺼내 공정장비로 옮기는 흐름을 기존 진동 억제 로봇과 전용 외함으로 통합함. 고객 장비별 옵션을 붙이는 구조로 기판 대형화에 따른 저진동 운반과 청정도 관리에 대응함.","연간 50식은 판매 목표이며 공개 수주 잔고나 판매 실적이 아님. 실명 고객과 생산 현장의 파손률 개선 수치는 확인되지 않았음."],"core_technology":"대형 패널 저진동 이송 로봇 · 장비 전면 모듈 · 청정도 관리","commercialization_stage":"제품 시장 투입·수주 개시 일정 공개","related_entities":"다이헨 · SPR-AD020BPN · 패키징 장비 제조사(대상), 고객 미공개","posco_implications":"로봇 부품보다 관리 가능한 공정 단위를 판매하는 사례임. 철강·전지소재 설비에 기술을 바로 옮기기보다는 모듈 단위 유지보수와 이송 불량 관리 방식을 비교할 사안임.","priority":"Medium","follow_up":"양산라인 설치 여부, 패널 파손률, 공정장비 연동 범위, 모듈 유지가격 확인"},{"id":"20261209-4","category":"항공우주·방산·첨단기술","coverage":"신규","title":"AGC, 반도체 장비용 PFA 불소 원료의 재활용 함량 제3자 검증 완료","published_at":"2026-12-08T14:30:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/08/news059.html","summary":["AGC는 PFA 제품 Fluon PFA에 사용하는 불소 원료에 대해 UL 2809 절차에 따른 제3자 검증을 마쳤다고 발표했음. 검증은 재활용 원료 함량 주장에 관한 것이며 확인일은 11월 24일임.","회사는 공장 폐기물의 불소를 회수하고 산업 폐기물에서 재자원화한 인공 형석도 조달하고 있음. 이는 천연 형석 사용량을 줄이고 공급선을 보완하는 접근임.","제3자 검증은 원료 사용 및 크레딧 관리의 타당성 확인임. 개별 제조 로트의 물리적 함량이나 탄소배출 감축 효과로 확대 해석할 수 없으며, 고객별 구매량도 확인되지 않았음."],"core_technology":"폐기물 유래 불소 회수 · 인공 형석 · 재활용 함량 클레임 제3자 검증","commercialization_stage":"기존 소재의 원료 순환 및 검증 완료, 수요처별 도입 현황 미공개","related_entities":"AGC · UL Solutions · 반도체 장비 소재 수요처(용도)","posco_implications":"그룹 순환소재에서도 공급망 추적과 재활용 함량 증빙이 판매 사양이 될 수 있음을 보여줌. 불소수지 검증 방식을 전지재에 그대로 전용할 수는 없어 고객별 증빙 단위를 먼저 확인해야 함.","priority":"Medium","follow_up":"검증 적용 품목·회계 경계·기간 및 고객 조달규정에서의 활용 여부 확인","supporting_url":"https://www.agc.com/news/detail/1212853_2148.html"},{"id":"20261209-5","category":"항공우주·방산·첨단기술","coverage":"신규","title":"미쓰비시전기, 반도체 장비용 자기부상 액추에이터의 나노미터급 정지 정밀도 확인","published_at":"2026-12-08T14:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/08/news061.html","summary":["미쓰비시전기는 반도체 제조·검사장비용 6자유도 자기부상 액추에이터 개발을 발표했음. 사내 평가에서 X축 ±1nm, Y축 ±2nm, Z축 ±4nm 이하의 정지 정밀도를 확인했음.","기계 가이드에 의한 마찰·마모를 줄이는 비접촉 방식이며 위치와 자세를 한 스테이지에서 제어함. 긴 이동과 정렬을 별도 스테이지로 나누던 구성을 단순화하려는 방향임.","2030년 장비 고객 제공은 회사 목표이며 현 단계는 요소 기술 연구임. 양산 장비의 택트타임, 실제 부하에서의 장기 반복 성능, 채택 고객은 확인되지 않았음."],"core_technology":"자기부상 비접촉 구동 · 6자유도 정밀 위치 제어","commercialization_stage":"사내 정지 정밀도 검증, 2030년 고객 제공 목표","related_entities":"미쓰비시전기 · SEMICON Japan 2026, 채택 장비사 미공개","posco_implications":"반도체 장비의 정밀도 개선 사례이며 철강 현장에 필요한 정밀도와는 차이가 큼. 장비사 모터·자성 부품의 수요가 검증되기 전에는 소재 매출 가능성을 유보하는 것이 타당함.","priority":"Medium","follow_up":"고객사 장비 평가, 부하별 정지·반복 정밀도, 처리량과 유지보수 조건 추적"},{"id":"20261209-6","category":"이차전지","coverage":"신규","title":"현대차, 84kWh 배터리 탑재 스타리아 EV 일본 출시…법인·지자체 수요 겨냥","published_at":"2026-12-09T06:30:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/09/news051.html","summary":["현대차 일본법인은 대형 미니밴 스타리아 EV의 일본 출시를 발표했음. 3인승 화물 밴과 7·9인승 모델의 일본 출하는 2027년 봄부터 순차 개시 예정임.","84kWh 구동 배터리를 탑재하며 WLTC 공표 주행거리는 밴 560km, 승용 등록 모델 525km임. 400V와 800V 충전 대응을 제시했으나 공표 거리는 법인 운행의 실측치가 아님.","법인과 지자체가 주 수요처이며 회사는 밴 비중을 60%로 예상함. 예상 판매 비중은 실적이 아니고 판매 목표 대수, 이 기사 기준 셀 공급사와 소재 조성은 미공개임."],"core_technology":"상용 밴용 84kWh 배터리 팩 · 400V/800V 충전","commercialization_stage":"일본 출시 발표, 2027년 봄 출하 예정","related_entities":"Hyundai Mobility Japan · 법인·지자체(예상 수요처), 고객 계약 미공개","posco_implications":"일본의 법인 상용 EV 팩 수요를 추적하는 자료임. 판매 대수와 운행·충전 기록이 없으므로 양극재 소재 수요와 직접 연결하거나 조성을 추정하지 않는 것이 타당함.","priority":"Medium","follow_up":"등록·출하 대수, 법인 차량 운행거리·충전 가동률, 공개 셀 조달 정보 추적"},{"id":"20261209-7","category":"이차전지","coverage":"신규","title":"ZF, 일본 상용차 전동화 전략에 SiC 기반 하이브리드 구동 모듈 제시","published_at":"2026-12-09T07:30:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/09/news040.html","summary":["ZF는 일본에서 상용차의 자동화·전동화 계획을 발표했음. 장거리 운송용 TraXon Hybrid는 변속기, 전기모터, SiC 인버터와 제어 소프트웨어를 결합함.","중간 충전이 있는 유럽 운행 모사를 전제로 100kWh·220kWh 배터리 조건에서 이산화탄소를 각각 28%·47% 줄이는 결과를 제시했음. 제조사 시뮬레이션이며 일본 실차 운전값이나 전과정 감축률은 아님.","별도 기존 제품인 TraXon 2의 히노 버스 채택과 신형 하이브리드의 채택을 혼동하면 안 됨. 일본 내 하이브리드 차량 공급 일정과 배터리 조달처는 기사에서 확인되지 않았음."],"core_technology":"상용 HEV·PHEV 변속기 모듈 · SiC 인버터 · 운행 조건별 배터리 설정","commercialization_stage":"일본 전략 및 제품 구성 공개, 신형 모듈 채택 미확인","related_entities":"ZF Japan · 히노자동차(TraXon 2에 한함)","posco_implications":"대형 상용차의 전지 용량이 충전 여건과 운행 경로에 따라 달라질 수 있음을 보여주는 가설임. 국내 채택과 운행 자료 없이는 전지 물량 또는 소재 계약으로 해석할 수 없음.","priority":"Low","follow_up":"일본 실증 노선, 운행 데이터, 완성차 SOP와 배터리 공급사 공개 여부 확인"},{"id":"20261209-8","category":"항공우주·방산·첨단기술","coverage":"신규","title":"와세다대, AR 콘택트렌즈용 초단초점 메타렌즈 광학 원리 검증","published_at":"2026-12-09T06:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/09/news019.html","summary":["와세다대 연구팀은 눈 표면에 가까운 영상을 멀리서 오는 빛처럼 전달하는 광학 방식을 제안했음. 1mm각 메타렌즈의 초점거리를 실측한 결과 104.5μm였음.","연구진은 사람 눈 대신 스마트폰 카메라를 사용해 렌즈에서 0.1mm 떨어진 미세 패턴을 촬영했음. 실험은 단색광으로 진행됐으며 콘택트렌즈에 탑재해 착용한 시험이 아님.","논문이 공개됐고 관련 특허는 출원 상태임. 박형·유연 기판, 컬러 표시, 구동부 통합 및 안전성 검증은 후속 과제로 남았음."],"core_technology":"메타표면 나노구조 · 무한원 결상 · 초단거리 광학","commercialization_stage":"학술 원리 검증·특허 출원, 착용과 상용화 미실증","related_entities":"와세다대 · npj Nanophotonics, 기업 고객 미공개","posco_implications":"직접 사업 접점은 낮으며 광학 소자 공급망 관찰 대상임. 고객 실증과 생산 수율이 나오기 전에는 소재 수요를 가늠하기 어려움.","priority":"Low","follow_up":"유연기판 공정, 컬러·시야각 검증, 기업 공동개발 여부 확인"},{"id":"20261209-9","category":"항공우주·방산·첨단기술","coverage":"신규","title":"야노경제연구소, 일본 CAD·EDA 시장 2026년도 2593.58억 엔 전망","published_at":"2026-12-08T13:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/08/news016.html","summary":["야노경제연구소는 2025년도 일본 CAD·EDA 시장을 2449.5억 엔, 전년 대비 6.2% 증가로 집계했음. 기계 CAD·EDA·플랜트 CAD를 포함한 시스템업체 출하금액 기준임.","2026년도는 2593.58억 엔으로 전년 대비 5.9% 증가를 전망했음. 연구소는 미세공정, AI 서버 투자 및 칩렛 설계에 따른 설계·검증 복잡성이 EDA 성장을 이끈다고 설명했음.","출하액에는 서비스·보수가 포함되며 하드웨어는 제외됨. AI 적용에 관해 데이터 정비와 인간 검토가 필요하다는 조사기관의 판단이며 특정 고객의 절감 실적은 아님."],"core_technology":"반도체 설계 자동화·검증 EDA · 설계 AI와 데이터 정비","commercialization_stage":"상용시장 조사, 2026년도 수치는 전망","related_entities":"야노경제연구소 · 일본 CAD·EDA 공급사(시장 조사)","posco_implications":"반도체 생태계의 참고 지표이며 EDA 성장률을 그룹 전산화의 수익률로 해석할 수 없음. 설계 AI는 대상 공정의 데이터 정비와 검증 비용을 별도로 평가해야 함.","priority":"Low","follow_up":"실적 확정치에서 EDA 증가율 및 서비스 포함 여부를 비교하고 가격·물량 효과 분리"},{"id":"20261209-10","category":"AI·로보틱스·AX","coverage":"누락 보완","title":"로크웰, 제어와 데이터 처리를 묶은 산업 엣지 하드웨어 공개","published_at":"2026-12-08T07:30:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/08/news038.html","summary":["로크웰은 미국 Automation Fair 2026에서 제어와 데이터 처리용 하드웨어를 소개했음. 11월 발표한 LogixEdge 컨트롤러는 산업용 PC 위에 제어와 컨테이너 기반 애플리케이션을 함께 실행하는 구성임.","10월 출시한 CompactLogix 5390과 11월 출시한 모듈형 HMI PanelView Pro를 별도로 제시했음. 화면과 연산부를 분리한 HMI는 고장 시 부분 교체를 지원하는 방식임.","이는 기존 브리핑의 FactoryTalk Conductor AI 에이전트 소프트웨어와 구분되는 하드웨어 보완 기사임. 일본 제공 일정과 고객 현장의 운영비 절감치는 별도로 확인되지 않았음."],"core_technology":"소프트웨어 정의 자동화 · 산업용 PC의 로컬 애플리케이션 · 모듈 HMI","commercialization_stage":"일부 장치 출시, 신규 엣지 제품 발표·전시","related_entities":"Rockwell Automation · Automation Fair 2026, 일본 고객 미공개","posco_implications":"설비 제어와 분석 앱을 한 플랫폼에서 운영하는 대안 사례임. 현장 단독 운전과 교체 용이성을 우선하며 비용 절감은 가동 사례를 근거로 평가할 필요가 있음.","priority":"Low","follow_up":"일본 상용 공급 일정, 기존 제어기와의 호환, 모듈비 및 유지관리 계약 확인"}],"key_insights":[{"title":"① 암모니아 전소는 공정 성능을 입증했으나 상용 경제성은 미확인임","detail":"시험로의 수율·열효율 유지와 상용 규모 장기 운전은 별개임. 그룹 검토의 우선 질문은 청정 연료 조달가, NOx 및 전과정 배출임."},{"title":"② 설비도면의 개정 검증은 현장 AX의 단기 검토 과제임","detail":"도면 자동 작성과 개정 탐지는 별도 기능임. 고위험 설계 승인에 적용하기 전, 표본 도면에서 검수 공수와 누락률을 수작업과 비교해야 함."},{"title":"③ 상용차 배터리 수요는 차종·운행 조건별로 분리 필요","detail":"현대차의 일본 출하 일정과 ZF의 용량별 모사는 근거 수준이 다름. 일본 법인차 등록과 공개 셀 조달 자료 없이 소재 물량을 외삽하지 않아야 함."}],"priority_ranking":[{"rank":1,"article_id":"20261209-1","priority":"High","reason":"전소와 제품 수율 유지가 확인됐으나 전과정 배출·상용 원가는 미검증임."},{"rank":2,"article_id":"20261209-2","priority":"High","reason":"기존 설비도면으로 위험을 낮춘 단기 검증이 가능함."},{"rank":3,"article_id":"20261209-3","priority":"Medium","reason":"대형 패널 이송의 시스템화 동향에 주목함."},{"rank":4,"article_id":"20261209-4","priority":"Medium","reason":"순환원료 함량 증빙을 고객 조달에 연결하는 사례임."},{"rank":5,"article_id":"20261209-5","priority":"Medium","reason":"나노 정지 정밀도는 사내 시험이나 장비 요구 수준을 보여줌."},{"rank":6,"article_id":"20261209-6","priority":"Medium","reason":"일본 상용 EV의 구체적 사양과 출하 일정 제시가 확인됐음."},{"rank":7,"article_id":"20261209-7","priority":"Low","reason":"일본 실차·조달 결과가 없는 조건부 시뮬레이션임."},{"rank":8,"article_id":"20261209-8","priority":"Low","reason":"착용 제품이 아닌 초기 광학 실증임."},{"rank":9,"article_id":"20261209-9","priority":"Low","reason":"EDA 업황의 참고 지표이며 직접 수주와 연결되지 않음."},{"rank":10,"article_id":"20261209-10","priority":"Low","reason":"하드웨어 상용 사례로 보되 그룹 적용 시 성과는 미확인임."}],"no_new_articles_categories":["이차전지: 상용차 수요 기사 외 셀·축전지·전고체·LFP·LMR·NCM·양음극재·전해질·분리막·전지 제조장치·재활용 신규 미확인","AI·로보틱스: 휴머노이드·모바일 매니퓰레이터·머신비전 관련 새 상용화·실증 미확인","GX: CCUS·수소 생산·저장·SAF·e-Fuel·페로브스카이트·전력망·ESS 신규 미확인","첨단기술: 항공우주·방산소재·핵융합·양자 신규 미확인","일본 딥테크 스타트업: 별도 투자·신규 PoC 기사 미확인"]}</script>
+<script>(()=>{const cards=Array.from(document.querySelectorAll("article.card"));document.querySelectorAll("[data-stat]").forEach(el=>{const key=el.dataset.stat;el.textContent=String(key==="all"?cards.length:cards.filter(a=>a.dataset.priority===key).length);});const filters={priority:"",coverage:"",category:""};const query=document.getElementById("query");function apply(){let n=0;cards.forEach(a=>{const match=Object.keys(filters).every(k=>!filters[k]||filters[k]===a.dataset[k])&&a.textContent.toLowerCase().includes(query.value.trim().toLowerCase());a.hidden=!match;if(match)n++});document.getElementById("empty").hidden=n>0;document.getElementById("resultCount").textContent="전체 "+cards.length+"건 중 "+n+"건 표시";}document.querySelectorAll(".filters").forEach(group=>{group.querySelectorAll("button").forEach(button=>button.addEventListener("click",()=>{filters[group.dataset.group]=button.dataset.value;group.querySelectorAll("button").forEach(b=>{const active=b===button;b.classList.toggle("active",active);b.setAttribute("aria-pressed",String(active));});apply();}));});query.addEventListener("input",apply);document.getElementById("reset").addEventListener("click",()=>{query.value="";document.querySelectorAll(".filters").forEach(g=>{filters[g.dataset.group]="";g.querySelectorAll("button").forEach(b=>{const active=b.dataset.value==="";b.classList.toggle("active",active);b.setAttribute("aria-pressed",String(active));});});apply();});apply();})();</script></body></html>
