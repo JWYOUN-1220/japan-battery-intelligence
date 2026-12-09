@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MONOist 신사업 뉴스 | 2026.12.10</title><style>
+:root{
+  --navy:#102a43;
+  --blue:#1d4ed8;
+  --green:#047857;
+  --red:#b91c1c;
+  --orange:#b45309;
+  --gray:#64748b;
+  --bg:#f4f6f8;
+  --line:#e2e8f0;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg);
+  color:#1f2937;
+  font:14px/1.75 -apple-system,BlinkMacSystemFont,
+       "Segoe UI","Noto Sans KR",sans-serif;
+}
+.wrap{max-width:1100px;margin:auto;padding:0 18px}
+header{
+  background:linear-gradient(135deg,var(--navy),var(--blue));
+  color:#fff;
+  padding:36px 0;
+}
+header h1{font-size:29px;margin:5px 0}
+header p{margin:4px 0;color:#dbeafe}
+main{padding:22px 0 50px}
+.box,.card{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:22px;
+  margin:16px 0;
+}
+h2,h3{color:var(--navy)}
+.top{
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  align-items:flex-start;
+}
+.tag,.badge{
+  display:inline-block;
+  padding:4px 9px;
+  border-radius:18px;
+  font-size:12px;
+  font-weight:700;
+  margin:2px;
+}
+.tag{background:#eff6ff;color:var(--blue)}
+.missed{background:#fef3c7;color:#92400e}
+.high{background:#fef2f2;color:var(--red)}
+.medium{background:#fff7ed;color:var(--orange)}
+.low{background:#f1f5f9;color:#475569}
+.meta{color:var(--gray);font-size:13px}
+.summary{
+  background:#f8fafc;
+  padding:16px;
+  border-radius:9px;
+  margin:14px 0;
+}
+.summary p{margin:8px 0}
+.posco{
+  background:#ecfdf5;
+  border-left:4px solid var(--green);
+  padding:15px;
+  border-radius:8px;
+  margin:14px 0;
+}
+.link{
+  display:inline-block;
+  background:var(--navy);
+  color:#fff;
+  padding:8px 13px;
+  border-radius:7px;
+  text-decoration:none;
+  font-weight:700;
+}
+.insight,.rank{
+  padding:11px 0;
+  border-bottom:1px solid var(--line);
+}
+.none span{
+  display:inline-block;
+  background:#f1f5f9;
+  padding:5px 8px;
+  margin:3px;
+  border-radius:7px;
+  font-size:12px;
+}
+.filters{display:flex;flex-wrap:wrap;gap:7px;margin:15px 0}
+.filters button{
+  border:1px solid #cbd5e1;
+  background:#fff;
+  border-radius:8px;
+  padding:7px 12px;
+  cursor:pointer;
+}
+.filters button.active{
+  background:var(--navy);
+  color:#fff;
+  border-color:var(--navy);
+}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.stat{
+  background:rgba(255,255,255,.13);
+  padding:9px 14px;
+  border-radius:8px;
+}
+.stat strong{font-size:21px;display:block}
+@media(max-width:650px){
+  .top{display:block}
+  header h1{font-size:23px}
+  .box,.card{padding:16px}
+}
+
+/* Archive briefing layout */
+body{font-size:14px}main.wrap{padding-top:4px}
+h2{font-size:22px;line-height:1.45;margin:12px 0 16px}
+.summary p{margin:9px 0}.summary b{margin-right:6px}
+.top>div{min-width:0}.top>.badge{flex-shrink:0}
+dd{margin:0}dl{display:grid;grid-template-columns:140px 1fr;gap:9px;margin:18px 0}
+dt{font-weight:700;color:#334155}
+.link.secondary{background:#eff6ff;color:var(--blue)}
+.card-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}
+.scope{margin-top:22px;padding:16px 20px}
+.scope summary{font-weight:700;cursor:pointer;color:var(--navy)}
+.scope p{margin:9px 0}.scope-note{font-size:12px}
+.toolbar{padding:16px 0 2px}.filters{margin:10px 0}
+.filter-label{color:var(--gray);font-size:12px;width:65px;align-self:center}
+.search-row{display:flex;gap:8px;margin:10px 0;align-items:center}
+.search-row input{font:inherit;flex:1;min-width:0;border:1px solid #cbd5e1;border-radius:8px;padding:10px 12px;background:white}
+.search-row button{font:inherit;border:1px solid #cbd5e1;border-radius:8px;padding:10px 12px;background:#fff;cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #60a5fa;outline-offset:3px}
+[hidden]{display:none!important}
+#resultCount{margin:4px 0;color:var(--gray);font-size:13px}
+.empty{text-align:center;padding:28px;border:1px dashed #cbd5e1;background:white;border-radius:12px}
+.rank{display:flex;gap:12px;align-items:center;justify-content:space-between}
+.rank a{color:var(--navy);text-decoration:none}.rank a:hover{text-decoration:underline}
+footer{color:var(--gray);padding:18px 0;font-size:12px}footer a{color:var(--blue)}
+@media(max-width:650px){dl{display:block}dt{margin-top:10px}h2{font-size:20px}.rank{align-items:flex-start}.filter-label{width:100%}.top>.badge{margin-top:8px}.scope{padding:14px}.stats{gap:7px}.stat{flex:1;min-width:64px;padding:8px 11px}.filters button{padding:7px 10px}}
+@media print{header{background:#fff;color:#102a43;padding:15px 0}header p{color:#334155}.stat{border:1px solid #cbd5e1}.toolbar{display:none}.card{break-inside:avoid}body{background:#fff}.scope{display:none}}
+
+.card h2,.card dd,.rank a{overflow-wrap:anywhere}
+</style></head><body><header><div class="wrap"><small>JAPAN NEW BUSINESS INTELLIGENCE</small><h1>MONOist 신사업 뉴스 브리핑</h1><p>2026.12.10 · 08:16 JST 기준</p><p>신규 6건 + 누락 보완 0건</p><div class="stats"><div class="stat"><strong data-stat="all">6</strong>전체 기사</div><div class="stat"><strong data-stat="High">2</strong>High</div><div class="stat"><strong data-stat="Medium">3</strong>Medium</div><div class="stat"><strong data-stat="Low">1</strong>Low</div></div></div></header>
+<main class="wrap"><section class="box"><h2>오늘의 핵심 시사점</h2><div class="insight"><b>① 전고체전지: 특허 상위권과 양산 경쟁력을 구분할 필요</b><br>도요타·파나소닉HD의 강점은 지역별로 다름. 그룹은 황화물계 전해질과 전극 계면의 주요 권리 범위, 고객 샘플 및 검증 일정을 따로 확인할 필요가 있음.</div><div class="insight"><b>② 제조 피지컬 AI: 인식 정확도와 실제 집기·운반 성능을 함께 평가</b><br>후지소프트·슈말츠는 그리퍼와 SI를, 오므론은 기판별 감지와 운반 보정을 결합했음. 현장 검토에서는 대상물 편차·실패 복구·처리량이 핵심임.</div><div class="insight"><b>③ 반도체 장비: 시장 전망과 집행을 구분</b><br>SEMI의 성장 전망은 AI 시설의 전력망 연결과 투자 집행을 전제로 함. 지연 가능성을 반영해 공장별 실제 발주를 추적할 필요가 있음.</div></section>
+<nav class="toolbar" aria-label="기사 필터"><div class="filters" data-group="priority"><span class="filter-label">우선순위</span><button type="button" data-value="" aria-pressed="true" class="active">전체</button><button type="button" data-value="High" aria-pressed="false" class="">High</button><button type="button" data-value="Medium" aria-pressed="false" class="">Medium</button><button type="button" data-value="Low" aria-pressed="false" class="">Low</button></div><div class="filters" data-group="coverage"><span class="filter-label">기사 구분</span><button type="button" data-value="" aria-pressed="true" class="active">전체</button><button type="button" data-value="신규" aria-pressed="false" class="">신규</button><button type="button" data-value="누락 보완" aria-pressed="false" class="">누락 보완</button></div><div class="filters" data-group="category"><span class="filter-label">분야</span><button type="button" data-value="" aria-pressed="true" class="active">전체</button><button type="button" data-value="이차전지" aria-pressed="false" class="">이차전지</button><button type="button" data-value="AI·로보틱스·AX" aria-pressed="false" class="">AI·로보틱스·AX</button><button type="button" data-value="GX·전력인프라" aria-pressed="false" class="">GX·전력인프라</button><button type="button" data-value="항공우주·방산·첨단기술" aria-pressed="false" class="">항공우주·방산·첨단기술</button></div><div class="search-row"><input id="query" type="search" aria-label="기업·기술·본문 검색" placeholder="기업명·기술 키워드·기사 본문 검색"><button id="reset" type="button">초기화</button></div><p id="resultCount" aria-live="polite">전체 6건 중 6건 표시</p></nav><p id="empty" class="empty" hidden>선택 조건에 해당하는 기사가 없음.</p>
+<article class="card" id="20261210-1" data-category="이차전지" data-coverage="신규" data-priority="High"><div class="top"><div><span class="tag">신규</span><span class="tag">이차전지</span><h2>전고체전지 특허 평가, 도요타·파나소닉HD·LG에너지솔루션 순</h2><div class="meta">실제 공개일: <time datetime="2026-12-09T11:00:00+09:00">2026-12-09 11:00 JST</time></div></div><span class="badge high">High</span></div>
+<div class="summary"><p><b>1.</b> 패턴트리절트는 일본·미국·유럽·중국·한국의 전고체전지 관련 특허를 자체 지표로 집계했음. 종합 순위는 도요타, 파나소닉HD, LG에너지솔루션 순이며 출광흥산은 5위임.</p><p><b>2.</b> 도요타는 일본·미국, 파나소닉HD는 유럽·중국에서 각각 1위였음. 상위 20개사 가운데 일본 11개사·한국 6개사였고, 전해질과 부재를 다루는 소재기업도 8개사였음.</p><p><b>3.</b> 평가는 특허별 주목도 점수의 합산이며, 실제 셀 성능이나 시장점유율을 직접 측정한 것은 아님. 기사에서 소개한 도요타의 전고체 BEV 투입과 파나소닉HD의 소형 셀 샘플 출하는 각각 목표·예정임.</p></div>
+<dl><dt>핵심 기술</dt><dd>황화물계 고체전해질 · 전극/전해질 계면 · 다지역 지식재산 포트폴리오</dd><dt>사업화 단계</dt><dd>특허 조사 공개; 개별 업체의 양산·샘플 출하 실적과 별개</dd><dt>관련 기업·고객·PoC</dt><dd>Patent Result · 도요타 · 파나소닉HD · LG에너지솔루션 · 삼성SDI · 출광흥산</dd></dl>
+<div class="posco"><b>POSCO그룹 관점 시사점</b><p>[분석] 순위 자체보다 황화물 전해질과 전극 계면을 대상으로 권리자·권리 지역을 좁히는 데 가치가 있음. 개발·조달 판단에 쓰려면 유효 청구항과 실제 평가·출하 일정을 별도로 대조해야 함.</p></div>
+<p><b>Follow-up:</b> 황화물 전해질 및 계면 개질의 주요 특허군·유효 상태를 대조하고 고객 공개 평가 일정 확인</p><div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/09/news045.html" target="_blank" rel="noopener noreferrer">원문 보기</a><a class="link secondary" href="https://www.patentresult.co.jp/ranking/total/gls-allsolidstate.html" target="_blank" rel="noopener noreferrer">조사기관 원자료</a></div></article>
+<article class="card" id="20261210-2" data-category="AI·로보틱스·AX" data-coverage="신규" data-priority="High"><div class="top"><div><span class="tag">신규</span><span class="tag">AI·로보틱스·AX</span><h2>후지소프트·슈말츠, 제조·물류용 피지컬 AI에 진공 그리퍼 결합</h2><div class="meta">실제 공개일: <time datetime="2026-12-09T14:00:00+09:00">2026-12-09 14:00 JST</time></div></div><span class="badge high">High</span></div>
+<div class="summary"><p><b>1.</b> 후지소프트는 진공 기기 업체 슈말츠와 피지컬 AI 협업을 시작했음. 후지소프트의 인식·제어 및 시스템 통합에 슈말츠의 진공 그리퍼 선정과 적용 노하우를 결합하는 구상임.</p><p><b>2.</b> 협업 이전에도 후지소프트는 전시 데모, 나고야 실증 거점과 고객 공장 시험에 슈말츠 그리퍼를 사용했음. 양사는 대상물의 재질·형상에 맞춘 검증부터 로봇 구성과 본운영 도입까지 공동 제안할 계획임.</p><p><b>3.</b> 2027년 이후 양사 거점 실물 전시와 공동 세미나를 추진할 예정임. 기존 시험은 확인됐지만 신규 협업의 실명 고객, 반복 성공률, 본운영 배치 규모는 확인되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>AI 인식·판단 · 로봇 제어 · 진공 흡착 엔드이펙터 · 통합 검증</dd><dt>사업화 단계</dt><dd>협업 개시 및 기존 고객 환경 시험 확인; 신규 본운영 성과 미공개</dd><dt>관련 기업·고객·PoC</dt><dd>후지소프트 · 슈말츠 · 나고야 Lab · 고객 공장 시험(기업명 미공개)</dd></dl>
+<div class="posco"><b>POSCO그룹 관점 시사점</b><p>[분석] 제철·소재 물류에서 인식 정확도만으로 자동화 적합성을 판단하면 안 됨. 먼저 포장품 등 저위험 작업에서 실제 물체의 표면·형상 편차를 반영해 집기 실패와 수동 복구 소요를 함께 평가할 사안임.</p></div>
+<p><b>Follow-up:</b> 표면과 형상별 집기 성공률, 재시도·낙하·재작업, 사이클타임과 비용을 기존 방식과 비교</p><div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/09/news044.html" target="_blank" rel="noopener noreferrer">원문 보기</a></div></article>
+<article class="card" id="20261210-3" data-category="AI·로보틱스·AX" data-coverage="신규" data-priority="Medium"><div class="top"><div><span class="tag">신규</span><span class="tag">AI·로보틱스·AX</span><h2>오므론, 반도체 기판의 휨을 감지해 이송을 보정하는 DPS2 공개</h2><div class="meta">실제 공개일: <time datetime="2026-12-10T06:00:00+09:00">2026-12-10 06:00 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> 오므론은 SEMICON Japan 2026에서 반도체 장비 전면 이송 모듈(EFEM)용 DPS2를 공개했음. 유리·세라믹·유기재 기판의 대형화와 적층 증가로 발생하는 기판 휨이 대상임.</p><p><b>2.</b> 로봇과 스테이지 쪽 복수 센서로 기판 한 장씩 형상을 읽고 그 결과로 운반 동작을 보정함. 수납 간격이 좁은 용기에서 기판과 로봇 포크의 간섭을 줄이는 것이 목적임.</p><p><b>3.</b> 2026년 봄부터 EFEM 업체에 제안 중이라고 현장 설명원이 밝혔음. 실명 공급사·채택 고객, 양산 파손률 및 처리량 개선 폭은 원문에서 확인되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>다점 형상 센싱 · 기판별 이송 보정 · 장비 전면 이송 모듈</dd><dt>사업화 단계</dt><dd>전시 공개·장비사 제안 단계, 양산 적용 미확인</dd><dt>관련 기업·고객·PoC</dt><dd>오므론 · SEMICON Japan 2026 · EFEM 제조사(제안 대상)</dd></dl>
+<div class="posco"><b>POSCO그룹 관점 시사점</b><p>[분석] 다이헨의 통합 이송과 달리 센싱·보정 계층의 사례임. 박판 소재나 전극 이송에 그대로 적용하기보다 대상별 변형·장력 특성과 검출 한계를 먼저 비교해야 함.</p></div>
+<p><b>Follow-up:</b> 검출 한계와 측정시간, 기판 재질별 불량 감소, 설치 비용 및 장비사 채택 여부 확인</p><div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/10/news051.html" target="_blank" rel="noopener noreferrer">원문 보기</a></div></article>
+<article class="card" id="20261210-4" data-category="AI·로보틱스·AX" data-coverage="신규" data-priority="Medium"><div class="top"><div><span class="tag">신규</span><span class="tag">AI·로보틱스·AX</span><h2>NXP 일본법인, 검증된 하드웨어와 공개 SDK를 묶은 로봇 개발 플랫폼 소개</h2><div class="meta">실제 공개일: <time datetime="2026-12-10T06:30:00+09:00">2026-12-10 06:30 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> NXP 일본법인은 11월 30일 설명회에서 본사가 11월 9일 발표한 로보틱스 플랫폼을 소개했음. 공개형 개발 도구와 동작을 검증한 하드웨어를 묶어 초기 통합 검증 부담을 낮추려는 제품임.</p><p><b>2.</b> 플랫폼은 센싱·추론·실시간 제어를 역할별로 나누고 모듈로 결합하는 구조임. 첫 참조 설계는 드론이며, 회사가 제시한 30분은 기본 기능 구현에 관한 설명이지 제품 개발이나 인증 기간을 뜻하지 않음.</p><p><b>3.</b> 서비스 로봇과 자율이동로봇(AMR)용 참조 설계는 향후 확장 방향임. 일본 제조현장의 장기 실적, AMR 채택 고객과 안전 인증은 확인되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>모듈형 로봇 개발 SDK · 검증된 참조 하드웨어 · 분산 제어 구조</dd><dt>사업화 단계</dt><dd>플랫폼 발표·드론 참조 설계 소개, 서비스 로봇·AMR 확대 계획</dd><dt>관련 기업·고객·PoC</dt><dd>NXP Semiconductors · NXP 일본법인, 국내 적용처 미공개</dd></dl>
+<div class="posco"><b>POSCO그룹 관점 시사점</b><p>[분석] 이종 로봇의 개발 도구와 부품을 표준화하려는 사례임. 그룹은 당장 플랫폼 채택을 결정하기보다 민간 제조 AMR용 지원 범위와 현장 안전 검증 책임을 먼저 비교해야 함.</p></div>
+<p><b>Follow-up:</b> AMR 참조 설계 공개 여부, 지원 정책, 보안 업데이트 및 제조 현장 장기 가동 자료 확인</p><div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/10/news053.html" target="_blank" rel="noopener noreferrer">원문 보기</a></div></article>
+<article class="card" id="20261210-5" data-category="항공우주·방산·첨단기술" data-coverage="신규" data-priority="Medium"><div class="top"><div><span class="tag">신규</span><span class="tag">항공우주·방산·첨단기술</span><h2>SEMI, 2028년 세계 반도체 장비 출하액 2790억 달러 전망</h2><div class="meta">실제 공개일: <time datetime="2026-12-09T10:00:00+09:00">2026-12-09 10:00 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> SEMI가 12월 8일 일본 기자회견에서 발표한 자료에 따르면, 2026년 3분기 누적 세계 반도체 제조장비 출하액은 1242억 달러였음. 전년 동기 대비 26% 증가했으며 증가분의 약 4분의 3은 전공정이 차지했음.</p><p><b>2.</b> SEMI는 세계 연간 장비 출하액을 2026년 1820억 달러, 2028년 2790억 달러로 전망했음. 일본 시장도 2025년 94억 달러에서 2028년 185억 달러로 늘 것으로 내다봤음.</p><p><b>3.</b> AI용 연산칩과 고대역폭 메모리, 선단 패키징 투자가 주요 전제임. 전력망 연결·허가 지연, 수출 제한, 자금 및 고객 확보가 늦어지면 발표된 투자 계획이 발주로 이어지지 않을 수 있다고 지적했음.</p></div>
+<dl><dt>핵심 기술</dt><dd>선단 로직·HBM·고집적 패키징의 제조·검사 장비 수요</dd><dt>사업화 단계</dt><dd>3분기 누적 출하 실적 및 중기 전망 공개; 연간 수치는 전망</dd><dt>관련 기업·고객·PoC</dt><dd>SEMI · SEMI Japan · SEMICON Japan 2026</dd></dl>
+<div class="posco"><b>POSCO그룹 관점 시사점</b><p>[분석] 일본 장비시장 확대 전망만으로 국내 소재 발주를 산정하기 어려움. 실제 증설 공장별 전력 인입, 고객 계약, 공정 장비 발주가 확인되는지 단계별로 볼 필요가 있음.</p></div>
+<p><b>Follow-up:</b> SEMI 후속 실적과 주요 공장 발주·전력 인입 일정 비교</p><div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/09/news048.html" target="_blank" rel="noopener noreferrer">원문 보기</a></div></article>
+<article class="card" id="20261210-6" data-category="항공우주·방산·첨단기술" data-coverage="신규" data-priority="Low"><div class="top"><div><span class="tag">신규</span><span class="tag">항공우주·방산·첨단기술</span><h2>산요화성·도요타통상 인도, 반도체·모빌리티 소재 판매 합작사 설립</h2><div class="meta">실제 공개일: <time datetime="2026-12-09T13:00:00+09:00">2026-12-09 13:00 JST</time></div></div><span class="badge low">Low</span></div>
+<div class="summary"><p><b>1.</b> 산요화성은 도요타통상 인도와 Sanyo Chemical India를 설립했다고 발표했음. 12월 2일 등기를 완료했으며 양사 지분율은 각각 80%, 20%임.</p><p><b>2.</b> 합작사는 그룹 제품 수입 판매, OEM 제품의 인도 내 판매·수출, 그룹용 원료 구매를 맡음. ICT와 모빌리티 관련 기능성 소재 외 웰니스도 대상에 포함됨.</p><p><b>3.</b> 신설 법인은 제조 공장이 아니라 판매·조달 거점임. 현지 생산능력, 고객과 품목별 공급계약은 기사에서 제시하지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>기능성 화학소재 현지 유통 · OEM 판매 및 원료 구매</dd><dt>사업화 단계</dt><dd>합작 판매회사 설립·등기 완료, 제조 투자 및 고객 계약 미확인</dd><dt>관련 기업·고객·PoC</dt><dd>산요화성공업 · Toyota Tsusho India · Sanyo Chemical India</dd></dl>
+<div class="posco"><b>POSCO그룹 관점 시사점</b><p>[분석] 일본 소재기업이 상사의 현지 판매망과 조달망을 활용하는 사례임. 인도 생산기지나 이차전지 공급계약으로 볼 근거는 없으므로 품목별 고객 대응 구조를 추적할 사안임.</p></div>
+<p><b>Follow-up:</b> 반도체·모빌리티 취급 품목, 인도 OEM·소재 조달 성과 및 추후 생산 투자 여부 확인</p><div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/09/news023.html" target="_blank" rel="noopener noreferrer">원문 보기</a></div></article>
+<section class="box"><h2>우선순위 종합</h2><div class="rank"><div><a href="#20261210-1"><b>1. 전고체전지 특허 평가, 도요타·파나소닉HD·LG에너지솔루션 순</b></a><br><span class="meta">전고체 소재·고객 평가의 조사 우선순위를 좁힐 근거임.</span></div><span class="badge high">High</span></div><div class="rank"><div><a href="#20261210-2"><b>2. 후지소프트·슈말츠, 제조·물류용 피지컬 AI에 진공 그리퍼 결합</b></a><br><span class="meta">현장이전 경험을 바탕으로 표준 포장품의 저위험 검증을 검토할 수 있음.</span></div><span class="badge high">High</span></div><div class="rank"><div><a href="#20261210-3"><b>3. 오므론, 반도체 기판의 휨을 감지해 이송을 보정하는 DPS2 공개</b></a><br><span class="meta">센싱 보정은 유효한 벤치마크이나 양산 수치가 미확인임.</span></div><span class="badge medium">Medium</span></div><div class="rank"><div><a href="#20261210-4"><b>4. NXP 일본법인, 검증된 하드웨어와 공개 SDK를 묶은 로봇 개발 플랫폼 소개</b></a><br><span class="meta">제조 AMR은 확장 계획으로 즉시 활용 범위가 제한적임.</span></div><span class="badge medium">Medium</span></div><div class="rank"><div><a href="#20261210-5"><b>5. SEMI, 2028년 세계 반도체 장비 출하액 2790억 달러 전망</b></a><br><span class="meta">장비·공급망 수요를 볼 지표이나 개별 공급계약에 대한 근거는 아님.</span></div><span class="badge medium">Medium</span></div><div class="rank"><div><a href="#20261210-6"><b>6. 산요화성·도요타통상 인도, 반도체·모빌리티 소재 판매 합작사 설립</b></a><br><span class="meta">실제 판매법인 신설이나 소재 신규 생산 실적은 아님.</span></div><span class="badge low">Low</span></div><p class="meta">High는 검토 순서이며 투자 추천이 아님. 예상 수요, 공개 실적 및 기술검증을 구분했음.</p></section>
+<section class="box none"><h2>조사 범위 내 신규 기사 미확인 분야</h2><p><span>이차전지: 전고체 특허 조사 외 셀·축전지·LFP·LMR·NCM·양음극재·전해질·분리막·전지 제조장치·리사이클의 신규 실증·양산 뉴스 미확인</span></p><p><span>GX·전력인프라: CCUS·수소·암모니아·SAF·e-Fuel·페로브스카이트·전력망·ESS의 신규 사업·실증 미확인</span></p><p><span>로보틱스: 휴머노이드·모바일 매니퓰레이터의 별도 상용화·PoC 미확인</span></p><p><span>첨단기술: 항공우주·방산소재·핵융합·양자 신규 확인 없음</span></p><p><span>일본 딥테크 스타트업: 별도 투자·신규 PoC 기사 미확인</span></p><p class="meta">기사 미확인은 해당 산업에 신규 활동이 없다는 의미가 아님.</p></section>
+<details class="box scope"><summary>조사 범위·출처 확인 기준</summary><p>2026-12-09 08:46 JST 이후 ~ 2026-12-10 08:16 JST. 직전 보고서의 실제 검색 종료 이후 공개된 적합 기사 6건을 수록했음. 최근 보고서와 대조한 중요 누락 보완은 0건임.</p><p>MONOist <a href="https://monoist.itmedia.co.jp/">홈페이지</a>, <a href="https://monoist.itmedia.co.jp/mn/subtop/archive/">12월 기사 목록</a>, 분야별 웹 검색과 원문을 대조했음. 최근 보고서의 제목·원문 URL을 비교했으며, 퀴즈, 재편집, 단순 홍보, 일반 기술해설과 조사 범위 외 사례는 제외했음. 전고체 특허 순위는 조사기관 원자료를 교차 확인했음.</p><p class="meta">기업 발표·전시일과 기사 공개일을 구분했음. 포스코그룹 시사점은 공개자료에 근거한 분석임.</p></details>
+<footer><a href="../index.html">← 뉴스 아카이브</a> · 공개일과 발표일을 구분해 작성했음.</footer></main>
+<script id="report-data" type="application/json">{"report_date":"2026-12-10","generated_at":"2026-12-10T08:17:35+09:00","search_window":{"start":"2026-12-09T08:46:11+09:00","end":"2026-12-10T08:16:14+09:00","timezone":"Asia/Tokyo","note":"직전 보고서의 실제 검색 종료 이후 공개된 적합 기사 6건을 수록했음. 최근 보고서와 대조한 중요 누락 보완은 0건임."},"articles":[{"id":"20261210-1","category":"이차전지","coverage":"신규","title":"전고체전지 특허 평가, 도요타·파나소닉HD·LG에너지솔루션 순","published_at":"2026-12-09T11:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/09/news045.html","summary":["패턴트리절트는 일본·미국·유럽·중국·한국의 전고체전지 관련 특허를 자체 지표로 집계했음. 종합 순위는 도요타, 파나소닉HD, LG에너지솔루션 순이며 출광흥산은 5위임.","도요타는 일본·미국, 파나소닉HD는 유럽·중국에서 각각 1위였음. 상위 20개사 가운데 일본 11개사·한국 6개사였고, 전해질과 부재를 다루는 소재기업도 8개사였음.","평가는 특허별 주목도 점수의 합산이며, 실제 셀 성능이나 시장점유율을 직접 측정한 것은 아님. 기사에서 소개한 도요타의 전고체 BEV 투입과 파나소닉HD의 소형 셀 샘플 출하는 각각 목표·예정임."],"core_technology":"황화물계 고체전해질 · 전극/전해질 계면 · 다지역 지식재산 포트폴리오","commercialization_stage":"특허 조사 공개; 개별 업체의 양산·샘플 출하 실적과 별개","related_entities":"Patent Result · 도요타 · 파나소닉HD · LG에너지솔루션 · 삼성SDI · 출광흥산","posco_implications":"순위 자체보다 황화물 전해질과 전극 계면을 대상으로 권리자·권리 지역을 좁히는 데 가치가 있음. 개발·조달 판단에 쓰려면 유효 청구항과 실제 평가·출하 일정을 별도로 대조해야 함.","priority":"High","follow_up":"황화물 전해질 및 계면 개질의 주요 특허군·유효 상태를 대조하고 고객 공개 평가 일정 확인","supporting_url":"https://www.patentresult.co.jp/ranking/total/gls-allsolidstate.html"},{"id":"20261210-2","category":"AI·로보틱스·AX","coverage":"신규","title":"후지소프트·슈말츠, 제조·물류용 피지컬 AI에 진공 그리퍼 결합","published_at":"2026-12-09T14:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/09/news044.html","summary":["후지소프트는 진공 기기 업체 슈말츠와 피지컬 AI 협업을 시작했음. 후지소프트의 인식·제어 및 시스템 통합에 슈말츠의 진공 그리퍼 선정과 적용 노하우를 결합하는 구상임.","협업 이전에도 후지소프트는 전시 데모, 나고야 실증 거점과 고객 공장 시험에 슈말츠 그리퍼를 사용했음. 양사는 대상물의 재질·형상에 맞춘 검증부터 로봇 구성과 본운영 도입까지 공동 제안할 계획임.","2027년 이후 양사 거점 실물 전시와 공동 세미나를 추진할 예정임. 기존 시험은 확인됐지만 신규 협업의 실명 고객, 반복 성공률, 본운영 배치 규모는 확인되지 않았음."],"core_technology":"AI 인식·판단 · 로봇 제어 · 진공 흡착 엔드이펙터 · 통합 검증","commercialization_stage":"협업 개시 및 기존 고객 환경 시험 확인; 신규 본운영 성과 미공개","related_entities":"후지소프트 · 슈말츠 · 나고야 Lab · 고객 공장 시험(기업명 미공개)","posco_implications":"제철·소재 물류에서 인식 정확도만으로 자동화 적합성을 판단하면 안 됨. 먼저 포장품 등 저위험 작업에서 실제 물체의 표면·형상 편차를 반영해 집기 실패와 수동 복구 소요를 함께 평가할 사안임.","priority":"High","follow_up":"표면과 형상별 집기 성공률, 재시도·낙하·재작업, 사이클타임과 비용을 기존 방식과 비교"},{"id":"20261210-3","category":"AI·로보틱스·AX","coverage":"신규","title":"오므론, 반도체 기판의 휨을 감지해 이송을 보정하는 DPS2 공개","published_at":"2026-12-10T06:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/10/news051.html","summary":["오므론은 SEMICON Japan 2026에서 반도체 장비 전면 이송 모듈(EFEM)용 DPS2를 공개했음. 유리·세라믹·유기재 기판의 대형화와 적층 증가로 발생하는 기판 휨이 대상임.","로봇과 스테이지 쪽 복수 센서로 기판 한 장씩 형상을 읽고 그 결과로 운반 동작을 보정함. 수납 간격이 좁은 용기에서 기판과 로봇 포크의 간섭을 줄이는 것이 목적임.","2026년 봄부터 EFEM 업체에 제안 중이라고 현장 설명원이 밝혔음. 실명 공급사·채택 고객, 양산 파손률 및 처리량 개선 폭은 원문에서 확인되지 않았음."],"core_technology":"다점 형상 센싱 · 기판별 이송 보정 · 장비 전면 이송 모듈","commercialization_stage":"전시 공개·장비사 제안 단계, 양산 적용 미확인","related_entities":"오므론 · SEMICON Japan 2026 · EFEM 제조사(제안 대상)","posco_implications":"다이헨의 통합 이송과 달리 센싱·보정 계층의 사례임. 박판 소재나 전극 이송에 그대로 적용하기보다 대상별 변형·장력 특성과 검출 한계를 먼저 비교해야 함.","priority":"Medium","follow_up":"검출 한계와 측정시간, 기판 재질별 불량 감소, 설치 비용 및 장비사 채택 여부 확인"},{"id":"20261210-4","category":"AI·로보틱스·AX","coverage":"신규","title":"NXP 일본법인, 검증된 하드웨어와 공개 SDK를 묶은 로봇 개발 플랫폼 소개","published_at":"2026-12-10T06:30:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/10/news053.html","summary":["NXP 일본법인은 11월 30일 설명회에서 본사가 11월 9일 발표한 로보틱스 플랫폼을 소개했음. 공개형 개발 도구와 동작을 검증한 하드웨어를 묶어 초기 통합 검증 부담을 낮추려는 제품임.","플랫폼은 센싱·추론·실시간 제어를 역할별로 나누고 모듈로 결합하는 구조임. 첫 참조 설계는 드론이며, 회사가 제시한 30분은 기본 기능 구현에 관한 설명이지 제품 개발이나 인증 기간을 뜻하지 않음.","서비스 로봇과 자율이동로봇(AMR)용 참조 설계는 향후 확장 방향임. 일본 제조현장의 장기 실적, AMR 채택 고객과 안전 인증은 확인되지 않았음."],"core_technology":"모듈형 로봇 개발 SDK · 검증된 참조 하드웨어 · 분산 제어 구조","commercialization_stage":"플랫폼 발표·드론 참조 설계 소개, 서비스 로봇·AMR 확대 계획","related_entities":"NXP Semiconductors · NXP 일본법인, 국내 적용처 미공개","posco_implications":"이종 로봇의 개발 도구와 부품을 표준화하려는 사례임. 그룹은 당장 플랫폼 채택을 결정하기보다 민간 제조 AMR용 지원 범위와 현장 안전 검증 책임을 먼저 비교해야 함.","priority":"Medium","follow_up":"AMR 참조 설계 공개 여부, 지원 정책, 보안 업데이트 및 제조 현장 장기 가동 자료 확인"},{"id":"20261210-5","category":"항공우주·방산·첨단기술","coverage":"신규","title":"SEMI, 2028년 세계 반도체 장비 출하액 2790억 달러 전망","published_at":"2026-12-09T10:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/09/news048.html","summary":["SEMI가 12월 8일 일본 기자회견에서 발표한 자료에 따르면, 2026년 3분기 누적 세계 반도체 제조장비 출하액은 1242억 달러였음. 전년 동기 대비 26% 증가했으며 증가분의 약 4분의 3은 전공정이 차지했음.","SEMI는 세계 연간 장비 출하액을 2026년 1820억 달러, 2028년 2790억 달러로 전망했음. 일본 시장도 2025년 94억 달러에서 2028년 185억 달러로 늘 것으로 내다봤음.","AI용 연산칩과 고대역폭 메모리, 선단 패키징 투자가 주요 전제임. 전력망 연결·허가 지연, 수출 제한, 자금 및 고객 확보가 늦어지면 발표된 투자 계획이 발주로 이어지지 않을 수 있다고 지적했음."],"core_technology":"선단 로직·HBM·고집적 패키징의 제조·검사 장비 수요","commercialization_stage":"3분기 누적 출하 실적 및 중기 전망 공개; 연간 수치는 전망","related_entities":"SEMI · SEMI Japan · SEMICON Japan 2026","posco_implications":"일본 장비시장 확대 전망만으로 국내 소재 발주를 산정하기 어려움. 실제 증설 공장별 전력 인입, 고객 계약, 공정 장비 발주가 확인되는지 단계별로 볼 필요가 있음.","priority":"Medium","follow_up":"SEMI 후속 실적과 주요 공장 발주·전력 인입 일정 비교"},{"id":"20261210-6","category":"항공우주·방산·첨단기술","coverage":"신규","title":"산요화성·도요타통상 인도, 반도체·모빌리티 소재 판매 합작사 설립","published_at":"2026-12-09T13:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/09/news023.html","summary":["산요화성은 도요타통상 인도와 Sanyo Chemical India를 설립했다고 발표했음. 12월 2일 등기를 완료했으며 양사 지분율은 각각 80%, 20%임.","합작사는 그룹 제품 수입 판매, OEM 제품의 인도 내 판매·수출, 그룹용 원료 구매를 맡음. ICT와 모빌리티 관련 기능성 소재 외 웰니스도 대상에 포함됨.","신설 법인은 제조 공장이 아니라 판매·조달 거점임. 현지 생산능력, 고객과 품목별 공급계약은 기사에서 제시하지 않았음."],"core_technology":"기능성 화학소재 현지 유통 · OEM 판매 및 원료 구매","commercialization_stage":"합작 판매회사 설립·등기 완료, 제조 투자 및 고객 계약 미확인","related_entities":"산요화성공업 · Toyota Tsusho India · Sanyo Chemical India","posco_implications":"일본 소재기업이 상사의 현지 판매망과 조달망을 활용하는 사례임. 인도 생산기지나 이차전지 공급계약으로 볼 근거는 없으므로 품목별 고객 대응 구조를 추적할 사안임.","priority":"Low","follow_up":"반도체·모빌리티 취급 품목, 인도 OEM·소재 조달 성과 및 추후 생산 투자 여부 확인"}],"key_insights":[{"title":"① 전고체전지: 특허 상위권과 양산 경쟁력을 구분할 필요","detail":"도요타·파나소닉HD의 강점은 지역별로 다름. 그룹은 황화물계 전해질과 전극 계면의 주요 권리 범위, 고객 샘플 및 검증 일정을 따로 확인할 필요가 있음."},{"title":"② 제조 피지컬 AI: 인식 정확도와 실제 집기·운반 성능을 함께 평가","detail":"후지소프트·슈말츠는 그리퍼와 SI를, 오므론은 기판별 감지와 운반 보정을 결합했음. 현장 검토에서는 대상물 편차·실패 복구·처리량이 핵심임."},{"title":"③ 반도체 장비: 시장 전망과 집행을 구분","detail":"SEMI의 성장 전망은 AI 시설의 전력망 연결과 투자 집행을 전제로 함. 지연 가능성을 반영해 공장별 실제 발주를 추적할 필요가 있음."}],"priority_ranking":[{"rank":1,"article_id":"20261210-1","priority":"High","reason":"전고체 소재·고객 평가의 조사 우선순위를 좁힐 근거임."},{"rank":2,"article_id":"20261210-2","priority":"High","reason":"현장이전 경험을 바탕으로 표준 포장품의 저위험 검증을 검토할 수 있음."},{"rank":3,"article_id":"20261210-3","priority":"Medium","reason":"센싱 보정은 유효한 벤치마크이나 양산 수치가 미확인임."},{"rank":4,"article_id":"20261210-4","priority":"Medium","reason":"제조 AMR은 확장 계획으로 즉시 활용 범위가 제한적임."},{"rank":5,"article_id":"20261210-5","priority":"Medium","reason":"장비·공급망 수요를 볼 지표이나 개별 공급계약에 대한 근거는 아님."},{"rank":6,"article_id":"20261210-6","priority":"Low","reason":"실제 판매법인 신설이나 소재 신규 생산 실적은 아님."}],"no_new_articles_categories":["이차전지: 전고체 특허 조사 외 셀·축전지·LFP·LMR·NCM·양음극재·전해질·분리막·전지 제조장치·리사이클의 신규 실증·양산 뉴스 미확인","GX·전력인프라: CCUS·수소·암모니아·SAF·e-Fuel·페로브스카이트·전력망·ESS의 신규 사업·실증 미확인","로보틱스: 휴머노이드·모바일 매니퓰레이터의 별도 상용화·PoC 미확인","첨단기술: 항공우주·방산소재·핵융합·양자 신규 확인 없음","일본 딥테크 스타트업: 별도 투자·신규 PoC 기사 미확인"]}</script>
+<script>(()=>{const cards=Array.from(document.querySelectorAll("article.card"));document.querySelectorAll("[data-stat]").forEach(el=>{const key=el.dataset.stat;el.textContent=String(key==="all"?cards.length:cards.filter(a=>a.dataset.priority===key).length);});const filters={priority:"",coverage:"",category:""};const query=document.getElementById("query");function apply(){let n=0;cards.forEach(a=>{const match=Object.keys(filters).every(k=>!filters[k]||filters[k]===a.dataset[k])&&a.textContent.toLowerCase().includes(query.value.trim().toLowerCase());a.hidden=!match;if(match)n++});document.getElementById("empty").hidden=n>0;document.getElementById("resultCount").textContent="전체 "+cards.length+"건 중 "+n+"건 표시";}document.querySelectorAll(".filters").forEach(group=>{group.querySelectorAll("button").forEach(button=>button.addEventListener("click",()=>{filters[group.dataset.group]=button.dataset.value;group.querySelectorAll("button").forEach(b=>{const active=b===button;b.classList.toggle("active",active);b.setAttribute("aria-pressed",String(active));});apply();}));});query.addEventListener("input",apply);document.getElementById("reset").addEventListener("click",()=>{query.value="";document.querySelectorAll(".filters").forEach(g=>{filters[g.dataset.group]="";g.querySelectorAll("button").forEach(b=>{const active=b.dataset.value==="";b.classList.toggle("active",active);b.setAttribute("aria-pressed",String(active));});});apply();});apply();})();</script></body></html>
