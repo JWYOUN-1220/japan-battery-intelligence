@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MONOist 신사업 뉴스 | 2026.12.14 주말 통합</title><style>
+:root{
+  --navy:#102a43;
+  --blue:#1d4ed8;
+  --green:#047857;
+  --red:#b91c1c;
+  --orange:#b45309;
+  --gray:#64748b;
+  --bg:#f4f6f8;
+  --line:#e2e8f0;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg);
+  color:#1f2937;
+  font:14px/1.75 -apple-system,BlinkMacSystemFont,
+       "Segoe UI","Noto Sans KR",sans-serif;
+}
+.wrap{max-width:1100px;margin:auto;padding:0 18px}
+header{
+  background:linear-gradient(135deg,var(--navy),var(--blue));
+  color:#fff;
+  padding:36px 0;
+}
+header h1{font-size:29px;margin:5px 0}
+header p{margin:4px 0;color:#dbeafe}
+main{padding:22px 0 50px}
+.box,.card{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:22px;
+  margin:16px 0;
+}
+h2,h3{color:var(--navy)}
+.top{
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  align-items:flex-start;
+}
+.tag,.badge{
+  display:inline-block;
+  padding:4px 9px;
+  border-radius:18px;
+  font-size:12px;
+  font-weight:700;
+  margin:2px;
+}
+.tag{background:#eff6ff;color:var(--blue)}
+.missed{background:#fef3c7;color:#92400e}
+.high{background:#fef2f2;color:var(--red)}
+.medium{background:#fff7ed;color:var(--orange)}
+.low{background:#f1f5f9;color:#475569}
+.meta{color:var(--gray);font-size:13px}
+.summary{
+  background:#f8fafc;
+  padding:16px;
+  border-radius:9px;
+  margin:14px 0;
+}
+.summary p{margin:8px 0}
+.posco{
+  background:#ecfdf5;
+  border-left:4px solid var(--green);
+  padding:15px;
+  border-radius:8px;
+  margin:14px 0;
+}
+.link{
+  display:inline-block;
+  background:var(--navy);
+  color:#fff;
+  padding:8px 13px;
+  border-radius:7px;
+  text-decoration:none;
+  font-weight:700;
+}
+.insight,.rank{
+  padding:11px 0;
+  border-bottom:1px solid var(--line);
+}
+.none span{
+  display:inline-block;
+  background:#f1f5f9;
+  padding:5px 8px;
+  margin:3px;
+  border-radius:7px;
+  font-size:12px;
+}
+.filters{display:flex;flex-wrap:wrap;gap:7px;margin:15px 0}
+.filters button{
+  border:1px solid #cbd5e1;
+  background:#fff;
+  border-radius:8px;
+  padding:7px 12px;
+  cursor:pointer;
+}
+.filters button.active{
+  background:var(--navy);
+  color:#fff;
+  border-color:var(--navy);
+}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.stat{
+  background:rgba(255,255,255,.13);
+  padding:9px 14px;
+  border-radius:8px;
+}
+.stat strong{font-size:21px;display:block}
+@media(max-width:650px){
+  .top{display:block}
+  header h1{font-size:23px}
+  .box,.card{padding:16px}
+}
+
+/* Archive briefing layout */
+body{font-size:14px}main.wrap{padding-top:4px}
+h2{font-size:22px;line-height:1.45;margin:12px 0 16px}
+.summary p{margin:9px 0}.summary b{margin-right:6px}
+.top>div{min-width:0}.top>.badge{flex-shrink:0}
+dd{margin:0}dl{display:grid;grid-template-columns:140px 1fr;gap:9px;margin:18px 0}
+dt{font-weight:700;color:#334155}
+.link.secondary{background:#eff6ff;color:var(--blue)}
+.card-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}
+.scope{margin-top:22px;padding:16px 20px}
+.scope summary{font-weight:700;cursor:pointer;color:var(--navy)}
+.scope p{margin:9px 0}.scope-note{font-size:12px}
+.toolbar{padding:16px 0 2px}.filters{margin:10px 0}
+.filter-label{color:var(--gray);font-size:12px;width:65px;align-self:center}
+.search-row{display:flex;gap:8px;margin:10px 0;align-items:center}
+.search-row input{font:inherit;flex:1;min-width:0;border:1px solid #cbd5e1;border-radius:8px;padding:10px 12px;background:white}
+.search-row button{font:inherit;border:1px solid #cbd5e1;border-radius:8px;padding:10px 12px;background:#fff;cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #60a5fa;outline-offset:3px}
+[hidden]{display:none!important}
+#resultCount{margin:4px 0;color:var(--gray);font-size:13px}
+.empty{text-align:center;padding:28px;border:1px dashed #cbd5e1;background:white;border-radius:12px}
+.rank{display:flex;gap:12px;align-items:center;justify-content:space-between}
+.rank a{color:var(--navy);text-decoration:none}.rank a:hover{text-decoration:underline}
+footer{color:var(--gray);padding:18px 0;font-size:12px}footer a{color:var(--blue)}
+@media(max-width:650px){dl{display:block}dt{margin-top:10px}h2{font-size:20px}.rank{align-items:flex-start}.filter-label{width:100%}.top>.badge{margin-top:8px}.scope{padding:14px}.stats{gap:7px}.stat{flex:1;min-width:64px;padding:8px 11px}.filters button{padding:7px 10px}}
+@media print{header{background:#fff;color:#102a43;padding:15px 0}header p{color:#334155}.stat{border:1px solid #cbd5e1}.toolbar{display:none}.card{break-inside:avoid}body{background:#fff}.scope{display:none}}
+</style></head>
+<body><header><div class="wrap"><p>MONOist · 일본 신사업 인텔리전스</p><h1>일본 신사업 뉴스 브리핑 | 2026.12.14</h1><p>주말 통합 · Weekend + Monday</p><p>기본 검색: 2026-12-12 00:00 JST ~ 2026-12-14 08:20 JST · 신규 1건 · 누락 보완 10건</p><div class="stats"><div class="stat"><strong data-stat="all">11</strong>전체</div><div class="stat"><strong data-stat="High">2</strong>High</div><div class="stat"><strong data-stat="Medium">7</strong>Medium</div><div class="stat"><strong data-stat="Low">2</strong>Low</div></div></div></header>
+<main class="wrap"><section class="box"><h2>오늘의 핵심 시사점</h2><div class="insight"><b>소재 판매 이후의 경쟁: 일본제철이 부식 원인 진단을 서비스화</b><br>배관·수처리에서 재질 변경과 정비 주기를 결정하기 전 원인 판정을 지원하는 사례임. 기존 진단 대비 정확도·납기, 실제 보수 판단에 반영된 사례를 먼저 비교할 필요가 있음.</div><div class="insight"><b>제조 AX의 첫 단계: 공장 간 데이터 의미와 책임자를 먼저 맞출 필요</b><br>IVI는 부품표·공정표를 이기종 시스템 간 검증 중이며 UEL은 사내 처리형 검색을 출시했음. 검색 AI 효율과 별개로 마스터 데이터의 의미·권한·이력 관리가 선행돼야 함.</div><div class="insight"><b>닛산 북미 투자: 14억 달러 전체를 배터리 수요로 환산할 수 없음</b><br>투자는 하이브리드와 프레임 차량 양쪽에 배정됐음. 배터리 소재와 자동차강판은 차종별 구매 규모·생산시기·현지 조달 기준을 각각 확인할 필요가 있음.</div></section>
+<nav class="toolbar" aria-label="기사 필터"><div class="filters" data-group="priority"><span class="filter-label">우선순위</span><button type="button" data-value="" aria-pressed="true" class="active">전체</button><button type="button" data-value="High" aria-pressed="false" class="">High</button><button type="button" data-value="Medium" aria-pressed="false" class="">Medium</button><button type="button" data-value="Low" aria-pressed="false" class="">Low</button></div><div class="filters" data-group="coverage"><span class="filter-label">기사 구분</span><button type="button" data-value="" aria-pressed="true" class="active">전체</button><button type="button" data-value="신규" aria-pressed="false" class="">신규</button><button type="button" data-value="누락 보완" aria-pressed="false" class="">누락 보완</button></div><div class="filters" data-group="category"><span class="filter-label">분야</span><button type="button" data-value="" aria-pressed="true" class="active">전체</button><button type="button" data-value="이차전지" aria-pressed="false" class="">이차전지</button><button type="button" data-value="AI·로보틱스·AX" aria-pressed="false" class="">AI·로보틱스·AX</button><button type="button" data-value="GX·전력인프라" aria-pressed="false" class="">GX·전력인프라</button><button type="button" data-value="항공우주·방산·첨단기술" aria-pressed="false" class="">항공우주·방산·첨단기술</button></div><div class="search-row"><input id="query" type="search" aria-label="기업·기술·본문 검색" placeholder="기업명·기술 키워드·기사 본문 검색"><button id="reset" type="button">초기화</button></div><p id="resultCount" aria-live="polite">전체 11건 중 11건 표시</p></nav>
+<article class="card" id="20261214-1" data-category="이차전지" data-coverage="신규" data-priority="Medium">
+<div class="top"><div><span class="tag">신규</span><span class="tag">이차전지</span><h2>닛산, 미국 3개 공장에 14억 달러 투자…e-POWER 하이브리드 현지 생산 추진</h2><div class="meta">실제 공개일: <time datetime="2026-12-14T06:00:00+09:00">2026-12-14 06:00 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> 닛산은 12월 11일 미국 테네시주 2곳과 미시시피주 1곳에 총 14억 달러를 투자한다고 발표했음. 테네시주 스머나·데커드에는 약 7억 달러를 배정해 하이브리드 완성차와 파워트레인 생산을 준비함.</p><p><b>2.</b> 스머나는 2028년 여름부터 e-POWER를 탑재한 신형 Rogue Hybrid 생산을 시작할 계획임. 데커드는 e-POWER와 하이브리드 파워트레인용 생산설비를 갱신할 예정임.</p><p><b>3.</b> 미시시피주 캔턴의 약 7억 달러는 차세대 프레임 SUV와 픽업 생산 체제에 투입될 계획임. 총액을 배터리 투자액으로 볼 수 없으며 셀 구매량·화학계·공급사는 미공개임.</p></div>
+<dl><dt>핵심 기술</dt><dd>e-POWER 하이브리드, 현지 파워트레인 생산 및 프레임 차종 제조</dd><dt>사업화 단계</dt><dd>투자 발표와 생산 준비 계획; Rogue Hybrid 2028년 여름 생산 목표</dd><dt>관련 기업·고객·PoC</dt><dd>닛산, INFINITI, 스머나·데커드·캔턴 공장; 배터리 공급사 미공개</dd><dt>Follow-up</dt><dd>차종별 셀·팩 요구 사양과 조달 시점, 강재 가공·현지화 요건을 공개자료로 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>HEV 현지 생산은 북미 차종별 전지 공급망을 추적할 근거임. 전지 소재와 프레임용 강재 기회는 조달 결정이 서로 다르므로 별도 조사할 필요가 있음.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/14/news040.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a><a class="link secondary" href="https://global.nissannews.com/en/releases/nissan-invests-one-point-four-billion-in-us-manufacturing-to-power-next-generation-suvs-trucks-and-hybrids" target="_blank" rel="noopener noreferrer">기업 발표 ↗</a></div></article>
+<article class="card" id="20261214-2" data-category="항공우주·방산·첨단기술" data-coverage="누락 보완" data-priority="High">
+<div class="top"><div><span class="tag missed">누락 보완</span><span class="tag">항공우주·방산·첨단기술</span><h2>일본제철, 플랜트·배관의 미생물 부식 진단 서비스 개시</h2><div class="meta">실제 공개일: <time datetime="2026-12-11T14:00:00+09:00">2026-12-11 14:00 JST</time></div></div><span class="badge high">High</span></div>
+<div class="summary"><p><b>1.</b> 일본제철은 금속 부식과 관련성이 높은 미생물을 선별하는 진단 기술을 개발했음. 닛테쓰테크놀로지를 통해 12월 1일 상용 서비스를 개시했고, MONOist는 12월 11일 보도했음.</p><p><b>2.</b> 부식 발생 현장에서 채취한 시료의 부식 재현 시험과 미생물 군집 분석을 결합함. 시험 결과를 자체 분석법으로 평가해 부식과 연관성이 높은 요인을 좁히는 방식임.</p><p><b>3.</b> 탄소강뿐 아니라 일부 스테인리스 배관과 수처리 설비에도 미생물 부식이 발생할 수 있음. 서비스 개시는 확인됐으나 고객별 진단 정확도, 처리기간과 보수비 절감 실적은 공개되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>부식 재현 시험과 군집 데이터 기반 중요 요인 분석</dd><dt>사업화 단계</dt><dd>2026년 12월 상용 서비스 개시; 고객 실적 미공개</dd><dt>관련 기업·고객·PoC</dt><dd>일본제철, 닛테쓰테크놀로지; 플랜트·배관·수처리 설비 대상</dd><dt>Follow-up</dt><dd>블라인드 샘플로 기존 분석법 대비 재현성·소요기간을 비교하고, 진단 후 보수 판단까지 연결되는지 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>경쟁사가 소재 공급을 넘어 원인 판정 서비스를 제공하는 사례임. 그룹 설비에서 일반 부식과 미생물 부식의 구분이 재질 선정이나 점검 주기에 어떤 차이를 만드는지 볼 필요가 있음.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/11/news049.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a><a class="link secondary" href="https://www.nipponsteel.com/newsroom/news/2026/20261201_100.html" target="_blank" rel="noopener noreferrer">기업 발표 ↗</a></div></article>
+<article class="card" id="20261214-3" data-category="AI·로보틱스·AX" data-coverage="누락 보완" data-priority="High">
+<div class="top"><div><span class="tag missed">누락 보완</span><span class="tag">AI·로보틱스·AX</span><h2>IVI, 설계·생산 데이터의 의미를 맞춰 연결하는 린 PLM 검증</h2><div class="meta">실제 공개일: <time datetime="2026-12-11T11:00:00+09:00">2026-12-11 11:00 JST</time></div></div><span class="badge high">High</span></div>
+<div class="summary"><p><b>1.</b> 일본 제조업 협의체 IVI는 12월 10일 린 PLM 데이터 연계 플랫폼을 구축하고 데모를 공개했음. 서로 다른 시스템의 필드를 단순 복사하는 대신 PSLX 개념 모델과 연계 프로파일로 의미를 보존하는 방식임.</p><p><b>2.</b> 검증 과제는 공장 간 생산 가능성 검토, 신제품 정보의 ERP 연계, 불량 발생 시 공정 정보 전달의 세 가지임. 예를 들어 Obbligato의 부품표·공정표를 공장 시스템 DIRECTOR6에서 쓸 수 있도록 변환하는 방식임.</p><p><b>3.</b> 2027년 3월까지 검증한 뒤 4월 정식 공개를 추진 중임. 전체 공장의 양산 적용이나 이관 시간·오류율 감소 수치는 확인되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>PSLX 온톨로지, 부품표(BOM)·공정표(BOP)·ERP 매핑</dd><dt>사업화 단계</dt><dd>3개 워킹그룹에서 검증 중; 2027년 4월 공개 예정</dd><dt>관련 기업·고객·PoC</dt><dd>IVI, Obbligato, DIRECTOR6, Visual BOM, mcframe, VPS, Expio</dd><dt>Follow-up</dt><dd>부품·공정 데이터 한 세트를 선정해 필드 매핑 손실, 재전송 오류, 버전 충돌을 측정할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>사업장별 설비·공정 변경 이력과 품질 판정의 연결을 시험할 수 있음. 플랫폼 선정에 앞서 사내 마스터 코드와 의미 매핑을 누가 관리할지 정해야 함.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/11/news065.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div></article>
+<article class="card" id="20261214-4" data-category="AI·로보틱스·AX" data-coverage="누락 보완" data-priority="Medium">
+<div class="top"><div><span class="tag missed">누락 보완</span><span class="tag">AI·로보틱스·AX</span><h2>UEL, 사내 환경에서 기술자료를 검색·요약하고 유사 부품을 추천하는 InforLoom AI 출시</h2><div class="meta">실제 공개일: <time datetime="2026-12-11T13:00:00+09:00">2026-12-11 13:00 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> UEL은 12월 10일 제품정보 관리 시스템 InforLoom의 AI 모듈 공급을 시작했음. 제품·부품 자료를 별도 서비스로 옮기지 않고 이용 기업의 사내 환경에서 처리함.</p><p><b>2.</b> 자연어 검색, 여러 기술문서의 목적별 요약, 유사 부품 추천의 세 기능을 제공함. 3D 모델이 없는 초기 요구사항에도 기존 부품의 속성 및 업무 분류를 비교해 후보를 제시함.</p><p><b>3.</b> 추천 후보는 설계자가 검토하고 채택 여부를 결정하는 구조임. 사례별 탐색 시간, 추천 정확도 및 실제 고객 도입 효과는 기사에서 확인되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>온프레미스 AI, 문서 검색·요약, 속성 기반 부품 추천</dd><dt>사업화 단계</dt><dd>AI 모듈 제공 개시; 신규 고객 효과 미공개</dd><dt>관련 기업·고객·PoC</dt><dd>UEL, InforLoom AI; 설계·기술정보 관리 조직 대상</dd><dt>Follow-up</dt><dd>상위 후보 적중률, 근거 찾기 시간, 원문 접근 권한 상속, GPU 운영비를 현행 방식과 비교할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>폐쇄망 설계자료와 품질 이력의 검색·재사용 후보임. 외부 전송이 없어도 원문 접근 권한이 요약·추천 결과에 그대로 적용되는지 검증할 필요가 있음.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/11/news026.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div></article>
+<article class="card" id="20261214-5" data-category="AI·로보틱스·AX" data-coverage="누락 보완" data-priority="Medium">
+<div class="top"><div><span class="tag missed">누락 보완</span><span class="tag">AI·로보틱스·AX</span><h2>IFS·NEC, 일본 내 저장·처리·백업을 적용한 산업용 AI 클라우드 공개</h2><div class="meta">실제 공개일: <time datetime="2026-12-11T10:00:00+09:00">2026-12-11 10:00 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> IFS Japan은 12월 10일 일본 시장용 IFS Cloud Kaname를 발표했음. 제조·에너지 등 중요 산업의 데이터 저장, 처리 및 백업을 일본 내에서 수행하도록 설계했음.</p><p><b>2.</b> 기존 클라우드 ERP인 IFS Cloud를 Microsoft Azure 위에 구성하고, 현지화에는 NEC가 협력했음. 접근은 일본 내 IFS 팀과 인가 담당자로 제한하고 일본어 상시 지원을 제공한다는 설명임.</p><p><b>3.</b> 주요 고객군은 제조·항공우주·에너지 사업자이며, 이번 보도는 상품 발표 단계임. Kaname 도입 신규 고객의 실운영 범위와 복구 성과는 공개되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>일본 내 데이터 처리·백업, 산업 ERP·AI 연계, 운영자 접근 통제</dd><dt>사업화 단계</dt><dd>일본 전용 상품 발표; 도입 성과 미공개</dd><dt>관련 기업·고객·PoC</dt><dd>IFS Japan, NEC, Microsoft Azure; 제조·항공우주·에너지 대상</dd><dt>Follow-up</dt><dd>로그·백업·하위처리자의 실제 데이터 경로와 장애 복구 조건, 표준 ERP 연계 비용을 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>일본 사업장이 현장 데이터의 역외 이전을 제한하는 경우 비교 후보임. 국내 리전 사용만으로 고객 계약이나 수출통제 요건을 충족한다고 볼 수는 없음.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/11/news058.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div></article>
+<article class="card" id="20261214-6" data-category="AI·로보틱스·AX" data-coverage="누락 보완" data-priority="Low">
+<div class="top"><div><span class="tag missed">누락 보완</span><span class="tag">AI·로보틱스·AX</span><h2>TOPPAN, 제조·물류 기업용 AI 보안 운영 지원 서비스 개시</h2><div class="meta">실제 공개일: <time datetime="2026-12-11T16:00:00+09:00">2026-12-11 16:00 JST</time></div></div><span class="badge low">Low</span></div>
+<div class="summary"><p><b>1.</b> TOPPAN은 12월 10일 자체 시스템 개발 현장에서 활용한 분석 도구를 기반으로 AI 보안 지원 서비스를 출시했음. 제조·물류·자동차 관련 기업을 대상으로 운영 및 개발 단계의 방어 업무를 지원함.</p><p><b>2.</b> 소프트웨어 부품표(SBOM) 관리, 위험 우선순위 분류, 사고 초기 대응 등 기능을 개별 또는 묶음으로 제공함. 외부 지원과 고객팀의 판단을 결합하는 서비스 모델임.</p><p><b>3.</b> 2030회계연도 관련 수주 포함 매출 약 10억 엔은 회사 목표임. 실제 매출이나 독립 검증된 운영 성과로 해석할 수 없음.</p></div>
+<dl><dt>핵심 기술</dt><dd>SBOM 분석·리스크 분류와 보안 사고 초기 대응 지원</dd><dt>사업화 단계</dt><dd>상용 서비스 제공 시작; 매출 목표 별도</dd><dt>관련 기업·고객·PoC</dt><dd>TOPPAN; 제조·물류·자동차 업종 대상, 신규 계약 고객 미공개</dd><dt>Follow-up</dt><dd>SBOM 데이터 반출 조건과 오탐 재검토 체계, 담당자 대응 시간, IT와 OT 범위를 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>그룹 공급망 소프트웨어 목록과 대응 책임을 정리한 이후 보안 운영 벤치마크로 볼 수 있음. 현장 제어망까지 적용할 수 있는지는 공개 보도로 판별할 수 없음.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div></article>
+<article class="card" id="20261214-7" data-category="AI·로보틱스·AX" data-coverage="누락 보완" data-priority="Low">
+<div class="top"><div><span class="tag missed">누락 보완</span><span class="tag">AI·로보틱스·AX</span><h2>가트너, 2029년 다기능 로봇이 스마트 로보틱스 시장의 최대 분야가 될 것으로 전망</h2><div class="meta">실제 공개일: <time datetime="2026-12-11T14:30:00+09:00">2026-12-11 14:30 JST</time></div></div><span class="badge low">Low</span></div>
+<div class="summary"><p><b>1.</b> 가트너는 소프트웨어·하드웨어·서비스를 포함한 기업용 스마트 로보틱스 세계 시장이 2027년 540억 달러에 이를 것으로 전망했음. 2026년 대비 28.6% 증가한다는 추정으로 확정 실적은 아님.</p><p><b>2.</b> 다기능 로봇에는 휴머노이드, 사족보행 로봇, 협동로봇 등이 포함됨. 가트너는 해당 범주가 2029년부터 약 45%로 최대 비중을 차지할 것으로 내다봤음.</p><p><b>3.</b> 현장 지시나 시범으로 작업 범위를 바꿀 수 있는 점을 다기능 로봇의 특징으로 제시했음. 분야 전체 전망은 특정 휴머노이드의 양산·보급이나 개별 공장의 ROI를 의미하지 않음.</p></div>
+<dl><dt>핵심 기술</dt><dd>다기능 로봇·협동로봇·휴머노이드·AMR 시장 구분</dd><dt>사업화 단계</dt><dd>시장 전망; 제품 실증 또는 수주 발표 아님</dd><dt>관련 기업·고객·PoC</dt><dd>Gartner; 관련 단일 공급사·실증 고객 없음</dd><dt>Follow-up</dt><dd>공급사별 실제 유료 가동 설치대수와 작업 전환 소요시간·공정별 비용을 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>금속 공정에는 단일 작업 자동화가 더 경제적일 수 있음. 다기능형은 작업 전환 빈도·안전·재교육 공수를 포함해 단일 기능형과 비교하는 것이 타당함.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/11/news076.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div></article>
+<article class="card" id="20261214-8" data-category="항공우주·방산·첨단기술" data-coverage="누락 보완" data-priority="Medium">
+<div class="top"><div><span class="tag missed">누락 보완</span><span class="tag">항공우주·방산·첨단기술</span><h2>세렌딕스·JR서일본, 3D 프린팅 철도 승강장 구조체 검토 착수</h2><div class="meta">실제 공개일: <time datetime="2026-12-11T17:00:00+09:00">2026-12-11 17:00 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> 건설 기술기업 세렌딕스는 JR서일본그룹과 3D 프린팅을 활용한 승강장 구조체의 실용화 검토에 착수했음. 앞서 운영을 시작한 하쓰시마역 건물과는 적용 대상이 다른 프로젝트임.</p><p><b>2.</b> 바닥판 아래 지지부를 프린팅하고 V자형 다리 사이에 대피·점검 공간을 두는 구상임. 공장 제작 후 현장에 운반해 짧은 야간 작업시간에 설치하는 방식을 제안했음.</p><p><b>3.</b> 개략 설계를 완료했으며 실물 크기 시험체로 하중 시험을 실시할 계획임. 적용 역·노선은 미정으로, 안전기준 충족과 공기 단축은 아직 검증되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>건설용 적층 제조, 프리패브 승강장 지지부, 실물 하중 시험</dd><dt>사업화 단계</dt><dd>개략 설계·특허 출원; 실물 시험 예정</dd><dt>관련 기업·고객·PoC</dt><dd>세렌딕스, JR서일본그룹; 승강장 적용 장소 미정</dd><dt>Follow-up</dt><dd>하중·피로·내후 결과, 프린팅 부재 접합·철근 요구, 표준 프리캐스트 대비 설치비를 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>철도 시설 갱신의 공장 제작과 야간 조립은 건설·강재 협업 검토 대상임. 기존 프리캐스트 대비 총공사비와 보강재 수요는 검증 전임.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/11/news085.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div></article>
+<article class="card" id="20261214-9" data-category="항공우주·방산·첨단기술" data-coverage="누락 보완" data-priority="Medium">
+<div class="top"><div><span class="tag missed">누락 보완</span><span class="tag">항공우주·방산·첨단기술</span><h2>NEC, 야외 양자키분배 실증 공개…QuEra와 소재 개발 적용 공동 검토</h2><div class="meta">실제 공개일: <time datetime="2026-12-11T09:00:00+09:00">2026-12-11 09:00 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> NEC는 기술 행사에서 연속변수 양자키분배를 적용한 야외 자유공간 실증을 소개했음. 맑은 날 왕복 340m에서 확인한 결과이며, 상업 통신망이나 위성 링크에서 검증한 것은 아님.</p><p><b>2.</b> 기존 네트워크의 대규모 변경 없이 양자키분배 장치를 연결하는 별도 시험도 공개했음. 이는 네트워크 실증이고 양자 컴퓨팅의 연산 성능을 증명하는 결과는 아님.</p><p><b>3.</b> NEC는 중성원자 방식 양자 컴퓨터를 개발하는 QuEra와 산업 적용 검토를 위한 양해각서를 체결했음. 소재 개발 등 후보 과제를 논의하는 단계로 고전 컴퓨팅 대비 성능 우위나 상용 실적은 발표하지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>연속변수 양자키분배(CV-QKD), 자유공간 광통신, 중성원자 양자 컴퓨팅 공동 검토</dd><dt>사업화 단계</dt><dd>양자통신 야외 실증; 소재 적용은 MOU·검토 단계</dd><dt>관련 기업·고객·PoC</dt><dd>NEC, QuEra Computing; 소재 개발 고객 PoC 미공개</dd><dt>Follow-up</dt><dd>공동 검토의 구체 소재 과제, 고전 시뮬레이션 대조값, 정확도·계산시간·비용 조건을 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>양자 소재 개발은 계산 대상과 고전 기준선을 명시할 수 있을 때만 PoC 타당성이 있음. 양자통신 데모와 소재 탐색 투자는 별개로 판단할 필요가 있음.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/11/news042.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a><a class="link secondary" href="https://jpn.nec.com/press/202612/20261207_02.html" target="_blank" rel="noopener noreferrer">기업 발표 ↗</a></div></article>
+<article class="card" id="20261214-10" data-category="항공우주·방산·첨단기술" data-coverage="누락 보완" data-priority="Medium">
+<div class="top"><div><span class="tag missed">누락 보완</span><span class="tag">항공우주·방산·첨단기술</span><h2>스즈키·SkyDrive, 전동 수직이착륙기 양산 협력과 국내 서비스 계획 공개</h2><div class="meta">실제 공개일: <time datetime="2026-12-11T07:30:00+09:00">2026-12-11 07:30 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> 스즈키는 12월 10일 SkyDrive, 미국 Glydways와 개최한 설명회에서 공중과 지상의 신규 이동 사업을 소개했음. SkyDrive의 전동 수직이착륙기와 Glydways의 소형 자율주행 전기차를 별개 사업 모델로 공개했음.</p><p><b>2.</b> SkyDrive는 멀티로터형 기체를 개발 중이며 300회 넘는 시험 비행을 수행했다고 설명했음. 시험 비행 실적과 형식증명 확보는 별개이며 항공당국 심사를 위해 안전성 입증을 추진 중임.</p><p><b>3.</b> 스즈키는 출자 및 인력 파견을 통해 양산 개발을 돕고 있음. SkyDrive는 2028년 일본 서비스 개시를 목표로 하나, 상업 운항·기체 인도 실적이나 배터리 조달처는 해당 보도에서 확인되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>멀티로터 전동 수직이착륙기, 전기 추진, 항공인증 및 양산 개발</dd><dt>사업화 단계</dt><dd>시험비행·형식증명 대응; 일본 서비스 목표 2028년</dd><dt>관련 기업·고객·PoC</dt><dd>스즈키, SkyDrive, Glydways, 일본 국토교통성 항공국</dd><dt>Follow-up</dt><dd>형식증명 시험 일정, 양산 BOM, 배터리 안전 기준과 공급사 선정 절차 확인이 필요함.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>경량·내열 소재, 전기 추진 부품 및 배터리의 요구 규격을 추적할 후보임. 고객 인증 및 생산량이 확정되기 전 수요를 전제로 투자할 단계는 아님.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/11/news055.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div></article>
+<article class="card" id="20261214-11" data-category="항공우주·방산·첨단기술" data-coverage="누락 보완" data-priority="Medium">
+<div class="top"><div><span class="tag missed">누락 보완</span><span class="tag">항공우주·방산·첨단기술</span><h2>토요보MC, 248nm 노광용 PLA 필름과 고분자량 PPE 바니시 공개</h2><div class="meta">실제 공개일: <time datetime="2026-12-11T07:00:00+09:00">2026-12-11 07:00 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> 토요보MC는 SEMICON Japan에서 드라이필름 레지스트용 PLA 베이스 필름과 유기용제에 녹는 PPE 바니시를 개발품으로 공개했음. 두 소재는 노광 공정과 절연 코팅이라는 서로 다른 적용처를 겨냥함.</p><p><b>2.</b> PLA 필름은 248nm KrF 노광에서 투과성·낮은 굴절률을 활용해 패널 패키지 배선 미세화를 지원하려는 제품임. 전시 설명에서 문의가 언급됐으나 고객 양산라인의 수율과 대면적 균일도는 공개되지 않았음.</p><p><b>3.</b> PPE는 고분자량으로 박리 시 깨짐을 줄이는 방향이며, 회사는 실험실에서 10μm 막을 만들었다고 설명했음. 양산 계획은 2029년 이후로, 현재는 고객 양산 채택으로 볼 수 없음.</p></div>
+<dl><dt>핵심 기술</dt><dd>심자외선 투과 PLA 베이스 필름, 절연용 고분자량 PPE, 박막 공정</dd><dt>사업화 단계</dt><dd>전시 개발품; PPE 실험실 박막 형성, 양산 예정 2029년 이후</dd><dt>관련 기업·고객·PoC</dt><dd>토요보MC, SEMICON Japan; 후공정 기판·필름 고객 미공개</dd><dt>Follow-up</dt><dd>KrF 노광 선폭·결함밀도, PPE 기판 접착·열사이클 성능 및 샘플 평가 일정을 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>반도체 후공정 소재 수요를 볼 때 수지 물성 외에 노광 공정 호환, 박리, 대면적 수율이 중요함. 그룹의 단기 진입보다는 고객 요구 사양을 분리해서 파악할 사례임.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/11/news024.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div></article>
+<p id="empty" class="empty" role="status" hidden>검색 조건에 맞는 기사가 없음. 필터나 검색어를 변경하거나 초기화할 수 있음.</p>
+<section class="box"><h2>우선순위 종합</h2><p class="meta">우선순위는 공개자료에 따른 후속 조사 순서이며 투자 권고가 아님.</p><div class="rank"><div><a href="#20261214-2"><b>1. 일본제철, 플랜트·배관의 미생물 부식 진단 서비스 개시</b></a><br><span class="meta">경쟁사의 서비스 출시가 확인됐으며 설비 보전과 소재 기술지원 양쪽에 비교 가치가 있음.</span></div><span class="badge high">High</span></div><div class="rank"><div><a href="#20261214-3"><b>2. IVI, 설계·생산 데이터의 의미를 맞춰 연결하는 린 PLM 검증</b></a><br><span class="meta">공장 간 상호 운용 검증이 구체적이어서 그룹 제조 데이터 표준 사례로 비교할 가치가 있음.</span></div><span class="badge high">High</span></div><div class="rank"><div><a href="#20261214-1"><b>3. 닛산, 미국 3개 공장에 14억 달러 투자…e-POWER 하이브리드 현지 생산 추진</b></a><br><span class="meta">구체적인 생산 일정은 확인됐으나 셀과 소재 채택 정보는 없음.</span></div><span class="badge medium">Medium</span></div><div class="rank"><div><a href="#20261214-4"><b>4. UEL, 사내 환경에서 기술자료를 검색·요약하고 유사 부품을 추천하는 InforLoom AI 출시</b></a><br><span class="meta">상용 제품을 비교할 수 있으나 검색 품질·운영비 실측은 필요함.</span></div><span class="badge medium">Medium</span></div><div class="rank"><div><a href="#20261214-5"><b>5. IFS·NEC, 일본 내 저장·처리·백업을 적용한 산업용 AI 클라우드 공개</b></a><br><span class="meta">데이터 소재지 요건이 구체적이지만 고객의 실제 계약·운영 범위를 확인해야 함.</span></div><span class="badge medium">Medium</span></div><div class="rank"><div><a href="#20261214-8"><b>6. 세렌딕스·JR서일본, 3D 프린팅 철도 승강장 구조체 검토 착수</b></a><br><span class="meta">일본 딥테크의 고객 공동 검토이나 승강장 도입은 미확정임.</span></div><span class="badge medium">Medium</span></div><div class="rank"><div><a href="#20261214-9"><b>7. NEC, 야외 양자키분배 실증 공개…QuEra와 소재 개발 적용 공동 검토</b></a><br><span class="meta">통신은 측정값이 있으나 소재 양자계산은 아직 협의 단계임.</span></div><span class="badge medium">Medium</span></div><div class="rank"><div><a href="#20261214-10"><b>8. 스즈키·SkyDrive, 전동 수직이착륙기 양산 협력과 국내 서비스 계획 공개</b></a><br><span class="meta">금요일 기존 마감 전 공개된 일본 항공 딥테크의 구체적인 인증 일정과 사업 목표를 보완했음.</span></div><span class="badge medium">Medium</span></div><div class="rank"><div><a href="#20261214-11"><b>9. 토요보MC, 248nm 노광용 PLA 필름과 고분자량 PPE 바니시 공개</b></a><br><span class="meta">마감 전 공개된 후공정 소재 개발품을 보완했으며 수율과 인증은 확인 필요함.</span></div><span class="badge medium">Medium</span></div><div class="rank"><div><a href="#20261214-6"><b>10. TOPPAN, 제조·물류 기업용 AI 보안 운영 지원 서비스 개시</b></a><br><span class="meta">운영 서비스 비교용이며 현장 제어망 도입·효과 근거는 부족함.</span></div><span class="badge low">Low</span></div><div class="rank"><div><a href="#20261214-7"><b>11. 가트너, 2029년 다기능 로봇이 스마트 로보틱스 시장의 최대 분야가 될 것으로 전망</b></a><br><span class="meta">시장 감지용이며 특정 로봇 도입을 정당화하는 수치가 아님.</span></div><span class="badge low">Low</span></div></section>
+<section class="box none"><h2>조사 범위 내 신규 기사 미확인 분야</h2><p><span>이차전지: 닛산 하이브리드 생산계획 외 셀·전고체·LFP·LMR·NCM·전극·전해질·분리막·제조장치·리사이클의 신규 기술실증 또는 공급계약 미확인</span></p><p><span>GX·전력인프라: CCUS·수소·암모니아·SAF·e-Fuel·페로브스카이트·전력망·ESS의 신규 적합 사업·실증 기사 미확인</span></p><p><span>AI·로보틱스·AX: 휴머노이드가 시장 전망에 포함됐으나 별도 신규 고객 실증은 미확인. 모바일 매니퓰레이터·머신비전 신규 양산 채택도 미확인</span></p><p><span>항공우주·방산·첨단기술: 항공 eVTOL·양자·소재 개발 외 신규 방산소재·우주사업·핵융합 실증 기사 미확인</span></p><p class="meta">미확인은 해당 기간의 조사 매체와 주제 범위에 한정됨.</p></section>
+<details class="box scope"><summary>조사 범위·출처 확인 기준</summary><p>주말·월요일 기본 검색: 2026-12-12 00:00 JST ~ 2026-12-14 08:20 JST. 금요일 검색 마감(2026-12-11 08:17 JST) 이후 토요일 00:00 전까지 별도 조사했음.</p><p>주말(12월 12일~13일)에 사업 검토 기준을 충족한 신규 기사는 확인되지 않았음. 12월 14일 신규 1건과 금요일 미수록 중요 기사 10건을 포함했음. 금요일 마감 전 기사 2건은 별도 중요 누락으로 보완했음.</p><p>MONOist <a href="https://monoist.itmedia.co.jp/">홈페이지</a>와 <a href="https://monoist.itmedia.co.jp/mn/subtop/archive/">12월 기사 목록</a>, 분야별 웹 검색, 기사 원문을 대조했음. 기존 발행본의 원문 URL과 제목을 비교했으며, 주간 재편집, 단순 홍보, 일반 해설, 일상적 리콜, 기존 수록 사례의 반복 보도는 제외했음. 닛산·일본제철·NEC는 기업 발표도 확인했음.</p><p class="meta">기업 발표·실증 날짜와 기사 공개일, 사실과 사업적 해석을 구분했음.</p></details>
+<footer><a href="../index.html">← 뉴스 아카이브</a> · 공개자료에 근거해 작성했음.</footer></main>
+<script type="application/json" id="report-data">{
+  "report_date": "2026-12-14",
+  "generated_at": "2026-12-14T08:22:53+09:00",
+  "search_window": {
+    "start": "2026-12-12T00:00:00+09:00",
+    "end": "2026-12-14T08:20:23+09:00",
+    "timezone": "Asia/Tokyo",
+    "friday_gap": {
+      "start": "2026-12-11T08:17:44+09:00",
+      "end": "2026-12-12T00:00:00+09:00"
+    },
+    "note": "주말(12월 12일~13일)에 사업 검토 기준을 충족한 신규 기사는 확인되지 않았음. 12월 14일 신규 1건과 금요일 미수록 중요 기사 10건을 포함했음. 금요일 마감 전 기사 2건은 별도 중요 누락으로 보완했음."
+  },
+  "articles": [
+    {
+      "id": "20261214-1",
+      "category": "이차전지",
+      "title": "닛산, 미국 3개 공장에 14억 달러 투자…e-POWER 하이브리드 현지 생산 추진",
+      "published_at": "2026-12-14T06:00:00+09:00",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news040.html",
+      "summary": [
+        "닛산은 12월 11일 미국 테네시주 2곳과 미시시피주 1곳에 총 14억 달러를 투자한다고 발표했음. 테네시주 스머나·데커드에는 약 7억 달러를 배정해 하이브리드 완성차와 파워트레인 생산을 준비함.",
+        "스머나는 2028년 여름부터 e-POWER를 탑재한 신형 Rogue Hybrid 생산을 시작할 계획임. 데커드는 e-POWER와 하이브리드 파워트레인용 생산설비를 갱신할 예정임.",
+        "미시시피주 캔턴의 약 7억 달러는 차세대 프레임 SUV와 픽업 생산 체제에 투입될 계획임. 총액을 배터리 투자액으로 볼 수 없으며 셀 구매량·화학계·공급사는 미공개임."
+      ],
+      "core_technology": "e-POWER 하이브리드, 현지 파워트레인 생산 및 프레임 차종 제조",
+      "commercialization_stage": "투자 발표와 생산 준비 계획; Rogue Hybrid 2028년 여름 생산 목표",
+      "related_entities": "닛산, INFINITI, 스머나·데커드·캔턴 공장; 배터리 공급사 미공개",
+      "posco_implications": "HEV 현지 생산은 북미 차종별 전지 공급망을 추적할 근거임. 전지 소재와 프레임용 강재 기회는 조달 결정이 서로 다르므로 별도 조사할 필요가 있음.",
+      "priority": "Medium",
+      "follow_up": "차종별 셀·팩 요구 사양과 조달 시점, 강재 가공·현지화 요건을 공개자료로 확인할 필요가 있음.",
+      "coverage": "신규",
+      "supporting_url": "https://global.nissannews.com/en/releases/nissan-invests-one-point-four-billion-in-us-manufacturing-to-power-next-generation-suvs-trucks-and-hybrids"
+    },
+    {
+      "id": "20261214-2",
+      "category": "항공우주·방산·첨단기술",
+      "title": "일본제철, 플랜트·배관의 미생물 부식 진단 서비스 개시",
+      "published_at": "2026-12-11T14:00:00+09:00",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news049.html",
+      "summary": [
+        "일본제철은 금속 부식과 관련성이 높은 미생물을 선별하는 진단 기술을 개발했음. 닛테쓰테크놀로지를 통해 12월 1일 상용 서비스를 개시했고, MONOist는 12월 11일 보도했음.",
+        "부식 발생 현장에서 채취한 시료의 부식 재현 시험과 미생물 군집 분석을 결합함. 시험 결과를 자체 분석법으로 평가해 부식과 연관성이 높은 요인을 좁히는 방식임.",
+        "탄소강뿐 아니라 일부 스테인리스 배관과 수처리 설비에도 미생물 부식이 발생할 수 있음. 서비스 개시는 확인됐으나 고객별 진단 정확도, 처리기간과 보수비 절감 실적은 공개되지 않았음."
+      ],
+      "core_technology": "부식 재현 시험과 군집 데이터 기반 중요 요인 분석",
+      "commercialization_stage": "2026년 12월 상용 서비스 개시; 고객 실적 미공개",
+      "related_entities": "일본제철, 닛테쓰테크놀로지; 플랜트·배관·수처리 설비 대상",
+      "posco_implications": "경쟁사가 소재 공급을 넘어 원인 판정 서비스를 제공하는 사례임. 그룹 설비에서 일반 부식과 미생물 부식의 구분이 재질 선정이나 점검 주기에 어떤 차이를 만드는지 볼 필요가 있음.",
+      "priority": "High",
+      "follow_up": "블라인드 샘플로 기존 분석법 대비 재현성·소요기간을 비교하고, 진단 후 보수 판단까지 연결되는지 확인할 필요가 있음.",
+      "coverage": "누락 보완",
+      "supporting_url": "https://www.nipponsteel.com/newsroom/news/2026/20261201_100.html"
+    },
+    {
+      "id": "20261214-3",
+      "category": "AI·로보틱스·AX",
+      "title": "IVI, 설계·생산 데이터의 의미를 맞춰 연결하는 린 PLM 검증",
+      "published_at": "2026-12-11T11:00:00+09:00",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news065.html",
+      "summary": [
+        "일본 제조업 협의체 IVI는 12월 10일 린 PLM 데이터 연계 플랫폼을 구축하고 데모를 공개했음. 서로 다른 시스템의 필드를 단순 복사하는 대신 PSLX 개념 모델과 연계 프로파일로 의미를 보존하는 방식임.",
+        "검증 과제는 공장 간 생산 가능성 검토, 신제품 정보의 ERP 연계, 불량 발생 시 공정 정보 전달의 세 가지임. 예를 들어 Obbligato의 부품표·공정표를 공장 시스템 DIRECTOR6에서 쓸 수 있도록 변환하는 방식임.",
+        "2027년 3월까지 검증한 뒤 4월 정식 공개를 추진 중임. 전체 공장의 양산 적용이나 이관 시간·오류율 감소 수치는 확인되지 않았음."
+      ],
+      "core_technology": "PSLX 온톨로지, 부품표(BOM)·공정표(BOP)·ERP 매핑",
+      "commercialization_stage": "3개 워킹그룹에서 검증 중; 2027년 4월 공개 예정",
+      "related_entities": "IVI, Obbligato, DIRECTOR6, Visual BOM, mcframe, VPS, Expio",
+      "posco_implications": "사업장별 설비·공정 변경 이력과 품질 판정의 연결을 시험할 수 있음. 플랫폼 선정에 앞서 사내 마스터 코드와 의미 매핑을 누가 관리할지 정해야 함.",
+      "priority": "High",
+      "follow_up": "부품·공정 데이터 한 세트를 선정해 필드 매핑 손실, 재전송 오류, 버전 충돌을 측정할 필요가 있음.",
+      "coverage": "누락 보완"
+    },
+    {
+      "id": "20261214-4",
+      "category": "AI·로보틱스·AX",
+      "title": "UEL, 사내 환경에서 기술자료를 검색·요약하고 유사 부품을 추천하는 InforLoom AI 출시",
+      "published_at": "2026-12-11T13:00:00+09:00",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news026.html",
+      "summary": [
+        "UEL은 12월 10일 제품정보 관리 시스템 InforLoom의 AI 모듈 공급을 시작했음. 제품·부품 자료를 별도 서비스로 옮기지 않고 이용 기업의 사내 환경에서 처리함.",
+        "자연어 검색, 여러 기술문서의 목적별 요약, 유사 부품 추천의 세 기능을 제공함. 3D 모델이 없는 초기 요구사항에도 기존 부품의 속성 및 업무 분류를 비교해 후보를 제시함.",
+        "추천 후보는 설계자가 검토하고 채택 여부를 결정하는 구조임. 사례별 탐색 시간, 추천 정확도 및 실제 고객 도입 효과는 기사에서 확인되지 않았음."
+      ],
+      "core_technology": "온프레미스 AI, 문서 검색·요약, 속성 기반 부품 추천",
+      "commercialization_stage": "AI 모듈 제공 개시; 신규 고객 효과 미공개",
+      "related_entities": "UEL, InforLoom AI; 설계·기술정보 관리 조직 대상",
+      "posco_implications": "폐쇄망 설계자료와 품질 이력의 검색·재사용 후보임. 외부 전송이 없어도 원문 접근 권한이 요약·추천 결과에 그대로 적용되는지 검증할 필요가 있음.",
+      "priority": "Medium",
+      "follow_up": "상위 후보 적중률, 근거 찾기 시간, 원문 접근 권한 상속, GPU 운영비를 현행 방식과 비교할 필요가 있음.",
+      "coverage": "누락 보완"
+    },
+    {
+      "id": "20261214-5",
+      "category": "AI·로보틱스·AX",
+      "title": "IFS·NEC, 일본 내 저장·처리·백업을 적용한 산업용 AI 클라우드 공개",
+      "published_at": "2026-12-11T10:00:00+09:00",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news058.html",
+      "summary": [
+        "IFS Japan은 12월 10일 일본 시장용 IFS Cloud Kaname를 발표했음. 제조·에너지 등 중요 산업의 데이터 저장, 처리 및 백업을 일본 내에서 수행하도록 설계했음.",
+        "기존 클라우드 ERP인 IFS Cloud를 Microsoft Azure 위에 구성하고, 현지화에는 NEC가 협력했음. 접근은 일본 내 IFS 팀과 인가 담당자로 제한하고 일본어 상시 지원을 제공한다는 설명임.",
+        "주요 고객군은 제조·항공우주·에너지 사업자이며, 이번 보도는 상품 발표 단계임. Kaname 도입 신규 고객의 실운영 범위와 복구 성과는 공개되지 않았음."
+      ],
+      "core_technology": "일본 내 데이터 처리·백업, 산업 ERP·AI 연계, 운영자 접근 통제",
+      "commercialization_stage": "일본 전용 상품 발표; 도입 성과 미공개",
+      "related_entities": "IFS Japan, NEC, Microsoft Azure; 제조·항공우주·에너지 대상",
+      "posco_implications": "일본 사업장이 현장 데이터의 역외 이전을 제한하는 경우 비교 후보임. 국내 리전 사용만으로 고객 계약이나 수출통제 요건을 충족한다고 볼 수는 없음.",
+      "priority": "Medium",
+      "follow_up": "로그·백업·하위처리자의 실제 데이터 경로와 장애 복구 조건, 표준 ERP 연계 비용을 확인할 필요가 있음.",
+      "coverage": "누락 보완"
+    },
+    {
+      "id": "20261214-6",
+      "category": "AI·로보틱스·AX",
+      "title": "TOPPAN, 제조·물류 기업용 AI 보안 운영 지원 서비스 개시",
+      "published_at": "2026-12-11T16:00:00+09:00",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html",
+      "summary": [
+        "TOPPAN은 12월 10일 자체 시스템 개발 현장에서 활용한 분석 도구를 기반으로 AI 보안 지원 서비스를 출시했음. 제조·물류·자동차 관련 기업을 대상으로 운영 및 개발 단계의 방어 업무를 지원함.",
+        "소프트웨어 부품표(SBOM) 관리, 위험 우선순위 분류, 사고 초기 대응 등 기능을 개별 또는 묶음으로 제공함. 외부 지원과 고객팀의 판단을 결합하는 서비스 모델임.",
+        "2030회계연도 관련 수주 포함 매출 약 10억 엔은 회사 목표임. 실제 매출이나 독립 검증된 운영 성과로 해석할 수 없음."
+      ],
+      "core_technology": "SBOM 분석·리스크 분류와 보안 사고 초기 대응 지원",
+      "commercialization_stage": "상용 서비스 제공 시작; 매출 목표 별도",
+      "related_entities": "TOPPAN; 제조·물류·자동차 업종 대상, 신규 계약 고객 미공개",
+      "posco_implications": "그룹 공급망 소프트웨어 목록과 대응 책임을 정리한 이후 보안 운영 벤치마크로 볼 수 있음. 현장 제어망까지 적용할 수 있는지는 공개 보도로 판별할 수 없음.",
+      "priority": "Low",
+      "follow_up": "SBOM 데이터 반출 조건과 오탐 재검토 체계, 담당자 대응 시간, IT와 OT 범위를 확인할 필요가 있음.",
+      "coverage": "누락 보완"
+    },
+    {
+      "id": "20261214-7",
+      "category": "AI·로보틱스·AX",
+      "title": "가트너, 2029년 다기능 로봇이 스마트 로보틱스 시장의 최대 분야가 될 것으로 전망",
+      "published_at": "2026-12-11T14:30:00+09:00",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news076.html",
+      "summary": [
+        "가트너는 소프트웨어·하드웨어·서비스를 포함한 기업용 스마트 로보틱스 세계 시장이 2027년 540억 달러에 이를 것으로 전망했음. 2026년 대비 28.6% 증가한다는 추정으로 확정 실적은 아님.",
+        "다기능 로봇에는 휴머노이드, 사족보행 로봇, 협동로봇 등이 포함됨. 가트너는 해당 범주가 2029년부터 약 45%로 최대 비중을 차지할 것으로 내다봤음.",
+        "현장 지시나 시범으로 작업 범위를 바꿀 수 있는 점을 다기능 로봇의 특징으로 제시했음. 분야 전체 전망은 특정 휴머노이드의 양산·보급이나 개별 공장의 ROI를 의미하지 않음."
+      ],
+      "core_technology": "다기능 로봇·협동로봇·휴머노이드·AMR 시장 구분",
+      "commercialization_stage": "시장 전망; 제품 실증 또는 수주 발표 아님",
+      "related_entities": "Gartner; 관련 단일 공급사·실증 고객 없음",
+      "posco_implications": "금속 공정에는 단일 작업 자동화가 더 경제적일 수 있음. 다기능형은 작업 전환 빈도·안전·재교육 공수를 포함해 단일 기능형과 비교하는 것이 타당함.",
+      "priority": "Low",
+      "follow_up": "공급사별 실제 유료 가동 설치대수와 작업 전환 소요시간·공정별 비용을 확인할 필요가 있음.",
+      "coverage": "누락 보완"
+    },
+    {
+      "id": "20261214-8",
+      "category": "항공우주·방산·첨단기술",
+      "title": "세렌딕스·JR서일본, 3D 프린팅 철도 승강장 구조체 검토 착수",
+      "published_at": "2026-12-11T17:00:00+09:00",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news085.html",
+      "summary": [
+        "건설 기술기업 세렌딕스는 JR서일본그룹과 3D 프린팅을 활용한 승강장 구조체의 실용화 검토에 착수했음. 앞서 운영을 시작한 하쓰시마역 건물과는 적용 대상이 다른 프로젝트임.",
+        "바닥판 아래 지지부를 프린팅하고 V자형 다리 사이에 대피·점검 공간을 두는 구상임. 공장 제작 후 현장에 운반해 짧은 야간 작업시간에 설치하는 방식을 제안했음.",
+        "개략 설계를 완료했으며 실물 크기 시험체로 하중 시험을 실시할 계획임. 적용 역·노선은 미정으로, 안전기준 충족과 공기 단축은 아직 검증되지 않았음."
+      ],
+      "core_technology": "건설용 적층 제조, 프리패브 승강장 지지부, 실물 하중 시험",
+      "commercialization_stage": "개략 설계·특허 출원; 실물 시험 예정",
+      "related_entities": "세렌딕스, JR서일본그룹; 승강장 적용 장소 미정",
+      "posco_implications": "철도 시설 갱신의 공장 제작과 야간 조립은 건설·강재 협업 검토 대상임. 기존 프리캐스트 대비 총공사비와 보강재 수요는 검증 전임.",
+      "priority": "Medium",
+      "follow_up": "하중·피로·내후 결과, 프린팅 부재 접합·철근 요구, 표준 프리캐스트 대비 설치비를 확인할 필요가 있음.",
+      "coverage": "누락 보완"
+    },
+    {
+      "id": "20261214-9",
+      "category": "항공우주·방산·첨단기술",
+      "title": "NEC, 야외 양자키분배 실증 공개…QuEra와 소재 개발 적용 공동 검토",
+      "published_at": "2026-12-11T09:00:00+09:00",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news042.html",
+      "summary": [
+        "NEC는 기술 행사에서 연속변수 양자키분배를 적용한 야외 자유공간 실증을 소개했음. 맑은 날 왕복 340m에서 확인한 결과이며, 상업 통신망이나 위성 링크에서 검증한 것은 아님.",
+        "기존 네트워크의 대규모 변경 없이 양자키분배 장치를 연결하는 별도 시험도 공개했음. 이는 네트워크 실증이고 양자 컴퓨팅의 연산 성능을 증명하는 결과는 아님.",
+        "NEC는 중성원자 방식 양자 컴퓨터를 개발하는 QuEra와 산업 적용 검토를 위한 양해각서를 체결했음. 소재 개발 등 후보 과제를 논의하는 단계로 고전 컴퓨팅 대비 성능 우위나 상용 실적은 발표하지 않았음."
+      ],
+      "core_technology": "연속변수 양자키분배(CV-QKD), 자유공간 광통신, 중성원자 양자 컴퓨팅 공동 검토",
+      "commercialization_stage": "양자통신 야외 실증; 소재 적용은 MOU·검토 단계",
+      "related_entities": "NEC, QuEra Computing; 소재 개발 고객 PoC 미공개",
+      "posco_implications": "양자 소재 개발은 계산 대상과 고전 기준선을 명시할 수 있을 때만 PoC 타당성이 있음. 양자통신 데모와 소재 탐색 투자는 별개로 판단할 필요가 있음.",
+      "priority": "Medium",
+      "follow_up": "공동 검토의 구체 소재 과제, 고전 시뮬레이션 대조값, 정확도·계산시간·비용 조건을 확인할 필요가 있음.",
+      "coverage": "누락 보완",
+      "supporting_url": "https://jpn.nec.com/press/202612/20261207_02.html"
+    },
+    {
+      "id": "20261214-10",
+      "category": "항공우주·방산·첨단기술",
+      "title": "스즈키·SkyDrive, 전동 수직이착륙기 양산 협력과 국내 서비스 계획 공개",
+      "published_at": "2026-12-11T07:30:00+09:00",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news055.html",
+      "summary": [
+        "스즈키는 12월 10일 SkyDrive, 미국 Glydways와 개최한 설명회에서 공중과 지상의 신규 이동 사업을 소개했음. SkyDrive의 전동 수직이착륙기와 Glydways의 소형 자율주행 전기차를 별개 사업 모델로 공개했음.",
+        "SkyDrive는 멀티로터형 기체를 개발 중이며 300회 넘는 시험 비행을 수행했다고 설명했음. 시험 비행 실적과 형식증명 확보는 별개이며 항공당국 심사를 위해 안전성 입증을 추진 중임.",
+        "스즈키는 출자 및 인력 파견을 통해 양산 개발을 돕고 있음. SkyDrive는 2028년 일본 서비스 개시를 목표로 하나, 상업 운항·기체 인도 실적이나 배터리 조달처는 해당 보도에서 확인되지 않았음."
+      ],
+      "core_technology": "멀티로터 전동 수직이착륙기, 전기 추진, 항공인증 및 양산 개발",
+      "commercialization_stage": "시험비행·형식증명 대응; 일본 서비스 목표 2028년",
+      "related_entities": "스즈키, SkyDrive, Glydways, 일본 국토교통성 항공국",
+      "posco_implications": "경량·내열 소재, 전기 추진 부품 및 배터리의 요구 규격을 추적할 후보임. 고객 인증 및 생산량이 확정되기 전 수요를 전제로 투자할 단계는 아님.",
+      "priority": "Medium",
+      "follow_up": "형식증명 시험 일정, 양산 BOM, 배터리 안전 기준과 공급사 선정 절차 확인이 필요함.",
+      "coverage": "누락 보완"
+    },
+    {
+      "id": "20261214-11",
+      "category": "항공우주·방산·첨단기술",
+      "title": "토요보MC, 248nm 노광용 PLA 필름과 고분자량 PPE 바니시 공개",
+      "published_at": "2026-12-11T07:00:00+09:00",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news024.html",
+      "summary": [
+        "토요보MC는 SEMICON Japan에서 드라이필름 레지스트용 PLA 베이스 필름과 유기용제에 녹는 PPE 바니시를 개발품으로 공개했음. 두 소재는 노광 공정과 절연 코팅이라는 서로 다른 적용처를 겨냥함.",
+        "PLA 필름은 248nm KrF 노광에서 투과성·낮은 굴절률을 활용해 패널 패키지 배선 미세화를 지원하려는 제품임. 전시 설명에서 문의가 언급됐으나 고객 양산라인의 수율과 대면적 균일도는 공개되지 않았음.",
+        "PPE는 고분자량으로 박리 시 깨짐을 줄이는 방향이며, 회사는 실험실에서 10μm 막을 만들었다고 설명했음. 양산 계획은 2029년 이후로, 현재는 고객 양산 채택으로 볼 수 없음."
+      ],
+      "core_technology": "심자외선 투과 PLA 베이스 필름, 절연용 고분자량 PPE, 박막 공정",
+      "commercialization_stage": "전시 개발품; PPE 실험실 박막 형성, 양산 예정 2029년 이후",
+      "related_entities": "토요보MC, SEMICON Japan; 후공정 기판·필름 고객 미공개",
+      "posco_implications": "반도체 후공정 소재 수요를 볼 때 수지 물성 외에 노광 공정 호환, 박리, 대면적 수율이 중요함. 그룹의 단기 진입보다는 고객 요구 사양을 분리해서 파악할 사례임.",
+      "priority": "Medium",
+      "follow_up": "KrF 노광 선폭·결함밀도, PPE 기판 접착·열사이클 성능 및 샘플 평가 일정을 확인할 필요가 있음.",
+      "coverage": "누락 보완"
+    }
+  ],
+  "key_insights": [
+    {
+      "title": "소재 판매 이후의 경쟁: 일본제철이 부식 원인 진단을 서비스화",
+      "description": "배관·수처리에서 재질 변경과 정비 주기를 결정하기 전 원인 판정을 지원하는 사례임. 기존 진단 대비 정확도·납기, 실제 보수 판단에 반영된 사례를 먼저 비교할 필요가 있음."
+    },
+    {
+      "title": "제조 AX의 첫 단계: 공장 간 데이터 의미와 책임자를 먼저 맞출 필요",
+      "description": "IVI는 부품표·공정표를 이기종 시스템 간 검증 중이며 UEL은 사내 처리형 검색을 출시했음. 검색 AI 효율과 별개로 마스터 데이터의 의미·권한·이력 관리가 선행돼야 함."
+    },
+    {
+      "title": "닛산 북미 투자: 14억 달러 전체를 배터리 수요로 환산할 수 없음",
+      "description": "투자는 하이브리드와 프레임 차량 양쪽에 배정됐음. 배터리 소재와 자동차강판은 차종별 구매 규모·생산시기·현지 조달 기준을 각각 확인할 필요가 있음."
+    }
+  ],
+  "priority_ranking": [
+    {
+      "id": "20261214-2",
+      "title": "일본제철, 플랜트·배관의 미생물 부식 진단 서비스 개시",
+      "priority": "High",
+      "reason": "경쟁사의 서비스 출시가 확인됐으며 설비 보전과 소재 기술지원 양쪽에 비교 가치가 있음."
+    },
+    {
+      "id": "20261214-3",
+      "title": "IVI, 설계·생산 데이터의 의미를 맞춰 연결하는 린 PLM 검증",
+      "priority": "High",
+      "reason": "공장 간 상호 운용 검증이 구체적이어서 그룹 제조 데이터 표준 사례로 비교할 가치가 있음."
+    },
+    {
+      "id": "20261214-1",
+      "title": "닛산, 미국 3개 공장에 14억 달러 투자…e-POWER 하이브리드 현지 생산 추진",
+      "priority": "Medium",
+      "reason": "구체적인 생산 일정은 확인됐으나 셀과 소재 채택 정보는 없음."
+    },
+    {
+      "id": "20261214-4",
+      "title": "UEL, 사내 환경에서 기술자료를 검색·요약하고 유사 부품을 추천하는 InforLoom AI 출시",
+      "priority": "Medium",
+      "reason": "상용 제품을 비교할 수 있으나 검색 품질·운영비 실측은 필요함."
+    },
+    {
+      "id": "20261214-5",
+      "title": "IFS·NEC, 일본 내 저장·처리·백업을 적용한 산업용 AI 클라우드 공개",
+      "priority": "Medium",
+      "reason": "데이터 소재지 요건이 구체적이지만 고객의 실제 계약·운영 범위를 확인해야 함."
+    },
+    {
+      "id": "20261214-8",
+      "title": "세렌딕스·JR서일본, 3D 프린팅 철도 승강장 구조체 검토 착수",
+      "priority": "Medium",
+      "reason": "일본 딥테크의 고객 공동 검토이나 승강장 도입은 미확정임."
+    },
+    {
+      "id": "20261214-9",
+      "title": "NEC, 야외 양자키분배 실증 공개…QuEra와 소재 개발 적용 공동 검토",
+      "priority": "Medium",
+      "reason": "통신은 측정값이 있으나 소재 양자계산은 아직 협의 단계임."
+    },
+    {
+      "id": "20261214-10",
+      "title": "스즈키·SkyDrive, 전동 수직이착륙기 양산 협력과 국내 서비스 계획 공개",
+      "priority": "Medium",
+      "reason": "금요일 기존 마감 전 공개된 일본 항공 딥테크의 구체적인 인증 일정과 사업 목표를 보완했음."
+    },
+    {
+      "id": "20261214-11",
+      "title": "토요보MC, 248nm 노광용 PLA 필름과 고분자량 PPE 바니시 공개",
+      "priority": "Medium",
+      "reason": "마감 전 공개된 후공정 소재 개발품을 보완했으며 수율과 인증은 확인 필요함."
+    },
+    {
+      "id": "20261214-6",
+      "title": "TOPPAN, 제조·물류 기업용 AI 보안 운영 지원 서비스 개시",
+      "priority": "Low",
+      "reason": "운영 서비스 비교용이며 현장 제어망 도입·효과 근거는 부족함."
+    },
+    {
+      "id": "20261214-7",
+      "title": "가트너, 2029년 다기능 로봇이 스마트 로보틱스 시장의 최대 분야가 될 것으로 전망",
+      "priority": "Low",
+      "reason": "시장 감지용이며 특정 로봇 도입을 정당화하는 수치가 아님."
+    }
+  ],
+  "no_new_articles_categories": [
+    "이차전지: 닛산 하이브리드 생산계획 외 셀·전고체·LFP·LMR·NCM·전극·전해질·분리막·제조장치·리사이클의 신규 기술실증 또는 공급계약 미확인",
+    "GX·전력인프라: CCUS·수소·암모니아·SAF·e-Fuel·페로브스카이트·전력망·ESS의 신규 적합 사업·실증 기사 미확인",
+    "AI·로보틱스·AX: 휴머노이드가 시장 전망에 포함됐으나 별도 신규 고객 실증은 미확인. 모바일 매니퓰레이터·머신비전 신규 양산 채택도 미확인",
+    "항공우주·방산·첨단기술: 항공 eVTOL·양자·소재 개발 외 신규 방산소재·우주사업·핵융합 실증 기사 미확인"
+  ]
+}</script>
+<script>(()=>{const cards=Array.from(document.querySelectorAll("article.card"));document.querySelectorAll("[data-stat]").forEach(el=>{const k=el.dataset.stat;el.textContent=String(k==="all"?cards.length:cards.filter(a=>a.dataset.priority===k).length);});const filters={priority:"",coverage:"",category:""};const query=document.getElementById("query");function apply(){let n=0;cards.forEach(a=>{const match=Object.keys(filters).every(k=>!filters[k]||filters[k]===a.dataset[k])&&a.textContent.toLowerCase().includes(query.value.trim().toLowerCase());a.hidden=!match;if(match)n++});document.getElementById("empty").hidden=n>0;document.getElementById("resultCount").textContent="전체 "+cards.length+"건 중 "+n+"건 표시";}document.querySelectorAll(".filters").forEach(group=>{group.querySelectorAll("button").forEach(button=>button.addEventListener("click",()=>{filters[group.dataset.group]=button.dataset.value;group.querySelectorAll("button").forEach(b=>{const active=b===button;b.classList.toggle("active",active);b.setAttribute("aria-pressed",String(active));});apply();}));});query.addEventListener("input",apply);document.getElementById("reset").addEventListener("click",()=>{query.value="";document.querySelectorAll(".filters").forEach(g=>{filters[g.dataset.group]="";g.querySelectorAll("button").forEach(b=>{const active=b.dataset.value==="";b.classList.toggle("active",active);b.setAttribute("aria-pressed",String(active));});});apply();});apply();})();</script></body></html>
