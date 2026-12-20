@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MONOist 신사업 뉴스 | 2026.12.21 주말 통합</title><style>
+:root{
+  --navy:#102a43;
+  --blue:#1d4ed8;
+  --green:#047857;
+  --red:#b91c1c;
+  --orange:#b45309;
+  --gray:#64748b;
+  --bg:#f4f6f8;
+  --line:#e2e8f0;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg);
+  color:#1f2937;
+  font:14px/1.75 -apple-system,BlinkMacSystemFont,
+       "Segoe UI","Noto Sans KR",sans-serif;
+}
+.wrap{max-width:1100px;margin:auto;padding:0 18px}
+header{
+  background:linear-gradient(135deg,var(--navy),var(--blue));
+  color:#fff;
+  padding:36px 0;
+}
+header h1{font-size:29px;margin:5px 0}
+header p{margin:4px 0;color:#dbeafe}
+main{padding:22px 0 50px}
+.box,.card{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:22px;
+  margin:16px 0;
+}
+h2,h3{color:var(--navy)}
+.top{
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  align-items:flex-start;
+}
+.tag,.badge{
+  display:inline-block;
+  padding:4px 9px;
+  border-radius:18px;
+  font-size:12px;
+  font-weight:700;
+  margin:2px;
+}
+.tag{background:#eff6ff;color:var(--blue)}
+.missed{background:#fef3c7;color:#92400e}
+.high{background:#fef2f2;color:var(--red)}
+.medium{background:#fff7ed;color:var(--orange)}
+.low{background:#f1f5f9;color:#475569}
+.meta{color:var(--gray);font-size:13px}
+.summary{
+  background:#f8fafc;
+  padding:16px;
+  border-radius:9px;
+  margin:14px 0;
+}
+.summary p{margin:8px 0}
+.posco{
+  background:#ecfdf5;
+  border-left:4px solid var(--green);
+  padding:15px;
+  border-radius:8px;
+  margin:14px 0;
+}
+.link{
+  display:inline-block;
+  background:var(--navy);
+  color:#fff;
+  padding:8px 13px;
+  border-radius:7px;
+  text-decoration:none;
+  font-weight:700;
+}
+.insight,.rank{
+  padding:11px 0;
+  border-bottom:1px solid var(--line);
+}
+.none span{
+  display:inline-block;
+  background:#f1f5f9;
+  padding:5px 8px;
+  margin:3px;
+  border-radius:7px;
+  font-size:12px;
+}
+.filters{display:flex;flex-wrap:wrap;gap:7px;margin:15px 0}
+.filters button{
+  border:1px solid #cbd5e1;
+  background:#fff;
+  border-radius:8px;
+  padding:7px 12px;
+  cursor:pointer;
+}
+.filters button.active{
+  background:var(--navy);
+  color:#fff;
+  border-color:var(--navy);
+}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.stat{
+  background:rgba(255,255,255,.13);
+  padding:9px 14px;
+  border-radius:8px;
+}
+.stat strong{font-size:21px;display:block}
+@media(max-width:650px){
+  .top{display:block}
+  header h1{font-size:23px}
+  .box,.card{padding:16px}
+}
+
+/* Archive briefing layout */
+body{font-size:14px}main.wrap{padding-top:4px}
+h2{font-size:22px;line-height:1.45;margin:12px 0 16px}
+.summary p{margin:9px 0}.summary b{margin-right:6px}
+.top>div{min-width:0}.top>.badge{flex-shrink:0}
+dd{margin:0}dl{display:grid;grid-template-columns:140px 1fr;gap:9px;margin:18px 0}
+dt{font-weight:700;color:#334155}
+.link.secondary{background:#eff6ff;color:var(--blue)}
+.card-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}
+.scope{margin-top:22px;padding:16px 20px}
+.scope summary{font-weight:700;cursor:pointer;color:var(--navy)}
+.scope p{margin:9px 0}.scope-note{font-size:12px}
+.toolbar{padding:16px 0 2px}.filters{margin:10px 0}
+.filter-label{color:var(--gray);font-size:12px;width:65px;align-self:center}
+.search-row{display:flex;gap:8px;margin:10px 0;align-items:center}
+.search-row input{font:inherit;flex:1;min-width:0;border:1px solid #cbd5e1;border-radius:8px;padding:10px 12px;background:white}
+.search-row button{font:inherit;border:1px solid #cbd5e1;border-radius:8px;padding:10px 12px;background:#fff;cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #60a5fa;outline-offset:3px}
+[hidden]{display:none!important}
+#resultCount{margin:4px 0;color:var(--gray);font-size:13px}
+.empty{text-align:center;padding:28px;border:1px dashed #cbd5e1;background:white;border-radius:12px}
+.rank{display:flex;gap:12px;align-items:center;justify-content:space-between}
+.rank a{color:var(--navy);text-decoration:none}.rank a:hover{text-decoration:underline}
+footer{color:var(--gray);padding:18px 0;font-size:12px}footer a{color:var(--blue)}
+@media(max-width:650px){dl{display:block}dt{margin-top:10px}h2{font-size:20px}.rank{align-items:flex-start}.filter-label{width:100%}.top>.badge{margin-top:8px}.scope{padding:14px}.stats{gap:7px}.stat{flex:1;min-width:64px;padding:8px 11px}.filters button{padding:7px 10px}}
+@media print{header{background:#fff;color:#102a43;padding:15px 0}header p{color:#334155}.stat{border:1px solid #cbd5e1}.toolbar{display:none}.card{break-inside:avoid}body{background:#fff}.scope{display:none}}
+</style></head>
+<body><header><div class="wrap"><p>MONOist · 일본 신사업 인텔리전스</p><h1>일본 신사업 뉴스 브리핑 | 2026.12.21</h1><p>주말 통합 · Weekend + Monday · 신규 2건 · 금요일 누락 보완 6건</p><p>주말·월요일: 2026-12-19 00:00:00 JST ~ 2026-12-21 08:42:16 JST</p><p>금요일 보완: 2026-12-18 08:49:17 JST 이후 ~ 12월 19일 00:00 JST 전</p><div class="stats"><div class="stat"><strong data-stat="all">8</strong>전체</div><div class="stat"><strong data-stat="High">2</strong>High</div><div class="stat"><strong data-stat="Medium">3</strong>Medium</div><div class="stat"><strong data-stat="Low">3</strong>Low</div></div></div></header>
+<main class="wrap">
+<section class="box"><h2>오늘의 핵심 시사점</h2><div class="insight"><b>태양광 유리 재활용: 설비 완공보다 최종 수요처의 품질 승인에 주목</b><br>다케에이·MWCC는 오사카 파일럿을 완공했음. 유리 원료의 반복 품질, 단위 전력, 실제 판유리 원료 채택을 확인한 뒤 확장성을 평가할 필요가 있음.</div>
+<div class="insight"><b>산업 AI: 기존 설비 데이터의 연결부터 검증</b><br>오므론은 2027년 2월 IT·OT 허브 출시를 예고했고 르네사스는 설계·변경 이력을 잇는 PLM 기업 인수에 합의했음. 공장 도입 검토 시 기존 설비를 대체하지 않고 데이터·승인 이력을 연결할 수 있는지가 핵심임.</div>
+<div class="insight"><b>항공우주 인증: 대상 공정·사업장 범위를 먼저 확인</b><br>니덱의 AS9100D 인증은 모터·드라이버 설계 및 시제품 제조 범위임. 양산 공급망 진입 여부는 별도 승인과 수주를 확인해야 판단할 수 있음.</div></section>
+<nav class="toolbar" aria-label="기사 필터"><div class="filters" data-group="priority"><span class="filter-label">우선순위</span><button type="button" data-value="" aria-pressed="true" class="active">전체</button><button type="button" data-value="High" aria-pressed="false" class="">High</button><button type="button" data-value="Medium" aria-pressed="false" class="">Medium</button><button type="button" data-value="Low" aria-pressed="false" class="">Low</button></div><div class="filters" data-group="coverage"><span class="filter-label">기사 구분</span><button type="button" data-value="" aria-pressed="true" class="active">전체</button><button type="button" data-value="신규" aria-pressed="false" class="">신규</button><button type="button" data-value="누락 보완" aria-pressed="false" class="">누락 보완</button></div><div class="filters" data-group="category"><span class="filter-label">분야</span><button type="button" data-value="" aria-pressed="true" class="active">전체</button><button type="button" data-value="이차전지" aria-pressed="false" class="">이차전지</button><button type="button" data-value="AI·로보틱스·AX" aria-pressed="false" class="">AI·로보틱스·AX</button><button type="button" data-value="GX·전력인프라" aria-pressed="false" class="">GX·전력인프라</button><button type="button" data-value="항공우주·방산·첨단기술" aria-pressed="false" class="">항공우주·방산·첨단기술</button></div><div class="search-row"><input id="query" type="search" aria-label="기업·기술·본문 검색" placeholder="기업명·기술 키워드·기사 본문 검색"><button id="reset" type="button">초기화</button></div><p id="resultCount" aria-live="polite">전체 8건 중 8건 표시</p></nav>
+<p id="empty" class="empty" aria-live="polite" hidden>검색 조건에 맞는 기사가 없음. 필터나 검색어를 변경하거나 초기화할 수 있음.</p>
+<article class="card" id="20261221-1" data-category="GX·전력인프라" data-priority="High" data-coverage="누락 보완">
+<div class="top"><div><span class="tag missed">누락 보완</span><span class="tag">GX·전력인프라</span><h2>다케에이·MWCC, 폐태양광 패널 유리의 수평 재활용 실증설비 완공</h2><div class="meta">실제 공개일: <time datetime="2026-12-18T13:00:00+09:00">2026-12-18 13:00:00 JST</time></div></div><span class="badge high">High</span></div>
+<div class="summary"><p><b>1.</b> 다케에이와 MWCC는 오사카 사업소에 폐태양광 패널 커버 유리의 재활용을 위한 파일럿 설비를 완공했다고 12월 16일 발표했음. MONOist 원문은 12월 18일에 공개됐음.</p><p><b>2.</b> 분리·파쇄한 유리 조각의 표면에 남은 EVA 봉지재 등 유기물을 마이크로파로 제거하거나 줄이는 공정임. 파손된 패널에서 회수된 유리도 처리할 수 있는 기술을 목표로 함.</p><p><b>3.</b> 재생 유리를 판유리 원료로 다시 투입할 수 있도록 잔류물·처리 조건·전력 사용량을 검증할 예정임. 기존 가열방식 대비 에너지와 배출 저감은 기대 효과이며 상용 처리량이나 고객 투입 실적은 미확인임.</p></div>
+<dl><dt>핵심 기술</dt><dd>유리 컬릿의 마이크로파 선택 가열 및 잔류 EVA 제거</dd><dt>사업화 단계</dt><dd>파일럿 완공·검증 추진; 연속 상용 운전 및 판유리 채택 미확인</dd><dt>관련 기업·고객·PoC</dt><dd>다케에이(TRE홀딩스 자회사), MWCC, 일본 환경성 실증사업; 판유리 수요처 실명 미공개</dd><dt>Follow-up</dt><dd>투입원 확보량, 처리 후 잔류 유기물·불순물, 단위 전력·시간당 처리량, 재생 원료 매입 조건을 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 폐패널 회수망과 재생 판유리의 품질·판매계약을 결합할 수 있는지 볼 사례임. 배터리 리사이클 공정과 같은 기술로 보지 말고 재생에너지 설비 폐기물의 별도 사업으로 검토해야 함.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/17/news083.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a><a class="link secondary" href="https://www.tre-hd.co.jp/news/645/" target="_blank" rel="noopener noreferrer">공개 발표 ↗</a></div></article>
+<article class="card" id="20261221-2" data-category="AI·로보틱스·AX" data-priority="High" data-coverage="신규">
+<div class="top"><div><span class="tag">신규</span><span class="tag">AI·로보틱스·AX</span><h2>오므론, 공장 IT·OT 데이터를 연결하는 i-BELT Hub 2027년 2월 출시 예고</h2><div class="meta">실제 공개일: <time datetime="2026-12-21T06:30:00+09:00">2026-12-21 06:30:00 JST</time></div></div><span class="badge high">High</span></div>
+<div class="summary"><p><b>1.</b> 오므론은 12월 11일 현장 데이터 서비스의 진행 상황을 설명하고 공장용 i-BELT Hub를 2027년 2월 출시할 예정이라고 밝혔음. 이 일정은 계획이며 출시 또는 신규 고객 구축 완료를 뜻하지 않음.</p><p><b>2.</b> 산업용 PC(IPC) 기반 장비가 IT와 OT 데이터를 통합하고, 설비별 데이터에 의미와 문맥을 부여하도록 설계했음. 회사는 분석 결과를 현장 제어에 다시 전달할 수 있다고 설명했음.</p><p><b>3.</b> 기존 DX1은 제조사·세대가 다른 장비에서 데이터를 수집하는 제품이며, Cognizant와는 데이터 솔루션 제안을 추진 중임. 2026회계연도 산업 자동화 데이터 솔루션 매출 40억 엔은 회사 전망으로, i-BELT Hub 자체의 매출이 아님.</p></div>
+<dl><dt>핵심 기술</dt><dd>IPC·PLC 연계, 이기종 설비 데이터 수집, IT·OT 데이터 구조화 및 제어 피드백</dd><dt>사업화 단계</dt><dd>기존 DX1 판매; 신규 i-BELT Hub는 2027년 2월 출시 예정</dd><dt>관련 기업·고객·PoC</dt><dd>오므론, Cognizant, OnLogic; 신규 허브의 고객별 가동 실적 미공개</dd><dt>Follow-up</dt><dd>지원 PLC·통신규격, 데이터 태그 변환 공수, 공정별 지연 및 데이터 권리, 읽기 전용 PoC의 성과를 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 이기종 설비가 섞인 공장에서는 AI 기능보다 기존 설비 데이터의 정합성과 읽기·제어 권한 구분이 우선임. 보전 또는 품질 분석으로 시작한 뒤 자동 제어는 검증 결과에 따라 분리 검토할 수 있음.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/21/news030.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div></article>
+<article class="card" id="20261221-3" data-category="AI·로보틱스·AX" data-priority="Medium" data-coverage="누락 보완">
+<div class="top"><div><span class="tag missed">누락 보완</span><span class="tag">AI·로보틱스·AX</span><h2>르네사스, PLM 기업 Aras를 22억 5,000만 달러에 인수하는 계약 체결</h2><div class="meta">실제 공개일: <time datetime="2026-12-18T13:30:00+09:00">2026-12-18 13:30:00 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> 르네사스는 미국 소프트웨어 기업 Aras를 22억 5,000만 달러에 현금 인수하는 계약을 체결했음. 규제 당국 승인을 전제로 2027년 상반기 거래 종결을 목표로 하며 인수는 아직 완료되지 않았음.</p><p><b>2.</b> 이미 도입해 사용 중인 Aras Innovator는 요구사양, 부품표(BOM), 설계 변경과 승인 이력을 제품 수명주기 전체에 연결함. 기존 설계·제조 시스템과 연동할 수 있는 데이터 모델과 공개 API를 제공함.</p><p><b>3.</b> 르네사스는 Altium의 전자설계 기능에 Aras의 수명주기 관리 기능을 연결하고 Renesas 365의 범위를 넓힐 계획임. AI 에이전트와의 통합 효과나 고객 운영 개선은 향후 검증 대상으로, 기존 Aras 제품의 상용 실적과 구분해야 함.</p></div>
+<dl><dt>핵심 기술</dt><dd>제품수명주기관리(PLM), 개방형 API 기반 디지털 스레드, Altium 전자설계 연계</dd><dt>사업화 단계</dt><dd>인수 계약; 승인·거래 종결 및 플랫폼 통합 전</dd><dt>관련 기업·고객·PoC</dt><dd>르네사스, Aras, GI Partners, Altium; 르네사스 내부 Aras Innovator 사용</dd><dt>Follow-up</dt><dd>거래 승인, 실제 제품 통합 일정, 기존 PLM·MES 연결 범위와 변경 이력의 반출·이관 조건을 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 설계 자동화에 앞서 제품 요구와 변경 이력을 연결하는 데이터 모델이 중요하다는 사례임. 소재 승인·시험 이력에 적용할 경우 전자제조 범용 도구가 공정형 제조의 배합·공정 변경을 표현할 수 있는지 검증해야 함.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/18/news082.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a><a class="link secondary" href="https://www.renesas.com/ja/about/newsroom/regarding-acquisition-aras-corporation" target="_blank" rel="noopener noreferrer">공개 발표 ↗</a></div></article>
+<article class="card" id="20261221-4" data-category="항공우주·방산·첨단기술" data-priority="Medium" data-coverage="누락 보완">
+<div class="top"><div><span class="tag missed">누락 보완</span><span class="tag">항공우주·방산·첨단기술</span><h2>니덱, 항공우주용 모터·드라이버 설계와 시제품 제조에 AS9100D 인증 취득</h2><div class="meta">실제 공개일: <time datetime="2026-12-18T16:00:00+09:00">2026-12-18 16:00:00 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> 니덱 제품기술연구소는 12월 3일 항공우주 품질관리체계 인증을 취득했고 회사는 12월 14일 이를 발표했음. 인증기관은 DNV Business Assurance USA임.</p><p><b>2.</b> 인증 범위는 항공우주용 모터·드라이버 설계 및 개발, 시제품 제조임. AS9100D와 ISO 9001:2015가 적용되며 제품별 형식 승인이나 양산 사이트 인증과는 범위가 다름.</p><p><b>3.</b> 회사는 이를 기반으로 국내외 항공우주 고객을 대상으로 사업 확대를 추진 중임. 원문에는 특정 고객 수주, 적용 기체 또는 양산·납품 시점이 공개되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>항공우주 구동 모터·드라이버 설계 및 시제품 품질관리</dd><dt>사업화 단계</dt><dd>연구소 설계·시제품 범위 인증 취득; 양산 수주 또는 제품 승인 미공개</dd><dt>관련 기업·고객·PoC</dt><dd>니덱 제품기술연구소, DNV Business Assurance USA; 항공우주 고객 미공개</dd><dt>Follow-up</dt><dd>인증 범위 변경, 모터의 용도·출력대, 승인된 생산 사이트 및 고객별 개발 이정표를 추적할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 소재·부품 공급 기회는 인증 획득 자체보다 신청 사업장과 공정 범위, 고객의 별도 승인으로 판단해야 함. 전기강판이나 자성 소재 수요로 연결하려면 실제 모터 사양과 조달 구조가 먼저 확인돼야 함.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/18/news068.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div></article>
+<article class="card" id="20261221-5" data-category="항공우주·방산·첨단기술" data-priority="Medium" data-coverage="신규">
+<div class="top"><div><span class="tag">신규</span><span class="tag">항공우주·방산·첨단기술</span><h2>일본제온, 가와사키에 생산·연구를 잇는 고분자 공동개발 거점 가동</h2><div class="meta">실제 공개일: <time datetime="2026-12-21T06:00:00+09:00">2026-12-21 06:00:00 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> 일본제온은 가와사키 공장과 종합개발센터를 아우르는 부지에 공동개발 거점 Z·Palette를 신설했음. 시설은 9월 완공 후 12월 1일 운영을 시작했고, 준공식은 12월 15일 열렸음.</p><p><b>2.</b> 한 건물에 연구실과 가와사키 공장 중앙제어실을 배치해 생산과 연구 조직의 연계를 강화하려는 구조임. 고객 공동개발 오픈랩도 마련해 인근 연구시설과 스타트업이 참여하는 협업을 추진함.</p><p><b>3.</b> 이번 소식은 공동개발 인프라의 가동으로, 특정 고분자 신소재 출시나 양산 증설 발표가 아님. 공동개발 과제명, 고객사, 제품별 양산 일정은 원문에서 확인되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>연구·생산 기능 결합, 고객·스타트업 공동개발 오픈랩</dd><dt>사업화 단계</dt><dd>시설 가동; 개별 과제 계약과 제품 양산 실적 미공개</dd><dt>관련 기업·고객·PoC</dt><dd>일본제온 가와사키 이노베이션 프런티어 포트; 특정 파트너 미공개</dd><dt>Follow-up</dt><dd>외부 기업의 참여 방식, 시제품·시험 공정 범위, 공동 과제와 IP·스케일업 조건을 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 소재 개발에서 고객 평가와 공정 검증 간 시차를 줄이는 협업 모델로 참고할 만함. 그룹 소재 사업에 활용할 수 있는지는 과제 범위와 샘플·IP 조건이 공개된 뒤 판단해야 함.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/21/news023.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div></article>
+<article class="card" id="20261221-6" data-category="AI·로보틱스·AX" data-priority="Low" data-coverage="누락 보완">
+<div class="top"><div><span class="tag missed">누락 보완</span><span class="tag">AI·로보틱스·AX</span><h2>도쿄대·서울대 등, 피부에 붙여 경도를 재는 소프트 로봇 센서 개발</h2><div class="meta">실제 공개일: <time datetime="2026-12-18T15:00:00+09:00">2026-12-18 15:00:00 JST</time></div></div><span class="badge low">Low</span></div>
+<div class="summary"><p><b>1.</b> 도쿄대·서울대·체코공대 등이 참여한 연구진은 대상에 붙여 경도를 측정하는 센서를 개발했음. 약 1cm 크기의 센서가 대상에 직접 변형을 주고 그 반응을 읽는 방식임.</p><p><b>2.</b> 형상기억합금 구동부와 액체금속 변형 센서를 실리콘 고무에 함께 넣었음. 인공 조직 시험에서 기존 시험과 유사한 경향을 보였으며 인체 부위별 차이를 구분했음.</p><p><b>3.</b> 소형 무선회로로 전완 측정값을 스마트폰에 실시간 표시했고 손등에 12시간 부착한 시험에서도 안정적인 측정이 가능했다고 발표했음. 장기 임상 검증, 로봇 제어 적용 및 상용 인증은 별개 과제임.</p></div>
+<dl><dt>핵심 기술</dt><dd>형상기억합금 소프트 액추에이터, 액체금속 변형 센서, 무선 측정</dd><dt>사업화 단계</dt><dd>대학 공동 연구·센서 시제품 검증; 상용화와 대규모 검증 미확인</dd><dt>관련 기업·고객·PoC</dt><dd>도쿄대, 서울대, 체코공대; 인공 조직·피부·식품 시험</dd><dt>Follow-up</dt><dd>측정 편차, 반복 내구와 부착 편차, 센서 원가 및 산업 샘플에서의 기존 방식 대비 정확도를 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 연질 소재를 손상시키지 않는 로봇 접촉 감지나 검사 기술로 참고할 수 있음. 의료용 시험 결과를 철강·고온 공정에 그대로 적용할 근거는 없음.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/18/news042.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div></article>
+<article class="card" id="20261221-7" data-category="항공우주·방산·첨단기술" data-priority="Low" data-coverage="누락 보완">
+<div class="top"><div><span class="tag missed">누락 보완</span><span class="tag">항공우주·방산·첨단기술</span><h2>리코PFU, 산업용 컴퓨터 생산 거점 ProDeS 이관·생산 자회사 인수 추진</h2><div class="meta">실제 공개일: <time datetime="2026-12-18T16:30:00+09:00">2026-12-18 16:30:00 JST</time></div></div><span class="badge low">Low</span></div>
+<div class="summary"><p><b>1.</b> 리코PFU컴퓨팅은 PFU의 이시카와현 ProDeS센터와 생산 자회사 PFU테크노와이즈 전 주식을 2027년 4월 1일부로 넘겨받을 계획임. 생산관리 일부는 포함되지만 일본 내 부품 조달 기능은 이전 대상이 아님.</p><p><b>2.</b> 기존 돗토리 공장과 이시카와 거점을 함께 운영해 산업용 컴퓨터의 기획·설계·생산·판매를 한 회사 체제로 잇겠다는 방침임. PFU 스캐너 생산과 위탁생산도 계속할 예정임.</p><p><b>3.</b> 이번 조치는 일본 내 기존 생산 기능의 조직 재편임. 생산능력 증설이나 엣지 AI 전용 제품의 출시, 고객별 신규 계약은 공개되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>산업용 컴퓨터 제조·품질관리 및 일본 내 2거점 통합 운영</dd><dt>사업화 단계</dt><dd>이전·인수 계획 발표; 2027년 4월 1일 이행 예정</dd><dt>관련 기업·고객·PoC</dt><dd>리코PFU컴퓨팅, PFU, PFU테크노와이즈; 이시카와·돗토리 공장</dd><dt>Follow-up</dt><dd>이전 완료, 장기 공급·수리 기간, 양 거점의 제품군과 단종 대응 정책을 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 공장용 엣지 장비의 장기 유지·공급처를 검토할 때 참고할 공급망 변화임. 거점 이전만으로 신제품 경쟁력이나 공급 안정성이 개선됐다고 볼 수 없음.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/18/news095.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div></article>
+<article class="card" id="20261221-8" data-category="AI·로보틱스·AX" data-priority="Low" data-coverage="누락 보완">
+<div class="top"><div><span class="tag missed">누락 보완</span><span class="tag">AI·로보틱스·AX</span><h2>프로노하츠, STEP 3D 모델과 부품표를 연동하는 Excel 도구 출시 예고</h2><div class="meta">실제 공개일: <time datetime="2026-12-18T14:00:00+09:00">2026-12-18 14:00:00 JST</time></div></div><span class="badge low">Low</span></div>
+<div class="summary"><p><b>1.</b> 프로노하츠는 별도 3D CAD 프로그램 없이 Excel에서 STEP 모델을 열고 치수를 잴 수 있는 추가 기능을 2027년 1월 8일 출시할 예정임. 제조·구매·품질 등 설계 외 부서의 이용을 겨냥함.</p><p><b>2.</b> Excel 부품표에서 행을 선택하면 대응하는 3D 부품이 강조되고, 모델에서 부품을 선택해 관련 행을 확인할 수 있음. 단면 표시와 측정값 기록을 같은 작업 문서에서 지원함.</p><p><b>3.</b> 이 도구는 설계 정보를 조회·전달하는 제조 DX 사례로, AI 설계나 범용 PLM을 대체하는 제품은 아님. 구매 기업의 도입률이나 품질검사·설계 검토 시간 절감치는 미공개임.</p></div>
+<dl><dt>핵심 기술</dt><dd>STEP 모델 뷰어·치수 측정, Excel 부품표 양방향 연계</dd><dt>사업화 단계</dt><dd>제품 출시 예정; 현장 절감 효과 미확인</dd><dt>관련 기업·고객·PoC</dt><dd>프로노하츠; 제조·구매·품질 부서 대상</dd><dt>Follow-up</dt><dd>대형 어셈블리 성능, 부품표 매칭 정확도, 측정 공차와 파일 권한 관리 방식을 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 협력사가 전용 CAD를 보유하지 않아도 도면 협의를 시작할 수 있는 수단임. 승인 도면과 사본의 버전 관리, 사외 배포 권한을 별도로 지켜야 함.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/18/news028.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div></article>
+<section class="box"><h2>우선순위 종합</h2><div class="rank"><a href="#20261221-1"><b>1. 다케에이·MWCC, 폐태양광 패널 유리의 수평 재활용 실증설비 완공</b></a><span class="badge high">High</span></div>
+<div class="rank"><a href="#20261221-2"><b>2. 오므론, 공장 IT·OT 데이터를 연결하는 i-BELT Hub 2027년 2월 출시 예고</b></a><span class="badge high">High</span></div>
+<div class="rank"><a href="#20261221-3"><b>3. 르네사스, PLM 기업 Aras를 22억 5,000만 달러에 인수하는 계약 체결</b></a><span class="badge medium">Medium</span></div>
+<div class="rank"><a href="#20261221-4"><b>4. 니덱, 항공우주용 모터·드라이버 설계와 시제품 제조에 AS9100D 인증 취득</b></a><span class="badge medium">Medium</span></div>
+<div class="rank"><a href="#20261221-5"><b>5. 일본제온, 가와사키에 생산·연구를 잇는 고분자 공동개발 거점 가동</b></a><span class="badge medium">Medium</span></div>
+<div class="rank"><a href="#20261221-6"><b>6. 도쿄대·서울대 등, 피부에 붙여 경도를 재는 소프트 로봇 센서 개발</b></a><span class="badge low">Low</span></div>
+<div class="rank"><a href="#20261221-7"><b>7. 리코PFU, 산업용 컴퓨터 생산 거점 ProDeS 이관·생산 자회사 인수 추진</b></a><span class="badge low">Low</span></div>
+<div class="rank"><a href="#20261221-8"><b>8. 프로노하츠, STEP 3D 모델과 부품표를 연동하는 Excel 도구 출시 예고</b></a><span class="badge low">Low</span></div><p class="meta">High는 빠른 PoC·사업 검토, Medium은 공개 이정표 추적, Low는 적용성이 확인될 때 재검토할 사안임. 투자 집행 추천을 뜻하지 않음.</p></section>
+<section class="box none"><h2>조사 범위 내 신규 기사 미확인 분야</h2><p>이차전지: 셀·축전지·전고체·LFP·LMR·NCM·양극재·음극재·전해질·분리막·제조장치·배터리 리사이클 신규 적합 기사 미확인임.</p><p>AI·로보틱스·AX: 공장 데이터·PLM·센서 등 외 휴머노이드, 모바일 매니퓰레이터, 신규 머신비전 수주·실증 미확인임.</p><p>GX·전력인프라: 태양광 패널 유리 재활용 외 CCUS·수소·암모니아·SAF·e-Fuel·페로브스카이트·전력망·ESS 신규 적합 기사 미확인임.</p><p>항공우주·방산·첨단기술: 항공우주 품질인증 및 고분자 공동개발 거점 등 외 방산소재·핵융합·양자 신규 적합 기사 미확인임.</p></section>
+<details class="box scope"><summary>조사 범위·출처 확인 기준</summary><p>주말·월요일 본 조사: 2026-12-19 00:00:00 JST ~ 2026-12-21 08:42:16 JST. 금요일 누락 보완: 직전 브리핑 마감 2026-12-18 08:49:17 JST 이후부터 2026-12-19 00:00:00 JST 전까지임.</p><p>월요일 신규 2건과 금요일 누락 보완 6건을 수록했음. 12월 19일 주간 재편집은 원 기사와 중복되어 제외했으며, 12월 20일 적합 신규 기사 및 주말 별도 아카이브 발행은 확인되지 않았음.</p><p>MONOist 최신·월간 목록과 분야별 웹 검색을 원문 공개일·시간으로 검증했음. URL 경로와 공개일이 다른 태양광 유리 기사의 경우 원문 표기(12월 18일 13:00)를 적용했음. 편집후기·일반 기술해설·단순 홍보는 제외했음.</p><p>이차전지 셀·소재·장비·재활용, 산업 AI·로봇·머신비전·AX, GX·전력·수소·탄소 관리, 항공우주·방산·핵융합·양자·첨단소재, 일본 딥테크·PoC를 확인했음. 미확인은 검색 범위 밖의 활동 부재를 뜻하지 않음.</p><p class="meta"><a href="https://monoist.itmedia.co.jp/">MONOist 최신 기사</a> · <a href="https://monoist.itmedia.co.jp/mn/subtop/archive/">월간 기사 목록</a></p></details>
+<footer><a href="../index.html">← 뉴스 아카이브</a> · 기사 공개일과 기업 발표일을 구분했음.</footer></main>
+<script type="application/json" id="report-data">{"report_date":"2026-12-21","generated_at":"2026-12-21T08:44:33+09:00","search_window":{"start":"2026-12-19T00:00:00+09:00","end":"2026-12-21T08:42:16+09:00","timezone":"Asia/Tokyo","friday_supplement":{"start_exclusive":"2026-12-18T08:49:17+09:00","end_exclusive":"2026-12-19T00:00:00+09:00"},"note":"주말·월요일 본 조사: 2026-12-19 00:00:00 JST ~ 2026-12-21 08:42:16 JST. 금요일 누락 보완: 직전 브리핑 마감 2026-12-18 08:49:17 JST 이후부터 2026-12-19 00:00:00 JST 전까지임. 월요일 신규 2건과 금요일 누락 보완 6건을 수록했음. 12월 19일 주간 재편집은 원 기사와 중복되어 제외했으며, 12월 20일 적합 신규 기사 및 주말 별도 아카이브 발행은 확인되지 않았음. MONOist 최신·월간 목록과 분야별 웹 검색을 원문 공개일·시간으로 검증했음. URL 경로와 공개일이 다른 태양광 유리 기사의 경우 원문 표기(12월 18일 13:00)를 적용했음. 편집후기·일반 기술해설·단순 홍보는 제외했음.","scope":"이차전지 셀·소재·장비·재활용, 산업 AI·로봇·머신비전·AX, GX·전력·수소·탄소 관리, 항공우주·방산·핵융합·양자·첨단소재, 일본 딥테크·PoC를 확인했음. 미확인은 검색 범위 밖의 활동 부재를 뜻하지 않음.","sources":["https://monoist.itmedia.co.jp/","https://monoist.itmedia.co.jp/mn/subtop/archive/"]},"articles":[{"id":"20261221-1","category":"GX·전력인프라","title":"다케에이·MWCC, 폐태양광 패널 유리의 수평 재활용 실증설비 완공","priority":"High","published_at":"2026-12-18T13:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/17/news083.html","summary":["다케에이와 MWCC는 오사카 사업소에 폐태양광 패널 커버 유리의 재활용을 위한 파일럿 설비를 완공했다고 12월 16일 발표했음. MONOist 원문은 12월 18일에 공개됐음.","분리·파쇄한 유리 조각의 표면에 남은 EVA 봉지재 등 유기물을 마이크로파로 제거하거나 줄이는 공정임. 파손된 패널에서 회수된 유리도 처리할 수 있는 기술을 목표로 함.","재생 유리를 판유리 원료로 다시 투입할 수 있도록 잔류물·처리 조건·전력 사용량을 검증할 예정임. 기존 가열방식 대비 에너지와 배출 저감은 기대 효과이며 상용 처리량이나 고객 투입 실적은 미확인임."],"core_technology":"유리 컬릿의 마이크로파 선택 가열 및 잔류 EVA 제거","commercialization_stage":"파일럿 완공·검증 추진; 연속 상용 운전 및 판유리 채택 미확인","related_entities":"다케에이(TRE홀딩스 자회사), MWCC, 일본 환경성 실증사업; 판유리 수요처 실명 미공개","posco_implications":"[분석] 폐패널 회수망과 재생 판유리의 품질·판매계약을 결합할 수 있는지 볼 사례임. 배터리 리사이클 공정과 같은 기술로 보지 말고 재생에너지 설비 폐기물의 별도 사업으로 검토해야 함.","follow_up":"투입원 확보량, 처리 후 잔류 유기물·불순물, 단위 전력·시간당 처리량, 재생 원료 매입 조건을 확인할 필요가 있음.","coverage_status":"누락 보완","source":"https://www.tre-hd.co.jp/news/645/"},{"id":"20261221-2","category":"AI·로보틱스·AX","title":"오므론, 공장 IT·OT 데이터를 연결하는 i-BELT Hub 2027년 2월 출시 예고","priority":"High","published_at":"2026-12-21T06:30:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/21/news030.html","summary":["오므론은 12월 11일 현장 데이터 서비스의 진행 상황을 설명하고 공장용 i-BELT Hub를 2027년 2월 출시할 예정이라고 밝혔음. 이 일정은 계획이며 출시 또는 신규 고객 구축 완료를 뜻하지 않음.","산업용 PC(IPC) 기반 장비가 IT와 OT 데이터를 통합하고, 설비별 데이터에 의미와 문맥을 부여하도록 설계했음. 회사는 분석 결과를 현장 제어에 다시 전달할 수 있다고 설명했음.","기존 DX1은 제조사·세대가 다른 장비에서 데이터를 수집하는 제품이며, Cognizant와는 데이터 솔루션 제안을 추진 중임. 2026회계연도 산업 자동화 데이터 솔루션 매출 40억 엔은 회사 전망으로, i-BELT Hub 자체의 매출이 아님."],"core_technology":"IPC·PLC 연계, 이기종 설비 데이터 수집, IT·OT 데이터 구조화 및 제어 피드백","commercialization_stage":"기존 DX1 판매; 신규 i-BELT Hub는 2027년 2월 출시 예정","related_entities":"오므론, Cognizant, OnLogic; 신규 허브의 고객별 가동 실적 미공개","posco_implications":"[분석] 이기종 설비가 섞인 공장에서는 AI 기능보다 기존 설비 데이터의 정합성과 읽기·제어 권한 구분이 우선임. 보전 또는 품질 분석으로 시작한 뒤 자동 제어는 검증 결과에 따라 분리 검토할 수 있음.","follow_up":"지원 PLC·통신규격, 데이터 태그 변환 공수, 공정별 지연 및 데이터 권리, 읽기 전용 PoC의 성과를 확인할 필요가 있음.","coverage_status":"신규"},{"id":"20261221-3","category":"AI·로보틱스·AX","title":"르네사스, PLM 기업 Aras를 22억 5,000만 달러에 인수하는 계약 체결","priority":"Medium","published_at":"2026-12-18T13:30:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/18/news082.html","summary":["르네사스는 미국 소프트웨어 기업 Aras를 22억 5,000만 달러에 현금 인수하는 계약을 체결했음. 규제 당국 승인을 전제로 2027년 상반기 거래 종결을 목표로 하며 인수는 아직 완료되지 않았음.","이미 도입해 사용 중인 Aras Innovator는 요구사양, 부품표(BOM), 설계 변경과 승인 이력을 제품 수명주기 전체에 연결함. 기존 설계·제조 시스템과 연동할 수 있는 데이터 모델과 공개 API를 제공함.","르네사스는 Altium의 전자설계 기능에 Aras의 수명주기 관리 기능을 연결하고 Renesas 365의 범위를 넓힐 계획임. AI 에이전트와의 통합 효과나 고객 운영 개선은 향후 검증 대상으로, 기존 Aras 제품의 상용 실적과 구분해야 함."],"core_technology":"제품수명주기관리(PLM), 개방형 API 기반 디지털 스레드, Altium 전자설계 연계","commercialization_stage":"인수 계약; 승인·거래 종결 및 플랫폼 통합 전","related_entities":"르네사스, Aras, GI Partners, Altium; 르네사스 내부 Aras Innovator 사용","posco_implications":"[분석] 설계 자동화에 앞서 제품 요구와 변경 이력을 연결하는 데이터 모델이 중요하다는 사례임. 소재 승인·시험 이력에 적용할 경우 전자제조 범용 도구가 공정형 제조의 배합·공정 변경을 표현할 수 있는지 검증해야 함.","follow_up":"거래 승인, 실제 제품 통합 일정, 기존 PLM·MES 연결 범위와 변경 이력의 반출·이관 조건을 확인할 필요가 있음.","coverage_status":"누락 보완","source":"https://www.renesas.com/ja/about/newsroom/regarding-acquisition-aras-corporation"},{"id":"20261221-4","category":"항공우주·방산·첨단기술","title":"니덱, 항공우주용 모터·드라이버 설계와 시제품 제조에 AS9100D 인증 취득","priority":"Medium","published_at":"2026-12-18T16:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/18/news068.html","summary":["니덱 제품기술연구소는 12월 3일 항공우주 품질관리체계 인증을 취득했고 회사는 12월 14일 이를 발표했음. 인증기관은 DNV Business Assurance USA임.","인증 범위는 항공우주용 모터·드라이버 설계 및 개발, 시제품 제조임. AS9100D와 ISO 9001:2015가 적용되며 제품별 형식 승인이나 양산 사이트 인증과는 범위가 다름.","회사는 이를 기반으로 국내외 항공우주 고객을 대상으로 사업 확대를 추진 중임. 원문에는 특정 고객 수주, 적용 기체 또는 양산·납품 시점이 공개되지 않았음."],"core_technology":"항공우주 구동 모터·드라이버 설계 및 시제품 품질관리","commercialization_stage":"연구소 설계·시제품 범위 인증 취득; 양산 수주 또는 제품 승인 미공개","related_entities":"니덱 제품기술연구소, DNV Business Assurance USA; 항공우주 고객 미공개","posco_implications":"[분석] 소재·부품 공급 기회는 인증 획득 자체보다 신청 사업장과 공정 범위, 고객의 별도 승인으로 판단해야 함. 전기강판이나 자성 소재 수요로 연결하려면 실제 모터 사양과 조달 구조가 먼저 확인돼야 함.","follow_up":"인증 범위 변경, 모터의 용도·출력대, 승인된 생산 사이트 및 고객별 개발 이정표를 추적할 필요가 있음.","coverage_status":"누락 보완"},{"id":"20261221-5","category":"항공우주·방산·첨단기술","title":"일본제온, 가와사키에 생산·연구를 잇는 고분자 공동개발 거점 가동","priority":"Medium","published_at":"2026-12-21T06:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/21/news023.html","summary":["일본제온은 가와사키 공장과 종합개발센터를 아우르는 부지에 공동개발 거점 Z·Palette를 신설했음. 시설은 9월 완공 후 12월 1일 운영을 시작했고, 준공식은 12월 15일 열렸음.","한 건물에 연구실과 가와사키 공장 중앙제어실을 배치해 생산과 연구 조직의 연계를 강화하려는 구조임. 고객 공동개발 오픈랩도 마련해 인근 연구시설과 스타트업이 참여하는 협업을 추진함.","이번 소식은 공동개발 인프라의 가동으로, 특정 고분자 신소재 출시나 양산 증설 발표가 아님. 공동개발 과제명, 고객사, 제품별 양산 일정은 원문에서 확인되지 않았음."],"core_technology":"연구·생산 기능 결합, 고객·스타트업 공동개발 오픈랩","commercialization_stage":"시설 가동; 개별 과제 계약과 제품 양산 실적 미공개","related_entities":"일본제온 가와사키 이노베이션 프런티어 포트; 특정 파트너 미공개","posco_implications":"[분석] 소재 개발에서 고객 평가와 공정 검증 간 시차를 줄이는 협업 모델로 참고할 만함. 그룹 소재 사업에 활용할 수 있는지는 과제 범위와 샘플·IP 조건이 공개된 뒤 판단해야 함.","follow_up":"외부 기업의 참여 방식, 시제품·시험 공정 범위, 공동 과제와 IP·스케일업 조건을 확인할 필요가 있음.","coverage_status":"신규"},{"id":"20261221-6","category":"AI·로보틱스·AX","title":"도쿄대·서울대 등, 피부에 붙여 경도를 재는 소프트 로봇 센서 개발","priority":"Low","published_at":"2026-12-18T15:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/18/news042.html","summary":["도쿄대·서울대·체코공대 등이 참여한 연구진은 대상에 붙여 경도를 측정하는 센서를 개발했음. 약 1cm 크기의 센서가 대상에 직접 변형을 주고 그 반응을 읽는 방식임.","형상기억합금 구동부와 액체금속 변형 센서를 실리콘 고무에 함께 넣었음. 인공 조직 시험에서 기존 시험과 유사한 경향을 보였으며 인체 부위별 차이를 구분했음.","소형 무선회로로 전완 측정값을 스마트폰에 실시간 표시했고 손등에 12시간 부착한 시험에서도 안정적인 측정이 가능했다고 발표했음. 장기 임상 검증, 로봇 제어 적용 및 상용 인증은 별개 과제임."],"core_technology":"형상기억합금 소프트 액추에이터, 액체금속 변형 센서, 무선 측정","commercialization_stage":"대학 공동 연구·센서 시제품 검증; 상용화와 대규모 검증 미확인","related_entities":"도쿄대, 서울대, 체코공대; 인공 조직·피부·식품 시험","posco_implications":"[분석] 연질 소재를 손상시키지 않는 로봇 접촉 감지나 검사 기술로 참고할 수 있음. 의료용 시험 결과를 철강·고온 공정에 그대로 적용할 근거는 없음.","follow_up":"측정 편차, 반복 내구와 부착 편차, 센서 원가 및 산업 샘플에서의 기존 방식 대비 정확도를 확인할 필요가 있음.","coverage_status":"누락 보완"},{"id":"20261221-7","category":"항공우주·방산·첨단기술","title":"리코PFU, 산업용 컴퓨터 생산 거점 ProDeS 이관·생산 자회사 인수 추진","priority":"Low","published_at":"2026-12-18T16:30:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/18/news095.html","summary":["리코PFU컴퓨팅은 PFU의 이시카와현 ProDeS센터와 생산 자회사 PFU테크노와이즈 전 주식을 2027년 4월 1일부로 넘겨받을 계획임. 생산관리 일부는 포함되지만 일본 내 부품 조달 기능은 이전 대상이 아님.","기존 돗토리 공장과 이시카와 거점을 함께 운영해 산업용 컴퓨터의 기획·설계·생산·판매를 한 회사 체제로 잇겠다는 방침임. PFU 스캐너 생산과 위탁생산도 계속할 예정임.","이번 조치는 일본 내 기존 생산 기능의 조직 재편임. 생산능력 증설이나 엣지 AI 전용 제품의 출시, 고객별 신규 계약은 공개되지 않았음."],"core_technology":"산업용 컴퓨터 제조·품질관리 및 일본 내 2거점 통합 운영","commercialization_stage":"이전·인수 계획 발표; 2027년 4월 1일 이행 예정","related_entities":"리코PFU컴퓨팅, PFU, PFU테크노와이즈; 이시카와·돗토리 공장","posco_implications":"[분석] 공장용 엣지 장비의 장기 유지·공급처를 검토할 때 참고할 공급망 변화임. 거점 이전만으로 신제품 경쟁력이나 공급 안정성이 개선됐다고 볼 수 없음.","follow_up":"이전 완료, 장기 공급·수리 기간, 양 거점의 제품군과 단종 대응 정책을 확인할 필요가 있음.","coverage_status":"누락 보완"},{"id":"20261221-8","category":"AI·로보틱스·AX","title":"프로노하츠, STEP 3D 모델과 부품표를 연동하는 Excel 도구 출시 예고","priority":"Low","published_at":"2026-12-18T14:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/18/news028.html","summary":["프로노하츠는 별도 3D CAD 프로그램 없이 Excel에서 STEP 모델을 열고 치수를 잴 수 있는 추가 기능을 2027년 1월 8일 출시할 예정임. 제조·구매·품질 등 설계 외 부서의 이용을 겨냥함.","Excel 부품표에서 행을 선택하면 대응하는 3D 부품이 강조되고, 모델에서 부품을 선택해 관련 행을 확인할 수 있음. 단면 표시와 측정값 기록을 같은 작업 문서에서 지원함.","이 도구는 설계 정보를 조회·전달하는 제조 DX 사례로, AI 설계나 범용 PLM을 대체하는 제품은 아님. 구매 기업의 도입률이나 품질검사·설계 검토 시간 절감치는 미공개임."],"core_technology":"STEP 모델 뷰어·치수 측정, Excel 부품표 양방향 연계","commercialization_stage":"제품 출시 예정; 현장 절감 효과 미확인","related_entities":"프로노하츠; 제조·구매·품질 부서 대상","posco_implications":"[분석] 협력사가 전용 CAD를 보유하지 않아도 도면 협의를 시작할 수 있는 수단임. 승인 도면과 사본의 버전 관리, 사외 배포 권한을 별도로 지켜야 함.","follow_up":"대형 어셈블리 성능, 부품표 매칭 정확도, 측정 공차와 파일 권한 관리 방식을 확인할 필요가 있음.","coverage_status":"누락 보완"}],"key_insights":[{"title":"태양광 유리 재활용: 설비 완공보다 최종 수요처의 품질 승인에 주목","text":"다케에이·MWCC는 오사카 파일럿을 완공했음. 유리 원료의 반복 품질, 단위 전력, 실제 판유리 원료 채택을 확인한 뒤 확장성을 평가할 필요가 있음."},{"title":"산업 AI: 기존 설비 데이터의 연결부터 검증","text":"오므론은 2027년 2월 IT·OT 허브 출시를 예고했고 르네사스는 설계·변경 이력을 잇는 PLM 기업 인수에 합의했음. 공장 도입 검토 시 기존 설비를 대체하지 않고 데이터·승인 이력을 연결할 수 있는지가 핵심임."},{"title":"항공우주 인증: 대상 공정·사업장 범위를 먼저 확인","text":"니덱의 AS9100D 인증은 모터·드라이버 설계 및 시제품 제조 범위임. 양산 공급망 진입 여부는 별도 승인과 수주를 확인해야 판단할 수 있음."}],"priority_ranking":[{"id":"20261221-1","title":"다케에이·MWCC, 폐태양광 패널 유리의 수평 재활용 실증설비 완공","priority":"High"},{"id":"20261221-2","title":"오므론, 공장 IT·OT 데이터를 연결하는 i-BELT Hub 2027년 2월 출시 예고","priority":"High"},{"id":"20261221-3","title":"르네사스, PLM 기업 Aras를 22억 5,000만 달러에 인수하는 계약 체결","priority":"Medium"},{"id":"20261221-4","title":"니덱, 항공우주용 모터·드라이버 설계와 시제품 제조에 AS9100D 인증 취득","priority":"Medium"},{"id":"20261221-5","title":"일본제온, 가와사키에 생산·연구를 잇는 고분자 공동개발 거점 가동","priority":"Medium"},{"id":"20261221-6","title":"도쿄대·서울대 등, 피부에 붙여 경도를 재는 소프트 로봇 센서 개발","priority":"Low"},{"id":"20261221-7","title":"리코PFU, 산업용 컴퓨터 생산 거점 ProDeS 이관·생산 자회사 인수 추진","priority":"Low"},{"id":"20261221-8","title":"프로노하츠, STEP 3D 모델과 부품표를 연동하는 Excel 도구 출시 예고","priority":"Low"}],"no_new_articles_categories":["이차전지: 셀·축전지·전고체·LFP·LMR·NCM·양극재·음극재·전해질·분리막·제조장치·배터리 리사이클 신규 적합 기사 미확인임.","AI·로보틱스·AX: 공장 데이터·PLM·센서 등 외 휴머노이드, 모바일 매니퓰레이터, 신규 머신비전 수주·실증 미확인임.","GX·전력인프라: 태양광 패널 유리 재활용 외 CCUS·수소·암모니아·SAF·e-Fuel·페로브스카이트·전력망·ESS 신규 적합 기사 미확인임.","항공우주·방산·첨단기술: 항공우주 품질인증 및 고분자 공동개발 거점 등 외 방산소재·핵융합·양자 신규 적합 기사 미확인임."]}</script>
+<script>(()=>{const cards=Array.from(document.querySelectorAll("article.card"));document.querySelectorAll("[data-stat]").forEach(el=>{const k=el.dataset.stat;el.textContent=String(k==="all"?cards.length:cards.filter(a=>a.dataset.priority===k).length);});const filters={priority:"",coverage:"",category:""};const query=document.getElementById("query");function apply(){let n=0;cards.forEach(a=>{const match=Object.keys(filters).every(k=>!filters[k]||filters[k]===a.dataset[k])&&a.textContent.toLowerCase().includes(query.value.trim().toLowerCase());a.hidden=!match;if(match)n++});document.getElementById("empty").hidden=n>0;document.getElementById("resultCount").textContent="전체 "+cards.length+"건 중 "+n+"건 표시";}document.querySelectorAll(".filters").forEach(group=>{group.querySelectorAll("button").forEach(button=>button.addEventListener("click",()=>{filters[group.dataset.group]=button.dataset.value;group.querySelectorAll("button").forEach(b=>{const active=b===button;b.classList.toggle("active",active);b.setAttribute("aria-pressed",String(active));});apply();}));});query.addEventListener("input",apply);document.getElementById("reset").addEventListener("click",()=>{query.value="";document.querySelectorAll(".filters").forEach(g=>{filters[g.dataset.group]="";g.querySelectorAll("button").forEach(b=>{const active=b.dataset.value==="";b.classList.toggle("active",active);b.setAttribute("aria-pressed",String(active));});});apply();});apply();})();</script>
+</body></html>
