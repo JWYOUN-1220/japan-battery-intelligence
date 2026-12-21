@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MONOist 신사업 뉴스 | 2026.12.22</title><style>
+:root{
+  --navy:#102a43;
+  --blue:#1d4ed8;
+  --green:#047857;
+  --red:#b91c1c;
+  --orange:#b45309;
+  --gray:#64748b;
+  --bg:#f4f6f8;
+  --line:#e2e8f0;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg);
+  color:#1f2937;
+  font:14px/1.75 -apple-system,BlinkMacSystemFont,
+       "Segoe UI","Noto Sans KR",sans-serif;
+}
+.wrap{max-width:1100px;margin:auto;padding:0 18px}
+header{
+  background:linear-gradient(135deg,var(--navy),var(--blue));
+  color:#fff;
+  padding:36px 0;
+}
+header h1{font-size:29px;margin:5px 0}
+header p{margin:4px 0;color:#dbeafe}
+main{padding:22px 0 50px}
+.box,.card{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:22px;
+  margin:16px 0;
+}
+h2,h3{color:var(--navy)}
+.top{
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  align-items:flex-start;
+}
+.tag,.badge{
+  display:inline-block;
+  padding:4px 9px;
+  border-radius:18px;
+  font-size:12px;
+  font-weight:700;
+  margin:2px;
+}
+.tag{background:#eff6ff;color:var(--blue)}
+.missed{background:#fef3c7;color:#92400e}
+.high{background:#fef2f2;color:var(--red)}
+.medium{background:#fff7ed;color:var(--orange)}
+.low{background:#f1f5f9;color:#475569}
+.meta{color:var(--gray);font-size:13px}
+.summary{
+  background:#f8fafc;
+  padding:16px;
+  border-radius:9px;
+  margin:14px 0;
+}
+.summary p{margin:8px 0}
+.posco{
+  background:#ecfdf5;
+  border-left:4px solid var(--green);
+  padding:15px;
+  border-radius:8px;
+  margin:14px 0;
+}
+.link{
+  display:inline-block;
+  background:var(--navy);
+  color:#fff;
+  padding:8px 13px;
+  border-radius:7px;
+  text-decoration:none;
+  font-weight:700;
+}
+.insight,.rank{
+  padding:11px 0;
+  border-bottom:1px solid var(--line);
+}
+.none span{
+  display:inline-block;
+  background:#f1f5f9;
+  padding:5px 8px;
+  margin:3px;
+  border-radius:7px;
+  font-size:12px;
+}
+.filters{display:flex;flex-wrap:wrap;gap:7px;margin:15px 0}
+.filters button{
+  border:1px solid #cbd5e1;
+  background:#fff;
+  border-radius:8px;
+  padding:7px 12px;
+  cursor:pointer;
+}
+.filters button.active{
+  background:var(--navy);
+  color:#fff;
+  border-color:var(--navy);
+}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.stat{
+  background:rgba(255,255,255,.13);
+  padding:9px 14px;
+  border-radius:8px;
+}
+.stat strong{font-size:21px;display:block}
+@media(max-width:650px){
+  .top{display:block}
+  header h1{font-size:23px}
+  .box,.card{padding:16px}
+}
+
+/* Archive briefing layout */
+body{font-size:14px}main.wrap{padding-top:4px}
+h2{font-size:22px;line-height:1.45;margin:12px 0 16px}
+.summary p{margin:9px 0}.summary b{margin-right:6px}
+.top>div{min-width:0}.top>.badge{flex-shrink:0}
+dd{margin:0}dl{display:grid;grid-template-columns:140px 1fr;gap:9px;margin:18px 0}
+dt{font-weight:700;color:#334155}
+.link.secondary{background:#eff6ff;color:var(--blue)}
+.card-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}
+.scope{margin-top:22px;padding:16px 20px}
+.scope summary{font-weight:700;cursor:pointer;color:var(--navy)}
+.scope p{margin:9px 0}.scope-note{font-size:12px}
+.toolbar{padding:16px 0 2px}.filters{margin:10px 0}
+.filter-label{color:var(--gray);font-size:12px;width:65px;align-self:center}
+.search-row{display:flex;gap:8px;margin:10px 0;align-items:center}
+.search-row input{font:inherit;flex:1;min-width:0;border:1px solid #cbd5e1;border-radius:8px;padding:10px 12px;background:white}
+.search-row button{font:inherit;border:1px solid #cbd5e1;border-radius:8px;padding:10px 12px;background:#fff;cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #60a5fa;outline-offset:3px}
+[hidden]{display:none!important}
+#resultCount{margin:4px 0;color:var(--gray);font-size:13px}
+.empty{text-align:center;padding:28px;border:1px dashed #cbd5e1;background:white;border-radius:12px}
+.rank{display:flex;gap:12px;align-items:center;justify-content:space-between}
+.rank a{color:var(--navy);text-decoration:none}.rank a:hover{text-decoration:underline}
+footer{color:var(--gray);padding:18px 0;font-size:12px}footer a{color:var(--blue)}
+@media(max-width:650px){dl{display:block}dt{margin-top:10px}h2{font-size:20px}.rank{align-items:flex-start}.filter-label{width:100%}.top>.badge{margin-top:8px}.scope{padding:14px}.stats{gap:7px}.stat{flex:1;min-width:64px;padding:8px 11px}.filters button{padding:7px 10px}}
+@media print{header{background:#fff;color:#102a43;padding:15px 0}header p{color:#334155}.stat{border:1px solid #cbd5e1}.toolbar{display:none}.card{break-inside:avoid}body{background:#fff}.scope{display:none}}
+</style></head>
+<body><header><div class="wrap"><p>MONOist · 일본 신사업 인텔리전스</p><h1>일본 신사업 뉴스 브리핑 | 2026.12.22</h1><p>검색 범위: 2026-12-21 08:42:16 JST 이후 ~ 2026-12-22 08:52:56 JST · 신규 8건 · 누락 보완 2건</p><div class="stats"><div class="stat"><strong data-stat="all">10</strong>전체</div><div class="stat"><strong data-stat="High">1</strong>High</div><div class="stat"><strong data-stat="Medium">5</strong>Medium</div><div class="stat"><strong data-stat="Low">4</strong>Low</div></div></div></header>
+<main class="wrap">
+<section class="box"><h2>오늘의 핵심 시사점</h2><div class="insight"><b>데이터센터 전력: 800V 적용 조건과 ESS 조달을 분리</b><br>델타전자·ROHM은 800VDC 구조를 제안했음. 일본의 보호·차단 기준, 현장 효율과 ESS 용량이 공개되기 전에는 전원·저장 시스템 발주로 해석할 수 없음.</div>
+<div class="insight"><b>배터리 원료: 니켈 광화대와 공급 가능 물량을 구분</b><br>JOGMEC과 FPX는 시추와 시험으로 광화대를 확인했음. 추가 탐사·선광 회수·정련 경로를 거쳐야 하며 정책 지원을 공급 계약으로 볼 수 없음.</div>
+<div class="insight"><b>산업 AI: 모델 공개와 현장 적용의 차이를 확인</b><br>Noetra는 비상업 가중치 신청을 열었고 타쿠미기켄은 견적 업무의 수정 근거 축적 방식을 설명했음. 업무 적용 시 라이선스와 데이터 권리, 사람이 판단을 수정할 수 있는지를 먼저 볼 필요가 있음.</div></section>
+<nav class="toolbar" aria-label="기사 필터"><div class="filters" data-group="priority"><span class="filter-label">우선순위</span><button type="button" data-value="" aria-pressed="true" class="active">전체</button><button type="button" data-value="High" aria-pressed="false" class="">High</button><button type="button" data-value="Medium" aria-pressed="false" class="">Medium</button><button type="button" data-value="Low" aria-pressed="false" class="">Low</button></div><div class="filters" data-group="coverage"><span class="filter-label">기사 구분</span><button type="button" data-value="" aria-pressed="true" class="active">전체</button><button type="button" data-value="신규" aria-pressed="false" class="">신규</button><button type="button" data-value="누락 보완" aria-pressed="false" class="">누락 보완</button></div><div class="filters" data-group="category"><span class="filter-label">분야</span><button type="button" data-value="" aria-pressed="true" class="active">전체</button><button type="button" data-value="이차전지" aria-pressed="false" class="">이차전지</button><button type="button" data-value="AI·로보틱스·AX" aria-pressed="false" class="">AI·로보틱스·AX</button><button type="button" data-value="GX·전력인프라" aria-pressed="false" class="">GX·전력인프라</button><button type="button" data-value="항공우주·방산·첨단기술" aria-pressed="false" class="">항공우주·방산·첨단기술</button></div><div class="search-row"><input id="query" type="search" aria-label="기업·기술·본문 검색" placeholder="기업명·기술 키워드·기사 본문 검색"><button id="reset" type="button">초기화</button></div><p id="resultCount" aria-live="polite">전체 10건 중 10건 표시</p></nav>
+<p id="empty" class="empty" aria-live="polite" hidden>검색 조건에 맞는 기사가 없음. 필터나 검색어를 변경하거나 초기화할 수 있음.</p>
+<article class="card" id="20261222-1" data-category="GX·전력인프라" data-priority="High" data-coverage="신규">
+<div class="top"><div><span class="tag">신규</span><span class="tag">GX·전력인프라</span><h2>델타전자·ROHM, 일본 AI 데이터센터에 800V 직류급전 적용 추진</h2><div class="meta">실제 공개일: <time datetime="2026-12-22T06:30:00+09:00">2026-12-22 06:30:00 JST</time></div></div><span class="badge high">High</span></div>
+<div class="summary"><p><b>1.</b> 델타전자와 ROHM은 일본 시장에 고전압 직류급전(HVDC) 솔루션을 적용하기 위한 기본합의를 11월 18일 발표했음. 12월 22일 MONOist 보도는 당시 설명회에서 공개한 전원 구조와 도입 과제를 정리한 것으로, 신규 설치 계약을 뜻하지 않음.</p><p><b>2.</b> 델타전자는 고체변압기(SST) 이후 직류로 배전해 변환 단계를 줄이는 방식을 제시했음. 전원 효율 약 87%에서 92%, 구리 사용량 약 45% 감소는 공급사 비교값으로, 일본 현장 실측은 아님.</p><p><b>3.</b> ROHM은 SST·800VDC용 SiC와 서버 전원용 GaN 공급을 추진함. 델타전자는 천연가스 SOFC·ESS를 계통과 연계하는 안도 제안했으나, 일본의 DC 전압 기준 적용과 설치 검증은 남아 있음.</p></div>
+<dl><dt>핵심 기술</dt><dd>800VDC 배전, 고체변압기, SiC·GaN 전력변환, SOFC·ESS 연계 제안</dd><dt>사업화 단계</dt><dd>기본합의·전원 구조 제안; 일본 실증 사이트·발주·상용 운전 미확인</dd><dt>관련 기업·고객·PoC</dt><dd>델타전자, ROHM; 일본 데이터센터 적용 대상은 기사에서 특정되지 않았음</dd><dt>Follow-up</dt><dd>일본 DC 설비 기준의 적용 범위, DC 보호·차단 사양, 현장 효율, 파트너별 공급 범위와 실제 ESS 요구 용량을 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 그룹이 전력 시스템 사업을 검토할 때는 셀보다 전원 변환·보호·백업저장장치의 인터페이스를 먼저 확인할 필요가 있음. ESS 연계 제안은 배터리 발주가 아니며, SOFC의 탈탄소 효과도 연료와 운전 조건에 따라 별도 평가해야 함.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/22/news056.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a><a class="link secondary" href="https://www.rohm.co.jp/news-detail?defaultGroupId=false&amp;news-title=2026-11-18_news_delta" target="_blank" rel="noopener noreferrer">공개 발표 ↗</a></div></article>
+<article class="card" id="20261222-2" data-category="이차전지" data-priority="Medium" data-coverage="신규">
+<div class="top"><div><span class="tag">신규</span><span class="tag">이차전지</span><h2>JOGMEC·FPX Nickel, 캐나다 아드보케이트에서 약 1km 니켈 광화대 확인</h2><div class="meta">실제 공개일: <time datetime="2026-12-21T14:00:00+09:00">2026-12-21 14:00:00 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> JOGMEC과 FPX Nickel은 캐나다 뉴펀들랜드·래브라도주 버치 노스에서 8공, 총 2,408m를 시추했음. 조사 결과 약 1km의 주향 길이와 약 150~350m 폭에 걸쳐 니켈 광화대를 확인했음.</p><p><b>2.</b> 자력선광 시험에 기반한 DTR 니켈 품위가 대체로 0.10% 이상이었고, B26-008공에서는 시추 길이 183m 구간에서 0.13%를 확인했음. DTR 품위와 시추 구간 길이는 전체 니켈 품위, 채굴 가능 자원량 또는 광체의 실제 두께와 동일하지 않음.</p><p><b>3.</b> 대상은 아와루아이트 중심의 배터리 원료 후보이며 연장부와 연속성 평가를 위한 추가 탐사가 예정돼 있음. JOGMEC은 광구 전체의 48%에 해당하는 권익 취득 옵션을 보유하나 권익 확정이나 정광 공급 계약은 아님.</p></div>
+<dl><dt>핵심 기술</dt><dd>아와루아이트 니켈 광화 탐사 및 자력선광 기반 DTR 평가</dd><dt>사업화 단계</dt><dd>초기 시추·광화 확인; 자원량·채산성·공급 계약 미확인</dd><dt>관련 기업·고객·PoC</dt><dd>JOGMEC, FPX Nickel, Shoreline Exploration; 캐나다 아드보케이트 공동 탐사</dd><dt>Follow-up</dt><dd>후속 시추, 공인 자원량·회수율, 정광 성분, 정련 경로 및 옵션 행사 여부를 추적할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 일본이 저탄소·비편중 니켈 원료를 찾는 상류 투자 방향의 사례임. 그룹 조달 후보로 구체화하려면 선광 회수율, 정광 불순물 및 배터리급 니켈염 전환 비용이 확인돼야 함.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/21/news052.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a><a class="link secondary" href="https://www.jogmec.go.jp/news/release/release_01346.html" target="_blank" rel="noopener noreferrer">공개 발표 ↗</a></div></article>
+<article class="card" id="20261222-3" data-category="AI·로보틱스·AX" data-priority="Medium" data-coverage="신규">
+<div class="top"><div><span class="tag">신규</span><span class="tag">AI·로보틱스·AX</span><h2>Noetra·NEDO, 피지컬 AI 기반을 겨냥한 일본어 LLM 2종 개발</h2><div class="meta">실제 공개일: <time datetime="2026-12-21T17:00:00+09:00">2026-12-21 17:00:00 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> Noetra와 NEDO는 일본 FRONTia의 첫 성과로 Noetra-110B와 Noetra-226B-A20B를 개발했다고 12월 18일 발표했음. 전자는 1,100억 파라미터 일반형, 후자는 총 2,260억 파라미터의 전문가 혼합(MoE) 구조임.</p><p><b>2.</b> 개발팀은 비교 모델을 두고 지시 추종·추론·안전성 등을 포함한 8개 벤치마크로 평가했음. 일본어 지시 추종 등의 평가 성과는 해당 비교 조건의 결과이며 로봇 작업이나 공장 제어 실적은 아님.</p><p><b>3.</b> 학습 가중치는 일본 내 법인·단체의 국내 비상업 이용을 전제로 신청을 받음. 영상·음성까지 처리하는 멀티모달 모델과 로봇 적용은 후속 개발 과제임.</p></div>
+<dl><dt>핵심 기술</dt><dd>일반형·MoE형 대규모 언어모델, 일본어 지시 추종 평가</dd><dt>사업화 단계</dt><dd>가중치 비상업 이용 신청 개시; 상용 제공 및 로봇 실증 미확인</dd><dt>관련 기업·고객·PoC</dt><dd>Noetra, NEDO, FRONTia; 일본 내 연구기관·법인 신청 대상</dd><dt>Follow-up</dt><dd>일본 법인의 라이선스 적격성, 문서 기반 정확도, 배포 비용과 멀티모달·로봇 실증 일정을 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 일본 공정 문서의 용어 이해를 비교 평가할 후보임. 비상업 라이선스와 큰 모델의 추론 비용을 감안하면 실제 사내 적용 또는 로봇 구동으로 바로 이어지지 않음.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/21/news075.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a><a class="link secondary" href="https://frontia-ai.go.jp/updates_single/?pid=711" target="_blank" rel="noopener noreferrer">공개 발표 ↗</a></div></article>
+<article class="card" id="20261222-4" data-category="AI·로보틱스·AX" data-priority="Medium" data-coverage="신규">
+<div class="top"><div><span class="tag">신규</span><span class="tag">AI·로보틱스·AX</span><h2>타쿠미기켄공업, 가공 견적에 판단·수정 근거를 축적하는 AI 서비스 소개</h2><div class="meta">실제 공개일: <time datetime="2026-12-22T07:00:00+09:00">2026-12-22 07:00:00 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> 일본 제조 AI 스타트업 타쿠미기켄공업은 가공 견적용 SaaS와 2026년 7월 출시한 AI 에이전트의 운영 방식을 공개했음. 견적은 도면에서 공정·공수·원가를 판단하는 과정이므로 과거 가격을 그대로 재사용하는 방식과 구분함.</p><p><b>2.</b> 고객별 기존 도면과 견적을 정리하고 노코드 기능으로 승인·견적 절차를 구성함. AI가 제시한 공정과 가격을 담당자가 수정하면 수정 이유를 다음 판단에 활용할 수 있도록 하는 구조를 지향함.</p><p><b>3.</b> 외부연계 기능은 도면이 첨부된 견적 요청의 접수와 산출 결과 회신에 사용됨. 수주부터 납품까지의 전 과정 자동화는 발전 방향이며 기사에서 고객별 개선률은 확인되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>도면·견적 데이터 연결, 노코드 워크플로, 사람의 수정 근거를 축적하는 AI</dd><dt>사업화 단계</dt><dd>견적 SaaS·에이전트 판매; 납품까지의 전 과정 자동화는 구상</dd><dt>관련 기업·고객·PoC</dt><dd>타쿠미기켄공업, 일본 중소 가공업 고객군; 고객별 검증 수치는 미공개</dd><dt>Follow-up</dt><dd>가공 유형별 견적 정확도·검토 시간, 수정 이유의 보존 여부, 도면 보관·분리 조건을 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 가공 견적의 편차 원인을 추적하는 업무에 적용성을 볼 수 있음. 공급사 원가나 도면을 공유하는 PoC에서는 학습 데이터 이용권과 가격·조건의 최종 승인권을 명확히 구분해야 함.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/22/news010.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div></article>
+<article class="card" id="20261222-5" data-category="AI·로보틱스·AX" data-priority="Medium" data-coverage="누락 보완">
+<div class="top"><div><span class="tag missed">누락 보완</span><span class="tag">AI·로보틱스·AX</span><h2>히타치, 공정·설비 지식을 결합한 HMAX 산업 AI 전략 공개</h2><div class="meta">실제 공개일: <time datetime="2026-12-21T08:30:00+09:00">2026-12-21 08:30:00 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> 히타치는 12월 11일 설명회에서 산업 AI와 인프라 운영 보호를 함께 추진하는 HMAX 전략을 설명했음. 자사 현장에서 먼저 검증한 결과를 고객 공동개발에 반영한다는 방침임.</p><p><b>2.</b> 핵심인 IWIM은 물리법칙, 공학 모델, 설비 운전 지식과 구축 경험을 결합해 복잡한 시스템의 판단을 지원하는 틀임. 회사는 AI 적용으로 공장 처리량을 20% 높인 사례를 제시했으나 기사에는 적용 범위와 비교 조건이 제시되지 않았음.</p><p><b>3.</b> 일부 기존 HMAX 제품은 이미 발표·제공됐으나 이번 보도는 전체 플랫폼의 방향과 구성에 초점이 있음. 단일 공장의 개선 수치를 다른 사업장이나 고객 설비의 성과로 일반화할 수 없음.</p></div>
+<dl><dt>핵심 기술</dt><dd>설비 운전 지식·공학 모델을 통합하는 IWIM, 자사 공장 검증</dd><dt>사업화 단계</dt><dd>자사 적용 사례·전략 공개; 고객별 이전 성과와 비용은 미확인</dd><dt>관련 기업·고객·PoC</dt><dd>히타치 HMAX, 그룹 제조 현장; 20% 사례의 세부 공정 미공개</dd><dt>Follow-up</dt><dd>20% 개선의 공정 범위·측정 기간·대조 조건, 기존 제어시스템 통합 비용과 타 공장 재현성을 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 제철소 공정에 AI를 넣을 때는 기존 모델·운전 제약과 결합하는 방식이 유용함. 실증은 실제 병목 공정별로 품질·안전·처리량을 함께 비교하는 방향이 타당함.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/21/news044.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div></article>
+<article class="card" id="20261222-6" data-category="AI·로보틱스·AX" data-priority="Medium" data-coverage="누락 보완">
+<div class="top"><div><span class="tag missed">누락 보완</span><span class="tag">AI·로보틱스·AX</span><h2>야마하, BI 데이터에 근거를 두는 시장·경영 분석 AI 에이전트 구축</h2><div class="meta">실제 공개일: <time datetime="2026-12-21T08:00:00+09:00">2026-12-21 08:00:00 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> 악기·음향기기 업체 야마하는 Domo BI에 정리한 데이터를 AI가 활용하도록 구성했음. AI가 제시한 논점을 BI 수치로 역검증하는 방식으로, 모델 자체가 최종 의사결정을 내리는 것은 아님.</p><p><b>2.</b> 그룹사 보고문을 요약하고 형식을 표준화하는 한편, 시장·경쟁과 내부 수치를 함께 검토하는 에이전트를 구축했음. 분석 틀을 정해 응답을 구조화하고 각 지표의 의미와 권한을 관리하는 데 초점을 뒀음.</p><p><b>3.</b> 회사는 데이터 취합·가공 등의 직접 효율화만으로도 이용비 대비 일정 효과를 확인했다고 설명했음. 기사에는 구체적 ROI 수치나 AI가 낸 매출 증가 효과는 공개되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>Domo ETL·BI, 구조화한 질의와 교차분석 에이전트, 원천 데이터 검증</dd><dt>사업화 단계</dt><dd>사내 분석 환경 구축·활용; 정량 ROI 및 외부 판매 미공개</dd><dt>관련 기업·고객·PoC</dt><dd>야마하, Progress Domo; 사내 경영·정보시스템 조직</dd><dt>Follow-up</dt><dd>정확도 검증 절차, 접근권한, 원문·수치 연결률, 자료 준비시간과 회의 후 조치 이행률을 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 시장·고객 데이터가 여러 조직에 흩어져 있다면 보고서 자동 생성보다 수치 정의와 증거 추적부터 맞추는 사례임. 데이터 누락과 정성 보고의 왜곡은 별도로 관리해야 함.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/21/news041.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div></article>
+<article class="card" id="20261222-7" data-category="항공우주·방산·첨단기술" data-priority="Low" data-coverage="신규">
+<div class="top"><div><span class="tag">신규</span><span class="tag">항공우주·방산·첨단기술</span><h2>도시바, 필리핀 SSD 생산 수탁사업을 키옥시아로 이관 결정</h2><div class="meta">실제 공개일: <time datetime="2026-12-21T13:00:00+09:00">2026-12-21 13:00:00 JST</time></div></div><span class="badge low">Low</span></div>
+<div class="summary"><p><b>1.</b> 도시바는 필리핀 자회사 TIP의 SSD 생산사업을 키옥시아에 넘기기로 결정했음. 사업을 신설 회사에 승계한 뒤 전 지분을 양도하는 방식이며 완료는 2027년 11월 예정임.</p><p><b>2.</b> 양도 대상은 키옥시아가 기존에 생산을 위탁해 온 SSD 제조기능임. 완제품 사업의 공급 관계를 재편하는 것으로 일본 내 신규 반도체 공장 건설이나 증설 발표는 아님.</p><p><b>3.</b> 도시바는 재원을 데이터센터용 니어라인 HDD 등에 집중할 방침임. 제품별 생산능력 변화·거래가격·사용 전력 규모는 본문에서 확인되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>SSD 제조의 위탁 생산 내재화 및 니어라인 HDD 자원 재배치</dd><dt>사업화 단계</dt><dd>양도 결정; 사업 승계·전 지분 양도 전</dd><dt>관련 기업·고객·PoC</dt><dd>도시바, 도시바 디바이스&amp;스토리지, TIP, 키옥시아</dd><dt>Follow-up</dt><dd>거래 종결, SSD 생산량·고객 영향, 니어라인 HDD 설비 투자의 구체화 여부를 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 데이터센터 스토리지 공급전략이 제품별로 달라지는 사례임. 도시바의 HDD 집중을 데이터센터 전력 또는 강재 수주의 구체적 근거로 볼 수 없음.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/21/news055.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div></article>
+<article class="card" id="20261222-8" data-category="GX·전력인프라" data-priority="Low" data-coverage="신규">
+<div class="top"><div><span class="tag">신규</span><span class="tag">GX·전력인프라</span><h2>스즈키, 스페시아 5개 경차 모델에 바이오에탄올 혼합 E10 대응 적용</h2><div class="meta">실제 공개일: <time datetime="2026-12-22T06:00:00+09:00">2026-12-22 06:00:00 JST</time></div></div><span class="badge low">Low</span></div>
+<div class="summary"><p><b>1.</b> 스즈키는 스페시아 계열 5개 경차에 E10 가솔린 대응을 적용한다고 발표했음. E10은 바이오에탄올 10% 혼합 가솔린으로, 회사 경차로서는 첫 대응임.</p><p><b>2.</b> 대상은 스페시아, 커스텀, 기어, 휠체어 이동차와 경상용 스페시아 베이스 신형임. 이번 내용은 차량의 연료 호환에 관한 발표이며 주유소 공급망 확대 또는 연료 생산 계약에 관한 것이 아님.</p><p><b>3.</b> 원문은 차량 사양과 판매를 다루며 연료 전과정 온실가스 저감량은 제시하지 않았음. 바이오에탄올 원료와 제조·유통 조건이 없으므로 실질 저감량을 산정할 수 없음.</p></div>
+<dl><dt>핵심 기술</dt><dd>바이오에탄올 10% 혼합 가솔린 대응 차량 사양</dd><dt>사업화 단계</dt><dd>차량 적용·출시 발표; 연료 판매량과 감축 성과 미확인</dd><dt>관련 기업·고객·PoC</dt><dd>스즈키, 스페시아 5개 모델; 연료 공급사 미공개</dd><dt>Follow-up</dt><dd>일본 내 E10 공급망 확산, 원료 조달·전과정 배출 산정, 타 완성차 채택 여부를 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 경차까지 대체연료 호환성이 확장되는 관찰 사례임. E10은 SAF·합성연료와 다른 시장이며 그룹의 직접 사업 검토 우선순위는 낮음.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/22/news064.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div></article>
+<article class="card" id="20261222-9" data-category="항공우주·방산·첨단기술" data-priority="Low" data-coverage="신규">
+<div class="top"><div><span class="tag">신규</span><span class="tag">항공우주·방산·첨단기술</span><h2>미마키, 저가 충전잉크를 쓰는 풀컬러 3D 프린터 시제품 비교 공개</h2><div class="meta">실제 공개일: <time datetime="2026-12-21T09:00:00+09:00">2026-12-21 09:00:00 JST</time></div></div><span class="badge low">Low</span></div>
+<div class="summary"><p><b>1.</b> 미마키엔지니어링은 TCT Japan 2026에서 UV 경화 잉크젯 3D 프린터 3DUJ-553MkII의 조형품을 기존 모델과 비교 전시했음. 외관 색 표현 개선과 비용을 줄이기 위한 내부 조형 방식을 소개했음.</p><p><b>2.</b> 외관에는 컬러 잉크를 두고 내부는 저가 충전잉크로 조형하는 구성임. 절개 샘플로 구조를 설명했지만 부품 형상별 절감비나 조형품 기계 성능은 제시되지 않았음.</p><p><b>3.</b> 회사 출시 예정 시점은 2027년 봄임. 전시 샘플은 기능 데모이며 고객 양산, 실사용 원가 또는 장비 가동률을 입증한 결과는 아님.</p></div>
+<dl><dt>핵심 기술</dt><dd>UV 경화 잉크젯 조형, 외관 컬러와 내부 충전 재료의 분리</dd><dt>사업화 단계</dt><dd>비교 샘플 전시·2027년 봄 출시 예정</dd><dt>관련 기업·고객·PoC</dt><dd>미마키엔지니어링, TCT Japan 2026; 양산 고객 미공개</dd><dt>Follow-up</dt><dd>잉크 비용과 후처리 포함 총 조형 단가, 치수 공차·장기 내구 및 고객 채택 사례를 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 외관과 내부 기능 요구가 다른 시작품의 비용을 낮추는 방식으로 참고할 수 있음. 철강·배터리 제조장비나 구조용 최종 부품으로의 적용성은 별개임.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/21/news034.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div></article>
+<article class="card" id="20261222-10" data-category="항공우주·방산·첨단기술" data-priority="Low" data-coverage="신규">
+<div class="top"><div><span class="tag">신규</span><span class="tag">항공우주·방산·첨단기술</span><h2>ISIG, 2030년 반도체 2조 달러 전망과 일본 소재·장비 협업 분야 제시</h2><div class="meta">실제 공개일: <time datetime="2026-12-21T11:00:00+09:00">2026-12-21 11:00:00 JST</time></div></div><span class="badge low">Low</span></div>
+<div class="summary"><p><b>1.</b> ISIG는 도쿄 설명회에서 2030년 반도체 시장 2조 달러 전망을 소개했음. 대형 클라우드 사업자의 투자와 AI 수요를 주요 동인으로 들었으나 전망의 산정 범위와 세부 가정은 기사에 제시되지 않았음.</p><p><b>2.</b> 중점 분야는 칩렛·첨단 패키징, SiC·GaN 전력반도체 재료, MEMS·센서임. 일본에서는 소재·제조장비·검사와 같은 분야에서 해외 기업과의 협업 가능성을 강조했음.</p><p><b>3.</b> 투자자와 스타트업을 연결하는 활동도 소개했음. 행사의 참여·네트워킹은 공동 투자 확정이나 고객 인증, 양산 실적이 아님.</p></div>
+<dl><dt>핵심 기술</dt><dd>칩렛·첨단 패키징, SiC·GaN, MEMS와 글로벌 협력 네트워크</dd><dt>사업화 단계</dt><dd>시장 전망·협업 분야 제시; 구체 계약·PoC 미공개</dd><dt>관련 기업·고객·PoC</dt><dd>ISIG, 일본·해외 소재·장비사와 투자자 네트워크</dd><dt>Follow-up</dt><dd>후속 협업 발표와 패키징 소재 공동 검증, 전력반도체 장비 발주 등 확인 가능한 지표를 추적할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 첨단소재 탐색의 보조 신호이며 시장 총액을 그룹 소재 수요로 직접 환산할 수 없음. 실제 소재 기회는 부품별 성능 규격과 채택 수요에서 역산할 필요가 있음.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/21/news037.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div></article>
+<section class="box"><h2>우선순위 종합</h2><div class="rank"><a href="#20261222-1"><b>1. 델타전자·ROHM, 일본 AI 데이터센터에 800V 직류급전 적용 추진</b></a><span class="badge high">High</span></div>
+<div class="rank"><a href="#20261222-2"><b>2. JOGMEC·FPX Nickel, 캐나다 아드보케이트에서 약 1km 니켈 광화대 확인</b></a><span class="badge medium">Medium</span></div>
+<div class="rank"><a href="#20261222-3"><b>3. Noetra·NEDO, 피지컬 AI 기반을 겨냥한 일본어 LLM 2종 개발</b></a><span class="badge medium">Medium</span></div>
+<div class="rank"><a href="#20261222-4"><b>4. 타쿠미기켄공업, 가공 견적에 판단·수정 근거를 축적하는 AI 서비스 소개</b></a><span class="badge medium">Medium</span></div>
+<div class="rank"><a href="#20261222-5"><b>5. 히타치, 공정·설비 지식을 결합한 HMAX 산업 AI 전략 공개</b></a><span class="badge medium">Medium</span></div>
+<div class="rank"><a href="#20261222-6"><b>6. 야마하, BI 데이터에 근거를 두는 시장·경영 분석 AI 에이전트 구축</b></a><span class="badge medium">Medium</span></div>
+<div class="rank"><a href="#20261222-7"><b>7. 도시바, 필리핀 SSD 생산 수탁사업을 키옥시아로 이관 결정</b></a><span class="badge low">Low</span></div>
+<div class="rank"><a href="#20261222-8"><b>8. 스즈키, 스페시아 5개 경차 모델에 바이오에탄올 혼합 E10 대응 적용</b></a><span class="badge low">Low</span></div>
+<div class="rank"><a href="#20261222-9"><b>9. 미마키, 저가 충전잉크를 쓰는 풀컬러 3D 프린터 시제품 비교 공개</b></a><span class="badge low">Low</span></div>
+<div class="rank"><a href="#20261222-10"><b>10. ISIG, 2030년 반도체 2조 달러 전망과 일본 소재·장비 협업 분야 제시</b></a><span class="badge low">Low</span></div><p class="meta">High는 우선 PoC·사업 검토, Medium은 공개 이정표 추적, Low는 적용성 확인 뒤 재검토를 뜻함. 투자 집행 추천이 아님.</p></section>
+<section class="box none"><h2>조사 범위 내 신규 기사 미확인 분야</h2><p>이차전지: 니켈 탐사 외 셀·축전지·전고체·LFP·LMR·NCM·양극재·음극재·전해질·분리막·장비·리사이클 신규 적합 기사 미확인임.</p><p>AI·로보틱스·AX: 산업 AI·일본어 LLM 외 휴머노이드 양산·모바일 매니퓰레이터·머신비전 신규 실증 미확인임.</p><p>GX·전력인프라: 직류급전·ESS 연계 제안과 E10 외 CCUS·수소·암모니아·SAF·e-Fuel·페로브스카이트·계통 보강 신규 사업 미확인임.</p><p>항공우주·방산·첨단기술: 반도체 및 수지 조형 기사 외 항공우주·방산소재·핵융합·양자 기술의 신규 실증 미확인임.</p></section>
+<details class="box scope"><summary>조사 범위·출처 확인 기준</summary><p>직전 발행 보고서 마감 2026-12-21 08:42:16 JST 이후부터 2026-12-22 08:52:56 JST까지 신규 8건을 선별했음. 마감 전 미수록 2건(히타치·야마하)을 실제 공개 시각과 함께 누락 보완했음.</p><p>MONOist 최신·월간 목록과 분야별 검색을 통해 원문을 대조했음. EOS HELIOR의 동일 제품 전시 보도, 주간 모음, 편집후기, 일반 기술해설, PR, 인사 일반 조사 및 범위 밖 제품 등은 제외했음.</p><p>이차전지 소재·셀·장비 및 재활용, 산업 AI·로봇·머신비전·AX, GX·수소·탄소 관리·전력, 항공우주·방산소재·핵융합·양자·첨단소재와 일본 스타트업·PoC를 확인했음. 미확인은 해당 분야의 활동 부재를 뜻하지 않음.</p><p class="meta"><a href="https://monoist.itmedia.co.jp/">MONOist 최신 기사</a> · <a href="https://monoist.itmedia.co.jp/mn/subtop/archive/">월간 기사 목록</a></p></details>
+<footer><a href="../index.html">← 뉴스 아카이브</a> · 기사 공개일과 기업 발표일을 구분했음.</footer></main>
+<script type="application/json" id="report-data">{"report_date":"2026-12-22","generated_at":"2026-12-22T08:55:32+09:00","search_window":{"start":"2026-12-21T08:42:16+09:00","end":"2026-12-22T08:52:56+09:00","timezone":"Asia/Tokyo","note":"직전 발행 보고서 마감 2026-12-21 08:42:16 JST 이후부터 2026-12-22 08:52:56 JST까지 신규 8건을 선별했음. 마감 전 미수록 2건(히타치·야마하)을 실제 공개 시각과 함께 누락 보완했음. MONOist 최신·월간 목록과 분야별 검색을 통해 원문을 대조했음. EOS HELIOR의 동일 제품 전시 보도, 주간 모음, 편집후기, 일반 기술해설, PR, 인사 일반 조사 및 범위 밖 제품 등은 제외했음.","scope":"이차전지 소재·셀·장비 및 재활용, 산업 AI·로봇·머신비전·AX, GX·수소·탄소 관리·전력, 항공우주·방산소재·핵융합·양자·첨단소재와 일본 스타트업·PoC를 확인했음. 미확인은 해당 분야의 활동 부재를 뜻하지 않음.","sources":["https://monoist.itmedia.co.jp/","https://monoist.itmedia.co.jp/mn/subtop/archive/"]},"articles":[{"id":"20261222-1","category":"GX·전력인프라","priority":"High","title":"델타전자·ROHM, 일본 AI 데이터센터에 800V 직류급전 적용 추진","published_at":"2026-12-22T06:30:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/22/news056.html","summary":["델타전자와 ROHM은 일본 시장에 고전압 직류급전(HVDC) 솔루션을 적용하기 위한 기본합의를 11월 18일 발표했음. 12월 22일 MONOist 보도는 당시 설명회에서 공개한 전원 구조와 도입 과제를 정리한 것으로, 신규 설치 계약을 뜻하지 않음.","델타전자는 고체변압기(SST) 이후 직류로 배전해 변환 단계를 줄이는 방식을 제시했음. 전원 효율 약 87%에서 92%, 구리 사용량 약 45% 감소는 공급사 비교값으로, 일본 현장 실측은 아님.","ROHM은 SST·800VDC용 SiC와 서버 전원용 GaN 공급을 추진함. 델타전자는 천연가스 SOFC·ESS를 계통과 연계하는 안도 제안했으나, 일본의 DC 전압 기준 적용과 설치 검증은 남아 있음."],"core_technology":"800VDC 배전, 고체변압기, SiC·GaN 전력변환, SOFC·ESS 연계 제안","commercialization_stage":"기본합의·전원 구조 제안; 일본 실증 사이트·발주·상용 운전 미확인","related_entities":"델타전자, ROHM; 일본 데이터센터 적용 대상은 기사에서 특정되지 않았음","posco_implications":"[분석] 그룹이 전력 시스템 사업을 검토할 때는 셀보다 전원 변환·보호·백업저장장치의 인터페이스를 먼저 확인할 필요가 있음. ESS 연계 제안은 배터리 발주가 아니며, SOFC의 탈탄소 효과도 연료와 운전 조건에 따라 별도 평가해야 함.","follow_up":"일본 DC 설비 기준의 적용 범위, DC 보호·차단 사양, 현장 효율, 파트너별 공급 범위와 실제 ESS 요구 용량을 확인할 필요가 있음.","coverage_status":"신규","source":"https://www.rohm.co.jp/news-detail?defaultGroupId=false&news-title=2026-11-18_news_delta"},{"id":"20261222-2","category":"이차전지","priority":"Medium","title":"JOGMEC·FPX Nickel, 캐나다 아드보케이트에서 약 1km 니켈 광화대 확인","published_at":"2026-12-21T14:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/21/news052.html","summary":["JOGMEC과 FPX Nickel은 캐나다 뉴펀들랜드·래브라도주 버치 노스에서 8공, 총 2,408m를 시추했음. 조사 결과 약 1km의 주향 길이와 약 150~350m 폭에 걸쳐 니켈 광화대를 확인했음.","자력선광 시험에 기반한 DTR 니켈 품위가 대체로 0.10% 이상이었고, B26-008공에서는 시추 길이 183m 구간에서 0.13%를 확인했음. DTR 품위와 시추 구간 길이는 전체 니켈 품위, 채굴 가능 자원량 또는 광체의 실제 두께와 동일하지 않음.","대상은 아와루아이트 중심의 배터리 원료 후보이며 연장부와 연속성 평가를 위한 추가 탐사가 예정돼 있음. JOGMEC은 광구 전체의 48%에 해당하는 권익 취득 옵션을 보유하나 권익 확정이나 정광 공급 계약은 아님."],"core_technology":"아와루아이트 니켈 광화 탐사 및 자력선광 기반 DTR 평가","commercialization_stage":"초기 시추·광화 확인; 자원량·채산성·공급 계약 미확인","related_entities":"JOGMEC, FPX Nickel, Shoreline Exploration; 캐나다 아드보케이트 공동 탐사","posco_implications":"[분석] 일본이 저탄소·비편중 니켈 원료를 찾는 상류 투자 방향의 사례임. 그룹 조달 후보로 구체화하려면 선광 회수율, 정광 불순물 및 배터리급 니켈염 전환 비용이 확인돼야 함.","follow_up":"후속 시추, 공인 자원량·회수율, 정광 성분, 정련 경로 및 옵션 행사 여부를 추적할 필요가 있음.","coverage_status":"신규","source":"https://www.jogmec.go.jp/news/release/release_01346.html"},{"id":"20261222-3","category":"AI·로보틱스·AX","priority":"Medium","title":"Noetra·NEDO, 피지컬 AI 기반을 겨냥한 일본어 LLM 2종 개발","published_at":"2026-12-21T17:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/21/news075.html","summary":["Noetra와 NEDO는 일본 FRONTia의 첫 성과로 Noetra-110B와 Noetra-226B-A20B를 개발했다고 12월 18일 발표했음. 전자는 1,100억 파라미터 일반형, 후자는 총 2,260억 파라미터의 전문가 혼합(MoE) 구조임.","개발팀은 비교 모델을 두고 지시 추종·추론·안전성 등을 포함한 8개 벤치마크로 평가했음. 일본어 지시 추종 등의 평가 성과는 해당 비교 조건의 결과이며 로봇 작업이나 공장 제어 실적은 아님.","학습 가중치는 일본 내 법인·단체의 국내 비상업 이용을 전제로 신청을 받음. 영상·음성까지 처리하는 멀티모달 모델과 로봇 적용은 후속 개발 과제임."],"core_technology":"일반형·MoE형 대규모 언어모델, 일본어 지시 추종 평가","commercialization_stage":"가중치 비상업 이용 신청 개시; 상용 제공 및 로봇 실증 미확인","related_entities":"Noetra, NEDO, FRONTia; 일본 내 연구기관·법인 신청 대상","posco_implications":"[분석] 일본 공정 문서의 용어 이해를 비교 평가할 후보임. 비상업 라이선스와 큰 모델의 추론 비용을 감안하면 실제 사내 적용 또는 로봇 구동으로 바로 이어지지 않음.","follow_up":"일본 법인의 라이선스 적격성, 문서 기반 정확도, 배포 비용과 멀티모달·로봇 실증 일정을 확인할 필요가 있음.","coverage_status":"신규","source":"https://frontia-ai.go.jp/updates_single/?pid=711"},{"id":"20261222-4","category":"AI·로보틱스·AX","priority":"Medium","title":"타쿠미기켄공업, 가공 견적에 판단·수정 근거를 축적하는 AI 서비스 소개","published_at":"2026-12-22T07:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/22/news010.html","summary":["일본 제조 AI 스타트업 타쿠미기켄공업은 가공 견적용 SaaS와 2026년 7월 출시한 AI 에이전트의 운영 방식을 공개했음. 견적은 도면에서 공정·공수·원가를 판단하는 과정이므로 과거 가격을 그대로 재사용하는 방식과 구분함.","고객별 기존 도면과 견적을 정리하고 노코드 기능으로 승인·견적 절차를 구성함. AI가 제시한 공정과 가격을 담당자가 수정하면 수정 이유를 다음 판단에 활용할 수 있도록 하는 구조를 지향함.","외부연계 기능은 도면이 첨부된 견적 요청의 접수와 산출 결과 회신에 사용됨. 수주부터 납품까지의 전 과정 자동화는 발전 방향이며 기사에서 고객별 개선률은 확인되지 않았음."],"core_technology":"도면·견적 데이터 연결, 노코드 워크플로, 사람의 수정 근거를 축적하는 AI","commercialization_stage":"견적 SaaS·에이전트 판매; 납품까지의 전 과정 자동화는 구상","related_entities":"타쿠미기켄공업, 일본 중소 가공업 고객군; 고객별 검증 수치는 미공개","posco_implications":"[분석] 가공 견적의 편차 원인을 추적하는 업무에 적용성을 볼 수 있음. 공급사 원가나 도면을 공유하는 PoC에서는 학습 데이터 이용권과 가격·조건의 최종 승인권을 명확히 구분해야 함.","follow_up":"가공 유형별 견적 정확도·검토 시간, 수정 이유의 보존 여부, 도면 보관·분리 조건을 확인할 필요가 있음.","coverage_status":"신규"},{"id":"20261222-5","category":"AI·로보틱스·AX","priority":"Medium","title":"히타치, 공정·설비 지식을 결합한 HMAX 산업 AI 전략 공개","published_at":"2026-12-21T08:30:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/21/news044.html","summary":["히타치는 12월 11일 설명회에서 산업 AI와 인프라 운영 보호를 함께 추진하는 HMAX 전략을 설명했음. 자사 현장에서 먼저 검증한 결과를 고객 공동개발에 반영한다는 방침임.","핵심인 IWIM은 물리법칙, 공학 모델, 설비 운전 지식과 구축 경험을 결합해 복잡한 시스템의 판단을 지원하는 틀임. 회사는 AI 적용으로 공장 처리량을 20% 높인 사례를 제시했으나 기사에는 적용 범위와 비교 조건이 제시되지 않았음.","일부 기존 HMAX 제품은 이미 발표·제공됐으나 이번 보도는 전체 플랫폼의 방향과 구성에 초점이 있음. 단일 공장의 개선 수치를 다른 사업장이나 고객 설비의 성과로 일반화할 수 없음."],"core_technology":"설비 운전 지식·공학 모델을 통합하는 IWIM, 자사 공장 검증","commercialization_stage":"자사 적용 사례·전략 공개; 고객별 이전 성과와 비용은 미확인","related_entities":"히타치 HMAX, 그룹 제조 현장; 20% 사례의 세부 공정 미공개","posco_implications":"[분석] 제철소 공정에 AI를 넣을 때는 기존 모델·운전 제약과 결합하는 방식이 유용함. 실증은 실제 병목 공정별로 품질·안전·처리량을 함께 비교하는 방향이 타당함.","follow_up":"20% 개선의 공정 범위·측정 기간·대조 조건, 기존 제어시스템 통합 비용과 타 공장 재현성을 확인할 필요가 있음.","coverage_status":"누락 보완"},{"id":"20261222-6","category":"AI·로보틱스·AX","priority":"Medium","title":"야마하, BI 데이터에 근거를 두는 시장·경영 분석 AI 에이전트 구축","published_at":"2026-12-21T08:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/21/news041.html","summary":["악기·음향기기 업체 야마하는 Domo BI에 정리한 데이터를 AI가 활용하도록 구성했음. AI가 제시한 논점을 BI 수치로 역검증하는 방식으로, 모델 자체가 최종 의사결정을 내리는 것은 아님.","그룹사 보고문을 요약하고 형식을 표준화하는 한편, 시장·경쟁과 내부 수치를 함께 검토하는 에이전트를 구축했음. 분석 틀을 정해 응답을 구조화하고 각 지표의 의미와 권한을 관리하는 데 초점을 뒀음.","회사는 데이터 취합·가공 등의 직접 효율화만으로도 이용비 대비 일정 효과를 확인했다고 설명했음. 기사에는 구체적 ROI 수치나 AI가 낸 매출 증가 효과는 공개되지 않았음."],"core_technology":"Domo ETL·BI, 구조화한 질의와 교차분석 에이전트, 원천 데이터 검증","commercialization_stage":"사내 분석 환경 구축·활용; 정량 ROI 및 외부 판매 미공개","related_entities":"야마하, Progress Domo; 사내 경영·정보시스템 조직","posco_implications":"[분석] 시장·고객 데이터가 여러 조직에 흩어져 있다면 보고서 자동 생성보다 수치 정의와 증거 추적부터 맞추는 사례임. 데이터 누락과 정성 보고의 왜곡은 별도로 관리해야 함.","follow_up":"정확도 검증 절차, 접근권한, 원문·수치 연결률, 자료 준비시간과 회의 후 조치 이행률을 확인할 필요가 있음.","coverage_status":"누락 보완"},{"id":"20261222-7","category":"항공우주·방산·첨단기술","priority":"Low","title":"도시바, 필리핀 SSD 생산 수탁사업을 키옥시아로 이관 결정","published_at":"2026-12-21T13:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/21/news055.html","summary":["도시바는 필리핀 자회사 TIP의 SSD 생산사업을 키옥시아에 넘기기로 결정했음. 사업을 신설 회사에 승계한 뒤 전 지분을 양도하는 방식이며 완료는 2027년 11월 예정임.","양도 대상은 키옥시아가 기존에 생산을 위탁해 온 SSD 제조기능임. 완제품 사업의 공급 관계를 재편하는 것으로 일본 내 신규 반도체 공장 건설이나 증설 발표는 아님.","도시바는 재원을 데이터센터용 니어라인 HDD 등에 집중할 방침임. 제품별 생산능력 변화·거래가격·사용 전력 규모는 본문에서 확인되지 않았음."],"core_technology":"SSD 제조의 위탁 생산 내재화 및 니어라인 HDD 자원 재배치","commercialization_stage":"양도 결정; 사업 승계·전 지분 양도 전","related_entities":"도시바, 도시바 디바이스&스토리지, TIP, 키옥시아","posco_implications":"[분석] 데이터센터 스토리지 공급전략이 제품별로 달라지는 사례임. 도시바의 HDD 집중을 데이터센터 전력 또는 강재 수주의 구체적 근거로 볼 수 없음.","follow_up":"거래 종결, SSD 생산량·고객 영향, 니어라인 HDD 설비 투자의 구체화 여부를 확인할 필요가 있음.","coverage_status":"신규"},{"id":"20261222-8","category":"GX·전력인프라","priority":"Low","title":"스즈키, 스페시아 5개 경차 모델에 바이오에탄올 혼합 E10 대응 적용","published_at":"2026-12-22T06:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/22/news064.html","summary":["스즈키는 스페시아 계열 5개 경차에 E10 가솔린 대응을 적용한다고 발표했음. E10은 바이오에탄올 10% 혼합 가솔린으로, 회사 경차로서는 첫 대응임.","대상은 스페시아, 커스텀, 기어, 휠체어 이동차와 경상용 스페시아 베이스 신형임. 이번 내용은 차량의 연료 호환에 관한 발표이며 주유소 공급망 확대 또는 연료 생산 계약에 관한 것이 아님.","원문은 차량 사양과 판매를 다루며 연료 전과정 온실가스 저감량은 제시하지 않았음. 바이오에탄올 원료와 제조·유통 조건이 없으므로 실질 저감량을 산정할 수 없음."],"core_technology":"바이오에탄올 10% 혼합 가솔린 대응 차량 사양","commercialization_stage":"차량 적용·출시 발표; 연료 판매량과 감축 성과 미확인","related_entities":"스즈키, 스페시아 5개 모델; 연료 공급사 미공개","posco_implications":"[분석] 경차까지 대체연료 호환성이 확장되는 관찰 사례임. E10은 SAF·합성연료와 다른 시장이며 그룹의 직접 사업 검토 우선순위는 낮음.","follow_up":"일본 내 E10 공급망 확산, 원료 조달·전과정 배출 산정, 타 완성차 채택 여부를 확인할 필요가 있음.","coverage_status":"신규"},{"id":"20261222-9","category":"항공우주·방산·첨단기술","priority":"Low","title":"미마키, 저가 충전잉크를 쓰는 풀컬러 3D 프린터 시제품 비교 공개","published_at":"2026-12-21T09:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/21/news034.html","summary":["미마키엔지니어링은 TCT Japan 2026에서 UV 경화 잉크젯 3D 프린터 3DUJ-553MkII의 조형품을 기존 모델과 비교 전시했음. 외관 색 표현 개선과 비용을 줄이기 위한 내부 조형 방식을 소개했음.","외관에는 컬러 잉크를 두고 내부는 저가 충전잉크로 조형하는 구성임. 절개 샘플로 구조를 설명했지만 부품 형상별 절감비나 조형품 기계 성능은 제시되지 않았음.","회사 출시 예정 시점은 2027년 봄임. 전시 샘플은 기능 데모이며 고객 양산, 실사용 원가 또는 장비 가동률을 입증한 결과는 아님."],"core_technology":"UV 경화 잉크젯 조형, 외관 컬러와 내부 충전 재료의 분리","commercialization_stage":"비교 샘플 전시·2027년 봄 출시 예정","related_entities":"미마키엔지니어링, TCT Japan 2026; 양산 고객 미공개","posco_implications":"[분석] 외관과 내부 기능 요구가 다른 시작품의 비용을 낮추는 방식으로 참고할 수 있음. 철강·배터리 제조장비나 구조용 최종 부품으로의 적용성은 별개임.","follow_up":"잉크 비용과 후처리 포함 총 조형 단가, 치수 공차·장기 내구 및 고객 채택 사례를 확인할 필요가 있음.","coverage_status":"신규"},{"id":"20261222-10","category":"항공우주·방산·첨단기술","priority":"Low","title":"ISIG, 2030년 반도체 2조 달러 전망과 일본 소재·장비 협업 분야 제시","published_at":"2026-12-21T11:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/21/news037.html","summary":["ISIG는 도쿄 설명회에서 2030년 반도체 시장 2조 달러 전망을 소개했음. 대형 클라우드 사업자의 투자와 AI 수요를 주요 동인으로 들었으나 전망의 산정 범위와 세부 가정은 기사에 제시되지 않았음.","중점 분야는 칩렛·첨단 패키징, SiC·GaN 전력반도체 재료, MEMS·센서임. 일본에서는 소재·제조장비·검사와 같은 분야에서 해외 기업과의 협업 가능성을 강조했음.","투자자와 스타트업을 연결하는 활동도 소개했음. 행사의 참여·네트워킹은 공동 투자 확정이나 고객 인증, 양산 실적이 아님."],"core_technology":"칩렛·첨단 패키징, SiC·GaN, MEMS와 글로벌 협력 네트워크","commercialization_stage":"시장 전망·협업 분야 제시; 구체 계약·PoC 미공개","related_entities":"ISIG, 일본·해외 소재·장비사와 투자자 네트워크","posco_implications":"[분석] 첨단소재 탐색의 보조 신호이며 시장 총액을 그룹 소재 수요로 직접 환산할 수 없음. 실제 소재 기회는 부품별 성능 규격과 채택 수요에서 역산할 필요가 있음.","follow_up":"후속 협업 발표와 패키징 소재 공동 검증, 전력반도체 장비 발주 등 확인 가능한 지표를 추적할 필요가 있음.","coverage_status":"신규"}],"key_insights":[{"title":"데이터센터 전력: 800V 적용 조건과 ESS 조달을 분리","text":"델타전자·ROHM은 800VDC 구조를 제안했음. 일본의 보호·차단 기준, 현장 효율과 ESS 용량이 공개되기 전에는 전원·저장 시스템 발주로 해석할 수 없음."},{"title":"배터리 원료: 니켈 광화대와 공급 가능 물량을 구분","text":"JOGMEC과 FPX는 시추와 시험으로 광화대를 확인했음. 추가 탐사·선광 회수·정련 경로를 거쳐야 하며 정책 지원을 공급 계약으로 볼 수 없음."},{"title":"산업 AI: 모델 공개와 현장 적용의 차이를 확인","text":"Noetra는 비상업 가중치 신청을 열었고 타쿠미기켄은 견적 업무의 수정 근거 축적 방식을 설명했음. 업무 적용 시 라이선스와 데이터 권리, 사람이 판단을 수정할 수 있는지를 먼저 볼 필요가 있음."}],"priority_ranking":[{"id":"20261222-1","title":"델타전자·ROHM, 일본 AI 데이터센터에 800V 직류급전 적용 추진","priority":"High"},{"id":"20261222-2","title":"JOGMEC·FPX Nickel, 캐나다 아드보케이트에서 약 1km 니켈 광화대 확인","priority":"Medium"},{"id":"20261222-3","title":"Noetra·NEDO, 피지컬 AI 기반을 겨냥한 일본어 LLM 2종 개발","priority":"Medium"},{"id":"20261222-4","title":"타쿠미기켄공업, 가공 견적에 판단·수정 근거를 축적하는 AI 서비스 소개","priority":"Medium"},{"id":"20261222-5","title":"히타치, 공정·설비 지식을 결합한 HMAX 산업 AI 전략 공개","priority":"Medium"},{"id":"20261222-6","title":"야마하, BI 데이터에 근거를 두는 시장·경영 분석 AI 에이전트 구축","priority":"Medium"},{"id":"20261222-7","title":"도시바, 필리핀 SSD 생산 수탁사업을 키옥시아로 이관 결정","priority":"Low"},{"id":"20261222-8","title":"스즈키, 스페시아 5개 경차 모델에 바이오에탄올 혼합 E10 대응 적용","priority":"Low"},{"id":"20261222-9","title":"미마키, 저가 충전잉크를 쓰는 풀컬러 3D 프린터 시제품 비교 공개","priority":"Low"},{"id":"20261222-10","title":"ISIG, 2030년 반도체 2조 달러 전망과 일본 소재·장비 협업 분야 제시","priority":"Low"}],"no_new_articles_categories":["이차전지: 니켈 탐사 외 셀·축전지·전고체·LFP·LMR·NCM·양극재·음극재·전해질·분리막·장비·리사이클 신규 적합 기사 미확인임.","AI·로보틱스·AX: 산업 AI·일본어 LLM 외 휴머노이드 양산·모바일 매니퓰레이터·머신비전 신규 실증 미확인임.","GX·전력인프라: 직류급전·ESS 연계 제안과 E10 외 CCUS·수소·암모니아·SAF·e-Fuel·페로브스카이트·계통 보강 신규 사업 미확인임.","항공우주·방산·첨단기술: 반도체 및 수지 조형 기사 외 항공우주·방산소재·핵융합·양자 기술의 신규 실증 미확인임."]}</script>
+<script>(()=>{const cards=Array.from(document.querySelectorAll("article.card"));document.querySelectorAll("[data-stat]").forEach(el=>{const k=el.dataset.stat;el.textContent=String(k==="all"?cards.length:cards.filter(a=>a.dataset.priority===k).length);});const filters={priority:"",coverage:"",category:""};const query=document.getElementById("query");function apply(){let n=0;cards.forEach(a=>{const match=Object.keys(filters).every(k=>!filters[k]||filters[k]===a.dataset[k])&&a.textContent.toLowerCase().includes(query.value.trim().toLowerCase());a.hidden=!match;if(match)n++});document.getElementById("empty").hidden=n>0;document.getElementById("resultCount").textContent="전체 "+cards.length+"건 중 "+n+"건 표시";}document.querySelectorAll(".filters").forEach(group=>{group.querySelectorAll("button").forEach(button=>button.addEventListener("click",()=>{filters[group.dataset.group]=button.dataset.value;group.querySelectorAll("button").forEach(b=>{const active=b===button;b.classList.toggle("active",active);b.setAttribute("aria-pressed",String(active));});apply();}));});query.addEventListener("input",apply);document.getElementById("reset").addEventListener("click",()=>{query.value="";document.querySelectorAll(".filters").forEach(g=>{filters[g.dataset.group]="";g.querySelectorAll("button").forEach(b=>{const active=b.dataset.value==="";b.classList.toggle("active",active);b.setAttribute("aria-pressed",String(active));});});apply();});apply();})();</script>
+</body></html>
