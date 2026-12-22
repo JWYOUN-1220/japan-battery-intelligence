@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MONOist 신사업 뉴스 | 2026.12.23</title><style>
+:root{
+  --navy:#102a43;
+  --blue:#1d4ed8;
+  --green:#047857;
+  --red:#b91c1c;
+  --orange:#b45309;
+  --gray:#64748b;
+  --bg:#f4f6f8;
+  --line:#e2e8f0;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg);
+  color:#1f2937;
+  font:14px/1.75 -apple-system,BlinkMacSystemFont,
+       "Segoe UI","Noto Sans KR",sans-serif;
+}
+.wrap{max-width:1100px;margin:auto;padding:0 18px}
+header{
+  background:linear-gradient(135deg,var(--navy),var(--blue));
+  color:#fff;
+  padding:36px 0;
+}
+header h1{font-size:29px;margin:5px 0}
+header p{margin:4px 0;color:#dbeafe}
+main{padding:22px 0 50px}
+.box,.card{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:22px;
+  margin:16px 0;
+}
+h2,h3{color:var(--navy)}
+.top{
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  align-items:flex-start;
+}
+.tag,.badge{
+  display:inline-block;
+  padding:4px 9px;
+  border-radius:18px;
+  font-size:12px;
+  font-weight:700;
+  margin:2px;
+}
+.tag{background:#eff6ff;color:var(--blue)}
+.missed{background:#fef3c7;color:#92400e}
+.high{background:#fef2f2;color:var(--red)}
+.medium{background:#fff7ed;color:var(--orange)}
+.low{background:#f1f5f9;color:#475569}
+.meta{color:var(--gray);font-size:13px}
+.summary{
+  background:#f8fafc;
+  padding:16px;
+  border-radius:9px;
+  margin:14px 0;
+}
+.summary p{margin:8px 0}
+.posco{
+  background:#ecfdf5;
+  border-left:4px solid var(--green);
+  padding:15px;
+  border-radius:8px;
+  margin:14px 0;
+}
+.link{
+  display:inline-block;
+  background:var(--navy);
+  color:#fff;
+  padding:8px 13px;
+  border-radius:7px;
+  text-decoration:none;
+  font-weight:700;
+}
+.insight,.rank{
+  padding:11px 0;
+  border-bottom:1px solid var(--line);
+}
+.none span{
+  display:inline-block;
+  background:#f1f5f9;
+  padding:5px 8px;
+  margin:3px;
+  border-radius:7px;
+  font-size:12px;
+}
+.filters{display:flex;flex-wrap:wrap;gap:7px;margin:15px 0}
+.filters button{
+  border:1px solid #cbd5e1;
+  background:#fff;
+  border-radius:8px;
+  padding:7px 12px;
+  cursor:pointer;
+}
+.filters button.active{
+  background:var(--navy);
+  color:#fff;
+  border-color:var(--navy);
+}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.stat{
+  background:rgba(255,255,255,.13);
+  padding:9px 14px;
+  border-radius:8px;
+}
+.stat strong{font-size:21px;display:block}
+@media(max-width:650px){
+  .top{display:block}
+  header h1{font-size:23px}
+  .box,.card{padding:16px}
+}
+
+/* Archive briefing layout */
+body{font-size:14px}main.wrap{padding-top:4px}
+h2{font-size:22px;line-height:1.45;margin:12px 0 16px}
+.summary p{margin:9px 0}.summary b{margin-right:6px}
+.top>div{min-width:0}.top>.badge{flex-shrink:0}
+dd{margin:0}dl{display:grid;grid-template-columns:140px 1fr;gap:9px;margin:18px 0}
+dt{font-weight:700;color:#334155}
+.link.secondary{background:#eff6ff;color:var(--blue)}
+.card-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}
+.scope{margin-top:22px;padding:16px 20px}
+.scope summary{font-weight:700;cursor:pointer;color:var(--navy)}
+.scope p{margin:9px 0}.scope-note{font-size:12px}
+.toolbar{padding:16px 0 2px}.filters{margin:10px 0}
+.filter-label{color:var(--gray);font-size:12px;width:65px;align-self:center}
+.search-row{display:flex;gap:8px;margin:10px 0;align-items:center}
+.search-row input{font:inherit;flex:1;min-width:0;border:1px solid #cbd5e1;border-radius:8px;padding:10px 12px;background:white}
+.search-row button{font:inherit;border:1px solid #cbd5e1;border-radius:8px;padding:10px 12px;background:#fff;cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #60a5fa;outline-offset:3px}
+[hidden]{display:none!important}
+#resultCount{margin:4px 0;color:var(--gray);font-size:13px}
+.empty{text-align:center;padding:28px;border:1px dashed #cbd5e1;background:white;border-radius:12px}
+.rank{display:flex;gap:12px;align-items:center;justify-content:space-between}
+.rank a{color:var(--navy);text-decoration:none}.rank a:hover{text-decoration:underline}
+footer{color:var(--gray);padding:18px 0;font-size:12px}footer a{color:var(--blue)}
+@media(max-width:650px){dl{display:block}dt{margin-top:10px}h2{font-size:20px}.rank{align-items:flex-start}.filter-label{width:100%}.top>.badge{margin-top:8px}.scope{padding:14px}.stats{gap:7px}.stat{flex:1;min-width:64px;padding:8px 11px}.filters button{padding:7px 10px}}
+@media print{header{background:#fff;color:#102a43;padding:15px 0}header p{color:#334155}.stat{border:1px solid #cbd5e1}.toolbar{display:none}.card{break-inside:avoid}body{background:#fff}.scope{display:none}}
+</style></head>
+<body><header><div class="wrap"><p>MONOist · 일본 신사업 인텔리전스</p><h1>일본 신사업 뉴스 브리핑 | 2026.12.23</h1><p>검색 범위: 2026-12-22 08:52:56 JST 이후 ~ 2026-12-23 08:47:29 JST · 신규 3건 · 누락 보완 0건</p><div class="stats"><div class="stat"><strong data-stat="all">3</strong>전체</div><div class="stat"><strong data-stat="High">0</strong>High</div><div class="stat"><strong data-stat="Medium">2</strong>Medium</div><div class="stat"><strong data-stat="Low">1</strong>Low</div></div></div></header>
+<main class="wrap">
+<section class="box"><h2>오늘의 핵심 시사점</h2><div class="insight"><b>휴머노이드 검증은 생산 목표보다 작업 데이터부터</b><br>DNP·아톰 협업은 부품·현장 데이터·안전한 운영을 함께 다루는 기본합의임. 투자나 도입 판단에는 실증 후보 작업의 반복 성공률과 기존 자동화 대비 총비용이 먼저 필요함.</div>
+<div class="insight"><b>대형 금속 적층은 시편 조형과 납품 가능한 부품을 구분</b><br>다이헨의 91kg 시편은 대형 WAAM 조형 사례임. 그룹의 철계 적용 검토에는 공정 이력과 소재 물성, 후가공·검사·인증을 포함한 전체 비용을 확인해야 함.</div>
+<div class="insight"><b>경차 HEV 보급과 배터리 소재 수요를 분리</b><br>다이하쓰는 소형화와 앞좌석 하부 리튬이온 팩 적용을 공개했음. 셀 조성·용량·조달처가 확인되기 전에는 소재 공급이나 물량 증가의 근거로 삼기 어려움.</div></section>
+<nav class="toolbar" aria-label="기사 필터"><div class="filters" data-group="priority"><span class="filter-label">우선순위</span><button type="button" data-value="" aria-pressed="true" class="active">전체</button><button type="button" data-value="High" aria-pressed="false" class="">High</button><button type="button" data-value="Medium" aria-pressed="false" class="">Medium</button><button type="button" data-value="Low" aria-pressed="false" class="">Low</button></div><div class="filters" data-group="coverage"><span class="filter-label">기사 구분</span><button type="button" data-value="" aria-pressed="true" class="active">전체</button><button type="button" data-value="신규" aria-pressed="false" class="">신규</button><button type="button" data-value="누락 보완" aria-pressed="false" class="">누락 보완</button></div><div class="filters" data-group="category"><span class="filter-label">분야</span><button type="button" data-value="" aria-pressed="true" class="active">전체</button><button type="button" data-value="이차전지" aria-pressed="false" class="">이차전지</button><button type="button" data-value="AI·로보틱스·AX" aria-pressed="false" class="">AI·로보틱스·AX</button><button type="button" data-value="GX·전력인프라" aria-pressed="false" class="">GX·전력인프라</button><button type="button" data-value="항공우주·방산·첨단기술" aria-pressed="false" class="">항공우주·방산·첨단기술</button></div><div class="search-row"><input id="query" type="search" aria-label="기업·기술·본문 검색" placeholder="기업명·기술 키워드·기사 본문 검색"><button id="reset" type="button">초기화</button></div><p id="resultCount" aria-live="polite">전체 3건 중 3건 표시</p></nav>
+<p id="empty" class="empty" aria-live="polite" hidden>검색 조건에 맞는 기사가 없음. 필터나 검색어를 변경하거나 초기화할 수 있음.</p>
+<article class="card" id="20261223-1" data-category="AI·로보틱스·AX" data-priority="Medium" data-coverage="신규">
+<div class="top"><div><span class="tag">신규</span><span class="tag">AI·로보틱스·AX</span><h2>DNP·아톰, 일본산 휴머노이드 공동개발 합의…부품·현장 실증도 검토</h2><div class="meta">실제 공개일: <time datetime="2026-12-23T06:00:00+09:00">2026-12-23 06:00:00 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> 다이닛폰인쇄(DNP)와 로봇 스타트업 아톰은 12월 14일 일본산 휴머노이드의 개발·생산·현장 도입을 위한 기본합의를 발표했음. DNP의 데이터 구조화·부품 개발 역량과 아톰의 피지컬 AI·로봇 설계 역량을 결합하는 구상임.</p><p><b>2.</b> 공동개발은 현장 데이터 기반 인식·판단, 기능성 필름 기반 외장·접촉 감지 부품, 장치·부품 인증과 안전한 소프트웨어 갱신으로 나뉨. 제조·물류의 운반·피킹·검사 등을 후보 작업으로 보고, DNP 사업장과 FIO랩에서 안전성·작업 적합성·경제성 평가를 추진할 계획임.</p><p><b>3.</b> 아톰은 2027회계연도 연 200대, 2028회계연도 연 1,000대를 생산 구상으로 제시했음. 이는 실제 생산·판매가 아니며, 이번 협업의 고객별 발주, 작업 성능 및 부품 양산 승인도 기사에서 확인되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>실환경 학습 데이터 구조화, 피지컬 AI, 기능성 필름·촉각 부품, 장치 신원 확인·안전한 갱신</dd><dt>사업화 단계</dt><dd>기본합의 체결 및 공동검증 계획 공표; 현장 PoC 결과와 양산 발주 미확인</dd><dt>관련 기업·고객·PoC</dt><dd>다이닛폰인쇄(DNP), 아톰, DNP FIO랩; 초기 후보 작업은 제조·물류의 운반·피킹·검사 등임.</dd><dt>Follow-up</dt><dd>FIO랩 실증의 착수·완료 시점, 반복 성공률·작업 중단 원인·정비시간과 고객 실증 및 부품 발주 여부를 추적할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 제철소 전반으로 확대하기 전에, 사람용 동선을 유지해야 하는 경량 운반이나 검사 한 공정의 후보를 좁힐 필요가 있음. 동일 작업에서 고정형 로봇 또는 자율이동로봇과 사이클타임·사람의 개입·안전조치·총비용을 비교해야 하며, 현 단계는 로봇 도입이나 소재 공급 확정 근거가 아님.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/23/news011.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a><a class="link secondary" href="https://www.dnp.co.jp/news/detail/20178875_1587.html" target="_blank" rel="noopener noreferrer">공개 발표 ↗</a></div></article>
+<article class="card" id="20261223-2" data-category="항공우주·방산·첨단기술" data-priority="Medium" data-coverage="신규">
+<div class="top"><div><span class="tag">신규</span><span class="tag">항공우주·방산·첨단기술</span><h2>다이헨, 91kg 선박 프로펠러 시편 공개…와이어 아크 적층조형 검증</h2><div class="meta">실제 공개일: <time datetime="2026-12-22T11:00:00+09:00">2026-12-22 11:00:00 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> 다이헨은 TCT Japan 2026에서 금속 와이어를 아크로 녹여 적층하는 WAAM 장비 ArcBuilder 3D와 대형 시편을 전시했음. 5월에 발표한 사업 진입과 별개로, 이번 기사에서는 실제 조형물과 냉각 시간을 포함한 제작 조건을 공개했음.</p><p><b>2.</b> 선박 프로펠러 형상의 시편은 니켈알루미늄청동으로 조형됐고, 조형 중량 91kg과 냉각 포함 53시간을 기록했다고 소개했음. 전시 부스에서는 로봇의 동작을 시연했으나 실제 용접을 수행하지 않았으며, 53시간은 시편 조형에 든 시간으로 최종 후가공·검사 소요시간은 아님.</p><p><b>3.</b> 장비는 로봇과 자세변환 장치를 조합하고 ADAXIS의 AdaOne으로 조형 경로 작성과 동작 검증을 지원함. 표준 모델의 희망 판매가는 세전 7,500만 엔으로 제시됐으나, 전시 시편의 선급·항공 인증이나 고객 양산 적용은 확인되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>와이어 아크 적층조형(WAAM), 로봇·외부축 협조, 조형 경로 검증 및 이력 확인</dd><dt>사업화 단계</dt><dd>장비 사업 진입 및 판매 조건 제시; 실제 조형 시편 전시, 고객 양산·부품 인증 미확인</dd><dt>관련 기업·고객·PoC</dt><dd>다이헨, ADAXIS; 조선·항공우주가 적용 후보이며 구체적인 수요처·실증 계약은 기사에 제시되지 않았음.</dd><dt>Follow-up</dt><dd>철계 소재의 적층 방향별 물성, 와이어 로트·공정 이력, 비파괴검사 합격률 및 후가공 포함 납기를 기존 주조·가공과 비교할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 대형·소량 부품용 철계 와이어와 기존 주조·절삭 대비 소재 사용량을 비교할 가치가 있음. 다만 청동 시편 성과를 철계 부품에 적용할 수 없으며, 경제성은 후가공·검사·인증 비용까지 포함해 판단해야 함.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/22/news037.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a><a class="link secondary" href="https://www.daihen.co.jp/newinfo_2026/news_260518_02.html" target="_blank" rel="noopener noreferrer">공개 발표 ↗</a></div></article>
+<article class="card" id="20261223-3" data-category="이차전지" data-priority="Low" data-coverage="신규">
+<div class="top"><div><span class="tag">신규</span><span class="tag">이차전지</span><h2>다이하쓰, 리튬이온 팩 탑재 경차용 시리즈 HEV 공개…2027년 봄 출시 계획</h2><div class="meta">실제 공개일: <time datetime="2026-12-22T14:30:00+09:00">2026-12-22 14:30:00 JST</time></div></div><span class="badge low">Low</span></div>
+<div class="summary"><p><b>1.</b> 다이하쓰는 12월 22일 경차용 2세대 e-SMART HYBRID를 발표했음. 엔진은 발전을 담당하고 주행은 모터가 맡는 외부 충전 없는 시리즈 HEV로, 완성차는 2027년 봄 출시 예정임.</p><p><b>2.</b> 발전기와 엔진을 같은 축에 배치하고 전력제어장치(PCU)와 트랜스액슬을 일체화했음. 다이하쓰에 따르면 1세대 대비 트랜스액슬 질량을 19kg 줄였으며, 리튬이온 배터리를 앞좌석 아래에 배치해 실내 공간을 확보했음.</p><p><b>3.</b> 회사는 내연기관차 대비 연비를 20~30% 개선한다는 목표를 제시했으나 최종 양산 모델의 인증연비 실적은 아님. MONOist 기사와 공식 발표에서는 배터리의 용량·화학계·셀 공급사가 특정되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>경차용 시리즈 HEV, PCU·트랜스액슬 일체화, 앞좌석 하부 리튬이온 팩 패키징</dd><dt>사업화 단계</dt><dd>구동계 개요 공개 및 신차 출시 계획 발표; 양산 모델 판매·배터리 조달 조건 미확인</dd><dt>관련 기업·고객·PoC</dt><dd>다이하쓰공업; 셀·팩 공급사, 공개 발주 및 별도 고객 PoC 미확인</dd><dt>Follow-up</dt><dd>정식 출시 때 인증연비·배터리 용량·출력 요구·셀 공급 공개 여부와 실제 판매량을 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 경차용 HEV는 소형 팩의 차량 적용 사례로 참고할 수 있으나, 차종 출시 계획만으로 셀 조달 물량이나 양극재 화학계를 추정할 수 없음. 일반 승용 BEV와 같은 팩 용량을 전제로 수요를 합산하지 않아야 함.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/22/news085.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a><a class="link secondary" href="https://www.daihatsu.com/jp/news/2026/20261222-1.html" target="_blank" rel="noopener noreferrer">공개 발표 ↗</a></div></article>
+<section class="box"><h2>우선순위 종합</h2><div class="rank"><a href="#20261223-1"><b>1. DNP·아톰, 일본산 휴머노이드 공동개발 합의…부품·현장 실증도 검토</b></a><span class="badge medium">Medium</span></div>
+<div class="rank"><a href="#20261223-2"><b>2. 다이헨, 91kg 선박 프로펠러 시편 공개…와이어 아크 적층조형 검증</b></a><span class="badge medium">Medium</span></div>
+<div class="rank"><a href="#20261223-3"><b>3. 다이하쓰, 리튬이온 팩 탑재 경차용 시리즈 HEV 공개…2027년 봄 출시 계획</b></a><span class="badge low">Low</span></div><p class="meta">High는 우선 PoC·사업 검토, Medium은 공개 이정표 추적, Low는 적용성 확인 뒤 재검토를 뜻함. 투자 집행 추천이 아님.</p></section>
+<section class="box none"><h2>조사 범위 내 신규 기사 미확인 분야</h2><p>이차전지: 경차 HEV의 리튬이온 팩 적용 외, 셀·전고체·LFP·LMR·NCM·전극재·전해질·분리막·제조장치·재활용의 신규 적합 기사 미확인임.</p><p>AI·로보틱스·AX: 휴머노이드 공동개발 외, 모바일 매니퓰레이터·머신비전·산업 AI의 신규 현장 실증 미확인임.</p><p>GX·전력인프라: CCUS·수소·암모니아·SAF·e-Fuel·페로브스카이트·전력망·ESS의 신규 적합 기사 미확인임.</p><p>항공우주·방산·첨단기술: WAAM 시편 공개 외, 방산 전용 소재·핵융합·양자의 신규 적합 기사 미확인임.</p></section>
+<details class="box scope"><summary>조사 범위·출처 확인 기준</summary><p>직전 발행 보고서(12월 22일)의 검색 종료 시각 이후부터 이번 검색 마감까지 공개된 기사 3건을 수록했음. 마감 전 중요 미수록 후보도 기존 보고서의 제목·원문 URL과 대조했으며 추가 보완 대상은 확인되지 않았음.</p><p>MONOist 홈페이지·12월 기사 목록·분야별 검색 결과와 원문을 확인했음. 이차전지의 셀·축전지·전고체·LFP·LMR·NCM·소재·제조장치·재활용, 산업 AI·로봇·휴머노이드·모바일 매니퓰레이터·머신비전·AX, GX·CCUS·수소·암모니아·SAF·e-Fuel·페로브스카이트·전력망·ESS, 항공우주·방산소재·핵융합·양자·첨단소재 및 일본 딥테크 스타트업·PoC를 대상으로 했음.</p><p>기수록한 HP 600HT의 후속 인터뷰, 기수록 기사 모음, 편집후기·연간 랭킹·광고, 연료전지 전극촉매 일반 해설, 신규 도입 사례 없는 SaaS·MES 전망 토론, 산업 AX 범위 밖의 의료 AI·일반 물류 및 차량 ETC 규격 안내는 제외했음.</p><p class="scope-note">신규 적합 기사가 미확인된 경우는 해당 분야에서 실제 사업 활동이 없음을 뜻하지 않음.</p><p class="meta"><a href="https://monoist.itmedia.co.jp/">MONOist 최신 기사</a> · <a href="https://monoist.itmedia.co.jp/mn/subtop/archive/">월간 기사 목록</a></p></details>
+<footer><a href="../index.html">← 뉴스 아카이브</a> · 기사 공개일과 기업 발표일을 구분했음.</footer></main>
+<script>(()=>{const cards=Array.from(document.querySelectorAll("article.card"));document.querySelectorAll("[data-stat]").forEach(el=>{const k=el.dataset.stat;el.textContent=String(k==="all"?cards.length:cards.filter(a=>a.dataset.priority===k).length);});const filters={priority:"",coverage:"",category:""};const query=document.getElementById("query");function apply(){let n=0;cards.forEach(a=>{const match=Object.keys(filters).every(k=>!filters[k]||filters[k]===a.dataset[k])&&a.textContent.toLowerCase().includes(query.value.trim().toLowerCase());a.hidden=!match;if(match)n++});document.getElementById("empty").hidden=n>0;document.getElementById("resultCount").textContent="전체 "+cards.length+"건 중 "+n+"건 표시";}document.querySelectorAll(".filters").forEach(group=>{group.querySelectorAll("button").forEach(button=>button.addEventListener("click",()=>{filters[group.dataset.group]=button.dataset.value;group.querySelectorAll("button").forEach(b=>{const active=b===button;b.classList.toggle("active",active);b.setAttribute("aria-pressed",String(active));});apply();}));});query.addEventListener("input",apply);document.getElementById("reset").addEventListener("click",()=>{query.value="";document.querySelectorAll(".filters").forEach(g=>{filters[g.dataset.group]="";g.querySelectorAll("button").forEach(b=>{const active=b.dataset.value==="";b.classList.toggle("active",active);b.setAttribute("aria-pressed",String(active));});});apply();});apply();})();</script>
+<script type="application/json" id="report-data">{"report_date":"2026-12-23","generated_at":"2026-12-23T08:49:09+09:00","search_window":{"start":"2026-12-22T08:52:56+09:00","end":"2026-12-23T08:47:29+09:00","timezone":"Asia/Tokyo","note":"직전 발행 보고서(12월 22일)의 검색 종료 시각 이후부터 이번 검색 마감까지 공개된 기사 3건을 수록했음. 마감 전 중요 미수록 후보도 기존 보고서의 제목·원문 URL과 대조했으며 추가 보완 대상은 확인되지 않았음.","scope":"MONOist 홈페이지·12월 기사 목록·분야별 검색 결과와 원문을 확인했음. 이차전지의 셀·축전지·전고체·LFP·LMR·NCM·소재·제조장치·재활용, 산업 AI·로봇·휴머노이드·모바일 매니퓰레이터·머신비전·AX, GX·CCUS·수소·암모니아·SAF·e-Fuel·페로브스카이트·전력망·ESS, 항공우주·방산소재·핵융합·양자·첨단소재 및 일본 딥테크 스타트업·PoC를 대상으로 했음.","exclusions":"기수록한 HP 600HT의 후속 인터뷰, 기수록 기사 모음, 편집후기·연간 랭킹·광고, 연료전지 전극촉매 일반 해설, 신규 도입 사례 없는 SaaS·MES 전망 토론, 산업 AX 범위 밖의 의료 AI·일반 물류 및 차량 ETC 규격 안내는 제외했음.","sources":["https://monoist.itmedia.co.jp/","https://monoist.itmedia.co.jp/mn/subtop/archive/"]},"articles":[{"id":"20261223-1","category":"AI·로보틱스·AX","coverage_status":"신규","priority":"Medium","title":"DNP·아톰, 일본산 휴머노이드 공동개발 합의…부품·현장 실증도 검토","published_at":"2026-12-23T06:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/23/news011.html","secondary_url":"https://www.dnp.co.jp/news/detail/20178875_1587.html","summary":["다이닛폰인쇄(DNP)와 로봇 스타트업 아톰은 12월 14일 일본산 휴머노이드의 개발·생산·현장 도입을 위한 기본합의를 발표했음. DNP의 데이터 구조화·부품 개발 역량과 아톰의 피지컬 AI·로봇 설계 역량을 결합하는 구상임.","공동개발은 현장 데이터 기반 인식·판단, 기능성 필름 기반 외장·접촉 감지 부품, 장치·부품 인증과 안전한 소프트웨어 갱신으로 나뉨. 제조·물류의 운반·피킹·검사 등을 후보 작업으로 보고, DNP 사업장과 FIO랩에서 안전성·작업 적합성·경제성 평가를 추진할 계획임.","아톰은 2027회계연도 연 200대, 2028회계연도 연 1,000대를 생산 구상으로 제시했음. 이는 실제 생산·판매가 아니며, 이번 협업의 고객별 발주, 작업 성능 및 부품 양산 승인도 기사에서 확인되지 않았음."],"core_technology":"실환경 학습 데이터 구조화, 피지컬 AI, 기능성 필름·촉각 부품, 장치 신원 확인·안전한 갱신","commercialization_stage":"기본합의 체결 및 공동검증 계획 공표; 현장 PoC 결과와 양산 발주 미확인","related_entities":"다이닛폰인쇄(DNP), 아톰, DNP FIO랩; 초기 후보 작업은 제조·물류의 운반·피킹·검사 등임.","posco_implications":"[분석] 제철소 전반으로 확대하기 전에, 사람용 동선을 유지해야 하는 경량 운반이나 검사 한 공정의 후보를 좁힐 필요가 있음. 동일 작업에서 고정형 로봇 또는 자율이동로봇과 사이클타임·사람의 개입·안전조치·총비용을 비교해야 하며, 현 단계는 로봇 도입이나 소재 공급 확정 근거가 아님.","follow_up":"FIO랩 실증의 착수·완료 시점, 반복 성공률·작업 중단 원인·정비시간과 고객 실증 및 부품 발주 여부를 추적할 필요가 있음."},{"id":"20261223-2","category":"항공우주·방산·첨단기술","coverage_status":"신규","priority":"Medium","title":"다이헨, 91kg 선박 프로펠러 시편 공개…와이어 아크 적층조형 검증","published_at":"2026-12-22T11:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/22/news037.html","secondary_url":"https://www.daihen.co.jp/newinfo_2026/news_260518_02.html","summary":["다이헨은 TCT Japan 2026에서 금속 와이어를 아크로 녹여 적층하는 WAAM 장비 ArcBuilder 3D와 대형 시편을 전시했음. 5월에 발표한 사업 진입과 별개로, 이번 기사에서는 실제 조형물과 냉각 시간을 포함한 제작 조건을 공개했음.","선박 프로펠러 형상의 시편은 니켈알루미늄청동으로 조형됐고, 조형 중량 91kg과 냉각 포함 53시간을 기록했다고 소개했음. 전시 부스에서는 로봇의 동작을 시연했으나 실제 용접을 수행하지 않았으며, 53시간은 시편 조형에 든 시간으로 최종 후가공·검사 소요시간은 아님.","장비는 로봇과 자세변환 장치를 조합하고 ADAXIS의 AdaOne으로 조형 경로 작성과 동작 검증을 지원함. 표준 모델의 희망 판매가는 세전 7,500만 엔으로 제시됐으나, 전시 시편의 선급·항공 인증이나 고객 양산 적용은 확인되지 않았음."],"core_technology":"와이어 아크 적층조형(WAAM), 로봇·외부축 협조, 조형 경로 검증 및 이력 확인","commercialization_stage":"장비 사업 진입 및 판매 조건 제시; 실제 조형 시편 전시, 고객 양산·부품 인증 미확인","related_entities":"다이헨, ADAXIS; 조선·항공우주가 적용 후보이며 구체적인 수요처·실증 계약은 기사에 제시되지 않았음.","posco_implications":"[분석] 대형·소량 부품용 철계 와이어와 기존 주조·절삭 대비 소재 사용량을 비교할 가치가 있음. 다만 청동 시편 성과를 철계 부품에 적용할 수 없으며, 경제성은 후가공·검사·인증 비용까지 포함해 판단해야 함.","follow_up":"철계 소재의 적층 방향별 물성, 와이어 로트·공정 이력, 비파괴검사 합격률 및 후가공 포함 납기를 기존 주조·가공과 비교할 필요가 있음."},{"id":"20261223-3","category":"이차전지","coverage_status":"신규","priority":"Low","title":"다이하쓰, 리튬이온 팩 탑재 경차용 시리즈 HEV 공개…2027년 봄 출시 계획","published_at":"2026-12-22T14:30:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/22/news085.html","secondary_url":"https://www.daihatsu.com/jp/news/2026/20261222-1.html","summary":["다이하쓰는 12월 22일 경차용 2세대 e-SMART HYBRID를 발표했음. 엔진은 발전을 담당하고 주행은 모터가 맡는 외부 충전 없는 시리즈 HEV로, 완성차는 2027년 봄 출시 예정임.","발전기와 엔진을 같은 축에 배치하고 전력제어장치(PCU)와 트랜스액슬을 일체화했음. 다이하쓰에 따르면 1세대 대비 트랜스액슬 질량을 19kg 줄였으며, 리튬이온 배터리를 앞좌석 아래에 배치해 실내 공간을 확보했음.","회사는 내연기관차 대비 연비를 20~30% 개선한다는 목표를 제시했으나 최종 양산 모델의 인증연비 실적은 아님. MONOist 기사와 공식 발표에서는 배터리의 용량·화학계·셀 공급사가 특정되지 않았음."],"core_technology":"경차용 시리즈 HEV, PCU·트랜스액슬 일체화, 앞좌석 하부 리튬이온 팩 패키징","commercialization_stage":"구동계 개요 공개 및 신차 출시 계획 발표; 양산 모델 판매·배터리 조달 조건 미확인","related_entities":"다이하쓰공업; 셀·팩 공급사, 공개 발주 및 별도 고객 PoC 미확인","posco_implications":"[분석] 경차용 HEV는 소형 팩의 차량 적용 사례로 참고할 수 있으나, 차종 출시 계획만으로 셀 조달 물량이나 양극재 화학계를 추정할 수 없음. 일반 승용 BEV와 같은 팩 용량을 전제로 수요를 합산하지 않아야 함.","follow_up":"정식 출시 때 인증연비·배터리 용량·출력 요구·셀 공급 공개 여부와 실제 판매량을 확인할 필요가 있음."}],"key_insights":[{"title":"휴머노이드 검증은 생산 목표보다 작업 데이터부터","insight":"DNP·아톰 협업은 부품·현장 데이터·안전한 운영을 함께 다루는 기본합의임. 투자나 도입 판단에는 실증 후보 작업의 반복 성공률과 기존 자동화 대비 총비용이 먼저 필요함."},{"title":"대형 금속 적층은 시편 조형과 납품 가능한 부품을 구분","insight":"다이헨의 91kg 시편은 대형 WAAM 조형 사례임. 그룹의 철계 적용 검토에는 공정 이력과 소재 물성, 후가공·검사·인증을 포함한 전체 비용을 확인해야 함."},{"title":"경차 HEV 보급과 배터리 소재 수요를 분리","insight":"다이하쓰는 소형화와 앞좌석 하부 리튬이온 팩 적용을 공개했음. 셀 조성·용량·조달처가 확인되기 전에는 소재 공급이나 물량 증가의 근거로 삼기 어려움."}],"priority_ranking":[{"id":"20261223-1","title":"DNP·아톰, 일본산 휴머노이드 공동개발 합의…부품·현장 실증도 검토","priority":"Medium"},{"id":"20261223-2","title":"다이헨, 91kg 선박 프로펠러 시편 공개…와이어 아크 적층조형 검증","priority":"Medium"},{"id":"20261223-3","title":"다이하쓰, 리튬이온 팩 탑재 경차용 시리즈 HEV 공개…2027년 봄 출시 계획","priority":"Low"}],"no_new_articles_categories":["GX·전력인프라"],"no_new_subtopics":["이차전지 소재·셀 신기술·제조장치·재활용","모바일 매니퓰레이터·머신비전","CCUS·수소·암모니아","SAF·e-Fuel·페로브스카이트","전력망·ESS","방산 전용 소재·핵융합·양자"],"category_findings":["이차전지: 경차 HEV의 리튬이온 팩 적용 외, 셀·전고체·LFP·LMR·NCM·전극재·전해질·분리막·제조장치·재활용의 신규 적합 기사 미확인임.","AI·로보틱스·AX: 휴머노이드 공동개발 외, 모바일 매니퓰레이터·머신비전·산업 AI의 신규 현장 실증 미확인임.","GX·전력인프라: CCUS·수소·암모니아·SAF·e-Fuel·페로브스카이트·전력망·ESS의 신규 적합 기사 미확인임.","항공우주·방산·첨단기술: WAAM 시편 공개 외, 방산 전용 소재·핵융합·양자의 신규 적합 기사 미확인임."]}</script>
+</body></html>
