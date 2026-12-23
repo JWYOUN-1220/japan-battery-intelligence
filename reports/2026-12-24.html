@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MONOist 신사업 뉴스 | 2026.12.24</title><style>
+:root{
+  --navy:#102a43;
+  --blue:#1d4ed8;
+  --green:#047857;
+  --red:#b91c1c;
+  --orange:#b45309;
+  --gray:#64748b;
+  --bg:#f4f6f8;
+  --line:#e2e8f0;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg);
+  color:#1f2937;
+  font:14px/1.75 -apple-system,BlinkMacSystemFont,
+       "Segoe UI","Noto Sans KR",sans-serif;
+}
+.wrap{max-width:1100px;margin:auto;padding:0 18px}
+header{
+  background:linear-gradient(135deg,var(--navy),var(--blue));
+  color:#fff;
+  padding:36px 0;
+}
+header h1{font-size:29px;margin:5px 0}
+header p{margin:4px 0;color:#dbeafe}
+main{padding:22px 0 50px}
+.box,.card{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:22px;
+  margin:16px 0;
+}
+h2,h3{color:var(--navy)}
+.top{
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  align-items:flex-start;
+}
+.tag,.badge{
+  display:inline-block;
+  padding:4px 9px;
+  border-radius:18px;
+  font-size:12px;
+  font-weight:700;
+  margin:2px;
+}
+.tag{background:#eff6ff;color:var(--blue)}
+.missed{background:#fef3c7;color:#92400e}
+.high{background:#fef2f2;color:var(--red)}
+.medium{background:#fff7ed;color:var(--orange)}
+.low{background:#f1f5f9;color:#475569}
+.meta{color:var(--gray);font-size:13px}
+.summary{
+  background:#f8fafc;
+  padding:16px;
+  border-radius:9px;
+  margin:14px 0;
+}
+.summary p{margin:8px 0}
+.posco{
+  background:#ecfdf5;
+  border-left:4px solid var(--green);
+  padding:15px;
+  border-radius:8px;
+  margin:14px 0;
+}
+.link{
+  display:inline-block;
+  background:var(--navy);
+  color:#fff;
+  padding:8px 13px;
+  border-radius:7px;
+  text-decoration:none;
+  font-weight:700;
+}
+.insight,.rank{
+  padding:11px 0;
+  border-bottom:1px solid var(--line);
+}
+.none span{
+  display:inline-block;
+  background:#f1f5f9;
+  padding:5px 8px;
+  margin:3px;
+  border-radius:7px;
+  font-size:12px;
+}
+.filters{display:flex;flex-wrap:wrap;gap:7px;margin:15px 0}
+.filters button{
+  border:1px solid #cbd5e1;
+  background:#fff;
+  border-radius:8px;
+  padding:7px 12px;
+  cursor:pointer;
+}
+.filters button.active{
+  background:var(--navy);
+  color:#fff;
+  border-color:var(--navy);
+}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.stat{
+  background:rgba(255,255,255,.13);
+  padding:9px 14px;
+  border-radius:8px;
+}
+.stat strong{font-size:21px;display:block}
+@media(max-width:650px){
+  .top{display:block}
+  header h1{font-size:23px}
+  .box,.card{padding:16px}
+}
+
+/* Archive briefing layout */
+body{font-size:14px}main.wrap{padding-top:4px}
+h2{font-size:22px;line-height:1.45;margin:12px 0 16px}
+.summary p{margin:9px 0}.summary b{margin-right:6px}
+.top>div{min-width:0}.top>.badge{flex-shrink:0}
+dd{margin:0}dl{display:grid;grid-template-columns:140px 1fr;gap:9px;margin:18px 0}
+dt{font-weight:700;color:#334155}
+.link.secondary{background:#eff6ff;color:var(--blue)}
+.card-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}
+.scope{margin-top:22px;padding:16px 20px}
+.scope summary{font-weight:700;cursor:pointer;color:var(--navy)}
+.scope p{margin:9px 0}.scope-note{font-size:12px}
+.toolbar{padding:16px 0 2px}.filters{margin:10px 0}
+.filter-label{color:var(--gray);font-size:12px;width:65px;align-self:center}
+.search-row{display:flex;gap:8px;margin:10px 0;align-items:center}
+.search-row input{font:inherit;flex:1;min-width:0;border:1px solid #cbd5e1;border-radius:8px;padding:10px 12px;background:white}
+.search-row button{font:inherit;border:1px solid #cbd5e1;border-radius:8px;padding:10px 12px;background:#fff;cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #60a5fa;outline-offset:3px}
+[hidden]{display:none!important}
+#resultCount{margin:4px 0;color:var(--gray);font-size:13px}
+.empty{text-align:center;padding:28px;border:1px dashed #cbd5e1;background:white;border-radius:12px}
+.rank{display:flex;gap:12px;align-items:center;justify-content:space-between}
+.rank a{color:var(--navy);text-decoration:none}.rank a:hover{text-decoration:underline}
+footer{color:var(--gray);padding:18px 0;font-size:12px}footer a{color:var(--blue)}
+@media(max-width:650px){dl{display:block}dt{margin-top:10px}h2{font-size:20px}.rank{align-items:flex-start}.filter-label{width:100%}.top>.badge{margin-top:8px}.scope{padding:14px}.stats{gap:7px}.stat{flex:1;min-width:64px;padding:8px 11px}.filters button{padding:7px 10px}}
+@media print{header{background:#fff;color:#102a43;padding:15px 0}header p{color:#334155}.stat{border:1px solid #cbd5e1}.toolbar{display:none}.card{break-inside:avoid}body{background:#fff}.scope{display:none}}
+</style></head>
+<body><header><div class="wrap"><p>MONOist · 일본 신사업 인텔리전스</p><h1>일본 신사업 뉴스 브리핑 | 2026.12.24</h1><p>검색 범위: 2026-12-23 08:47:29 JST 이후 ~ 2026-12-24 08:15:33 JST · 신규 6건 · 누락 보완 1건</p><div class="stats"><div class="stat"><strong data-stat="all">7</strong>전체</div><div class="stat"><strong data-stat="High">1</strong>High</div><div class="stat"><strong data-stat="Medium">4</strong>Medium</div><div class="stat"><strong data-stat="Low">2</strong>Low</div></div></div></header>
+<main class="wrap">
+<section class="box"><h2>오늘의 핵심 시사점</h2><div class="insight"><b>일본제철 스테인리스: 증설이 아닌 고부가 제품군 확대</b><br>신설 5CC는 기존 설비를 대체하며 상업운전을 시작했음. 150mm 후판은 아직 제품화 목표이므로, 일본 고합금·극후판 공급 경쟁은 고객 승인과 첫 납품 시점으로 판단할 필요가 있음.</div>
+<div class="insight"><b>제조 AX: 라인 개편과 현장 판단 검증을 구분</b><br>도요타는 AI·로봇을 포함한 공장 개편 계획을, NTT데이터 선단기술은 숙련자 판단을 비교하는 평가 서비스를 공개했음. 자동화 성과를 전제로 하지 말고 공정별 예외 대응과 사람의 승인 기준을 먼저 확인해야 함.</div>
+<div class="insight"><b>선박 효율: 실선 시험값을 통합 제품에 그대로 적용할 수 없음</b><br>나브테스코의 3.4%는 특정 선박에서 AGENT를 시험한 과거 결과임. 통합 제품 NEXUS는 공급 초기로, 장거리 항로의 실측·설치 비용·절감 수혜자까지 확인해야 사업성을 판단할 수 있음.</div></section>
+<nav class="toolbar" aria-label="기사 필터"><div class="filters" data-group="priority"><span class="filter-label">우선순위</span><button type="button" data-value="" aria-pressed="true" class="active">전체</button><button type="button" data-value="High" aria-pressed="false" class="">High</button><button type="button" data-value="Medium" aria-pressed="false" class="">Medium</button><button type="button" data-value="Low" aria-pressed="false" class="">Low</button></div><div class="filters" data-group="coverage"><span class="filter-label">기사 구분</span><button type="button" data-value="" aria-pressed="true" class="active">전체</button><button type="button" data-value="신규" aria-pressed="false" class="">신규</button><button type="button" data-value="누락 보완" aria-pressed="false" class="">누락 보완</button></div><div class="filters" data-group="category"><span class="filter-label">분야</span><button type="button" data-value="" aria-pressed="true" class="active">전체</button><button type="button" data-value="이차전지" aria-pressed="false" class="">이차전지</button><button type="button" data-value="AI·로보틱스·AX" aria-pressed="false" class="">AI·로보틱스·AX</button><button type="button" data-value="GX·전력인프라" aria-pressed="false" class="">GX·전력인프라</button><button type="button" data-value="항공우주·방산·첨단기술" aria-pressed="false" class="">항공우주·방산·첨단기술</button></div><div class="search-row"><input id="query" type="search" aria-label="기업·기술·본문 검색" placeholder="기업명·기술 키워드·기사 본문 검색"><button id="reset" type="button">초기화</button></div><p id="resultCount" aria-live="polite">전체 7건 중 7건 표시</p></nav>
+<p id="empty" class="empty" aria-live="polite" hidden>검색 조건에 맞는 기사가 없음. 필터나 검색어를 변경하거나 초기화할 수 있음.</p>
+<article class="card" id="20261224-1" data-category="항공우주·방산·첨단기술" data-priority="High" data-coverage="신규">
+<div class="top"><div><span class="tag">신규</span><span class="tag">항공우주·방산·첨단기술</span><h2>일본제철, 야마구치 스테인리스 연속주조 설비 상업운전…150mm 후판 제품화 추진</h2><div class="meta">실제 공개일: <time datetime="2026-12-23T14:00:00+09:00">2026-12-23 14:00:00 JST</time></div></div><span class="badge high">High</span></div>
+<div class="summary"><p><b>1.</b> 일본제철은 야마구치제철소 히카리의 신형 슬래브 연속주조 설비 ‘히카리 5CC’가 12월 21일 상업운전에 들어갔다고 발표했음. 투자액은 약 380억 엔, 설비 생산능력은 연 약 50만 톤이며 기존 설비를 대체해 공장의 현행 생산능력을 유지하는 계획임.</p><p><b>2.</b> 수직형 연속주조 설비로 대형 슬래브를 제조하고 표면·내부 품질 개선 장비를 도입했음. 이를 통해 150mm 두께 스테인리스 후판 제품화를 추진하고, 듀플렉스 스테인리스와 고합금 제품군을 확대할 계획임.</p><p><b>3.</b> LNG·원자력·수소·암모니아 설비의 내식·내열 소재 수요를 겨냥했음. 5CC의 상업운전은 확인됐으나 150mm 후판의 판매, 강종별 고객 인증, 개별 프로젝트 수주가 확인된 것은 아님.</p></div>
+<dl><dt>핵심 기술</dt><dd>대형 수직형 슬래브 연속주조, 표면·내부 품질 제어, 스테인리스 극후판·고합금 생산</dd><dt>사업화 단계</dt><dd>설비 상업운전 개시; 150mm 후판 제품화 추진, 개별 인증·수주 미확인</dd><dt>관련 기업·고객·PoC</dt><dd>일본제철 야마구치제철소 히카리 5CC; 구체 고객·프로젝트는 기사에서 미확인임.</dd><dt>Follow-up</dt><dd>제품 규격서 공개, 강종별 최대 폭·두께·단중, 고객 승인 시점과 첫 상업 납품을 추적할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 총량 증설보다는 극후판·고합금 공급 범위 확대가 경쟁 변수임. 일본 수요처에서 두께·단중·내식성 조건이 실제 규격과 공급처 선정 기준으로 연결되는지 확인할 필요가 있음.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/22/news044.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a><a class="link secondary" href="https://www.nipponsteel.com/newsroom/news/2026/20261221_200.html" target="_blank" rel="noopener noreferrer">공개 발표 ↗</a></div></article>
+<article class="card" id="20261224-2" data-category="AI·로보틱스·AX" data-priority="Medium" data-coverage="신규">
+<div class="top"><div><span class="tag">신규</span><span class="tag">AI·로보틱스·AX</span><h2>도요타, 모토마치공장 전면 개편 결정…2033년 재가동과 AI·로봇 도입 추진</h2><div class="meta">실제 공개일: <time datetime="2026-12-23T13:30:00+09:00">2026-12-23 13:30:00 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> 도요타는 아이치현 모토마치공장 양산라인의 전면 개편을 12월 23일 결정했다고 발표했음. 생산은 2029년 중단하고 2033년 재개할 계획이며, 개편 기간에는 국내 다른 공장을 활용해 차량 공급을 유지할 방침임.</p><p><b>2.</b> 도요타 생산방식(TPS)과 숙련 작업을 바탕으로 AI·로봇을 결합하는 공장 자동화 구상 FA3.0 등을 적용할 계획임. 모토마치에서 구현한 기술을 다른 도요타 사업장으로 확산하는 역할도 제시했음.</p><p><b>3.</b> 모토마치는 복수 파워트레인 차종을 혼류 생산해 온 완성차 거점임. 이번 발표는 라인 개편 결정이며, 개편 후 생산 차종·로봇 공급업체·배터리 공정 또는 조달 변경은 기사에 명시되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>TPS 및 숙련 작업과 AI·로봇을 결합하는 FA3.0; 혼류 생산 라인 개편</dd><dt>사업화 단계</dt><dd>투자 방향 및 정지·재가동 일정 발표; 세부 장비 발주·현장 적용 성과 미확인</dd><dt>관련 기업·고객·PoC</dt><dd>도요타자동차 모토마치공장 및 국내 대체 생산거점; 공급업체·공정별 PoC 미공개임.</dd><dt>Follow-up</dt><dd>대체 공장·차종별 생산 이관, 로봇 적용 공정, 인력 개입·품질·사이클타임 목표 및 실제 검증 결과를 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 일본 완성차 공장의 AI·로봇 채택 기준을 볼 사례임. 현재는 공급 재배치와 자동화 요구조건의 공개를 추적하는 단계이며, 배터리나 철강 수요가 늘어난다고 단정할 근거는 없음.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/23/news066.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a><a class="link secondary" href="https://global.toyota/jp/newsroom/corporate/45097942.html" target="_blank" rel="noopener noreferrer">공개 발표 ↗</a></div></article>
+<article class="card" id="20261224-3" data-category="AI·로보틱스·AX" data-priority="Medium" data-coverage="신규">
+<div class="top"><div><span class="tag">신규</span><span class="tag">AI·로보틱스·AX</span><h2>NTT데이터 선단기술, 숙련자 암묵지의 AI 활용 효과를 2개월간 평가하는 서비스 출시</h2><div class="meta">실제 공개일: <time datetime="2026-12-23T15:00:00+09:00">2026-12-23 15:00:00 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> NTT데이터 선단기술은 숙련자의 경험·판단 기준을 AI에서 활용할 수 있는지 검증하는 평가 서비스를 출시했음. 약 2개월은 서비스에서 제시한 검증 기간이며, 고객사의 업무 개선 실적을 뜻하지 않음.</p><p><b>2.</b> 대상 업무를 정한 뒤 기존 자료와 숙련자 인터뷰로 판단 근거와 예외 대응 정보를 정리함. AI가 해당 지식을 참조했을 때와 참조하지 않았을 때의 답변을 비교해 숙련자 판단 재현 수준을 정량·정성으로 평가하는 방식임.</p><p><b>3.</b> 고객이 검증 환경을 직접 사용하는 필드 테스트와 본도입 과제를 담은 결과 보고서를 제공함. 본도입은 평가 이후의 별도 결정이며, 이 서비스의 명명 고객과 현장 개선 수치는 기사에서 확인되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>암묵지 구조화, 지식 참조 여부 비교 평가, 고객 필드 테스트</dd><dt>사업화 단계</dt><dd>평가 서비스 제공 개시; 고객별 본도입 및 운영 성과 미확인</dd><dt>관련 기업·고객·PoC</dt><dd>NTT데이터 선단기술; 제조업 등 대상, 실명 고객·개별 PoC 결과 미공개임.</dd><dt>Follow-up</dt><dd>현장 적용 전 미학습 사례의 재현율·안전상 오답·검토시간과 원자료 통제 조건을 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 설비 이상 시 초기 판단처럼 판단 기준은 있으나 문서화가 어려운 업무에서 비교 평가 구조를 참고할 수 있음. 정답률뿐 아니라 위험한 오답, 근거 추적 가능성, 담당자 승인 조건을 별도로 설정할 필요가 있음.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/23/news060.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a><a class="link secondary" href="https://www.intellilink.co.jp/topics/news_letter/2026/122200" target="_blank" rel="noopener noreferrer">공개 발표 ↗</a></div></article>
+<article class="card" id="20261224-4" data-category="GX·전력인프라" data-priority="Medium" data-coverage="신규">
+<div class="top"><div><span class="tag">신규</span><span class="tag">GX·전력인프라</span><h2>나브테스코, 선박 추진 제어와 AI 항로 최적화 연계…기존 선박 적용 사례 공개</h2><div class="meta">실제 공개일: <time datetime="2026-12-23T09:00:00+09:00">2026-12-23 09:00:00 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> 나브테스코는 OXExpo에서 기존 주기관 원격조종에 선속·부하·연료 유량 제어를 더하는 TELEGRAPH AGENT를 설명했음. 신조선뿐 아니라 기존선에도 추가 설치할 수 있으며, 내항 로로선 ‘제2호쿠렌마루’의 탑재 사례를 소개했음.</p><p><b>2.</b> 이전에 이스턴카라이너의 자동차운반선 MALAYSIA GRACE에서 같은 속도 조건으로 장치 사용·미사용을 교차 비교한 결과, 평균 3.4%의 연비 개선을 보고했음. 이는 특정 선박의 TELEGRAPH AGENT 시험값이며, 항로 최적화를 결합한 NEXUS의 일반 절감률이 아님.</p><p><b>3.</b> TELEGRAPH NEXUS는 Deep Sea Technologies의 Pythia 항로·선속 계획과 선상 추진 제어를 연결하며, 선상 책임자가 계획을 확인하고 승인하는 방식임. 공급은 시작됐으나 통합 솔루션의 충분한 연비 실적은 아직 확보되지 않았다고 회사가 설명했음.</p></div>
+<dl><dt>핵심 기술</dt><dd>선박 추진 피드백 제어, AI 기반 항로·선속 최적화, 선상 책임자 승인, 기존선 추가 설치</dd><dt>사업화 단계</dt><dd>AGENT의 실선 적용·검증 사례 확인; NEXUS 공급 초기, 충분한 연비 실적 미확인</dd><dt>관련 기업·고객·PoC</dt><dd>나브테스코, Deep Sea Technologies, 일본우선, 이스턴카라이너; MALAYSIA GRACE는 AGENT 실증선임.</dd><dt>Follow-up</dt><dd>항속·항로·해상 조건을 통제한 NEXUS 실측, 설치·휴항 비용, 연료비 절감 귀속과 회수기간을 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 장거리 원료·제품 운송의 연료비와 배출 저감에 활용할 수 있는 수단임. 용선 구조에 따라 장비 투자 주체와 연료비 절감 수혜자가 다르므로 계측된 효과와 비용 분담을 함께 확인해야 함.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/23/news021.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div></article>
+<article class="card" id="20261224-5" data-category="항공우주·방산·첨단기술" data-priority="Medium" data-coverage="신규">
+<div class="top"><div><span class="tag">신규</span><span class="tag">항공우주·방산·첨단기술</span><h2>탐론, 냉각장치 없는 내열 메타표면 근적외선 광원 샘플 공급 개시</h2><div class="meta">실제 공개일: <time datetime="2026-12-23T16:00:00+09:00">2026-12-23 16:00:00 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> 탐론은 12월 18일 금속–절연체–금속(MIM) 메타표면 기반 칩형 근적외선 광원의 상업용 샘플 제공을 시작했음. 앞서 오사카대와의 연구가 기술 구현을 다뤘다면, 이번 발표는 고객이 평가할 샘플 공급을 시작한 점이 새로움.</p><p><b>2.</b> 나노 구조가 필요한 파장대에 열복사를 집중시키며, 유리 몰드 렌즈에서 축적한 열관리와 진공 밀봉 구조를 적용해 열화와 외부 표면 온도 상승을 줄였음. 업체 제시 사양은 파장 1.0~2.7μm이며, 발광면 500℃ 조건 연속 점등시험은 4,000시간을 넘겨 진행 중임.</p><p><b>3.</b> 5mm 각형 면광원은 소형 비파괴 분광검사기의 광원으로 제안됐음. 식품 성분·인프라 열화 진단 등은 표적 용도이며, 개별 장비 채택·현장 정확도나 양산 납품은 기사에서 확인되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>MIM 메타표면 파장선택 열복사, 진공 밀봉·열관리, 소형 근적외선 분광 광원</dd><dt>사업화 단계</dt><dd>상업용 샘플 공급 개시; 연속 점등시험 진행, 양산 고객·장비 인증 미확인</dd><dt>관련 기업·고객·PoC</dt><dd>탐론, 오사카대(선행 공동연구); 샘플 평가처 및 산업 현장 PoC 미공개임.</dd><dt>Follow-up</dt><dd>장비업체 샘플 채택, 분광기 전체 전력·S/N 및 온도·분진·진동 조건을 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 휴대형 분광 센서가 필요한 비금속 피복·구조물 점검의 부품 후보임. 해당 광원은 강재 내부 결함을 검출하는 검증된 솔루션이 아니므로 기존 센서 대비 분류 정확도와 현장 환경 적합성을 먼저 볼 필요가 있음.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/23/news063.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a><a class="link secondary" href="https://www.tamron.com/jp/news/detail/20261211143413.html" target="_blank" rel="noopener noreferrer">공개 발표 ↗</a></div></article>
+<article class="card" id="20261224-6" data-category="AI·로보틱스·AX" data-priority="Low" data-coverage="신규">
+<div class="top"><div><span class="tag">신규</span><span class="tag">AI·로보틱스·AX</span><h2>보쉬·마이크로소프트, 차량 AI 협업을 자동주차·운전지원까지 확대</h2><div class="meta">실제 공개일: <time datetime="2026-12-24T06:00:00+09:00">2026-12-24 06:00:00 JST</time></div></div><span class="badge low">Low</span></div>
+<div class="summary"><p><b>1.</b> 보쉬와 마이크로소프트는 차량 내 업무 기능 중심으로 시작한 기존 협업을 운전지원·주차·내비게이션으로 확대한다고 12월 17일 발표했음. 보쉬의 Ally.Cockpit 기반 공동 개발 내용을 CES 2027에서 공개할 계획임.</p><p><b>2.</b> 보쉬의 차량용 소형 언어모델과 마이크로소프트의 클라우드 언어모델·에이전트를 연결하는 분산형 구성을 제시했음. 차량에서 빠른 응답이 필요한 기능을 처리하고, 계산량이 큰 작업과 외부 서비스 연동은 클라우드에 맡기는 구상임.</p><p><b>3.</b> 음성 명령을 주변 인식 및 주차 지원과 연결하는 예를 제시했음. 이는 협업 방향과 기능 예시로, 일본 완성차의 양산 채택이나 공도 성능 실적을 확인한 것은 아님.</p></div>
+<dl><dt>핵심 기술</dt><dd>차량 내 SLM·클라우드 LLM 분산 처리, 차량 인식·운전지원 인터페이스</dd><dt>사업화 단계</dt><dd>기존 협업의 범위 확대·CES 공개 예정; 채택 차종 및 양산 일정 미공개</dd><dt>관련 기업·고객·PoC</dt><dd>보쉬, 마이크로소프트; 구체 완성차 고객·공개 PoC 없음.</dd><dt>Follow-up</dt><dd>공개 시연에서 자동화 범위, 통신 단절 시 동작과 사용자 승인 방식 및 고객 양산 채택 여부를 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 음성 인터페이스와 실제 차량 제어의 연결이 어떻게 분리·검증되는지 볼 비교 사례임. 제철 공정이나 강재·배터리 발주와 직접 연결할 근거는 없으므로 동향 모니터링 대상으로 한정함.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/24/news055.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a><a class="link secondary" href="https://www.bosch.co.jp/press/group-2612-01/" target="_blank" rel="noopener noreferrer">공개 발표 ↗</a></div></article>
+<article class="card" id="20261224-7" data-category="항공우주·방산·첨단기술" data-priority="Low" data-coverage="누락 보완">
+<div class="top"><div><span class="tag missed">누락 보완</span><span class="tag">항공우주·방산·첨단기술</span><h2>니치아·인피니언 마이크로 LED, 렉서스 ES 양산 헤드램프에 채택</h2><div class="meta">실제 공개일: <time datetime="2026-12-23T07:30:00+09:00">2026-12-23 07:30:00 JST</time></div></div><span class="badge low">Low</span></div>
+<div class="summary"><p><b>1.</b> 니치아화학공업과 인피니언은 공동개발한 마이크로 LED 광원 μPLS가 고이토제작소의 고해상도 가변 상향등에 채택됐다고 12월 22일 발표했음. 적용 차량은 2026년 6월 출시한 신형 렉서스 ES로, 이번 발표는 부품 채택을 확인한 것이지 새 차의 출시 발표가 아님.</p><p><b>2.</b> 니치아의 마이크로 LED와 인피니언의 제어용 ASIC을 3차원으로 집적하고, 총 16,384개 픽셀의 광량을 개별 제어하는 구조임. 대향·선행 차량 방향의 조사 범위를 줄이면서 나머지 부분의 시야를 확보하는 고해상도 배광에 활용함.</p><p><b>3.</b> 차량 양산 채택은 확인됐지만 부품의 공급 물량·계약 금액과 다른 차종의 채택 여부는 공개되지 않았음. 본 기사는 직전 마감 전 공개분의 미수록 사례로 실제 공개 시각을 표기했음.</p></div>
+<dl><dt>핵심 기술</dt><dd>마이크로 LED·구동 ASIC 3차원 집적, 픽셀 단위 가변 배광, 온도 추정</dd><dt>사업화 단계</dt><dd>양산 차종 채택 확인; 적용 트림·부품 공급 물량·추가 차종 미확인</dd><dt>관련 기업·고객·PoC</dt><dd>니치아화학공업, 인피니언, 고이토제작소, 도요타자동차 렉서스 ES.</dd><dt>Follow-up</dt><dd>적용 트림과 후속 차종, 모듈 신뢰성 기준 및 방열 부품의 실제 소재 요구가 공개되는지 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 소재·칩·모듈 기업이 분담해 양산 자동차에 진입한 사례임. 포스코그룹 사업 관점에서 적용할 신규 소재 품목이나 거래는 확인되지 않아 참고 동향으로 분류했음.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/23/news056.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a><a class="link secondary" href="https://www.nichia.co.jp/jp/newsroom/2026/2026_122201.html" target="_blank" rel="noopener noreferrer">공개 발표 ↗</a></div></article>
+<section class="box"><h2>우선순위 종합</h2><div class="rank"><a href="#20261224-1"><b>1. 일본제철, 야마구치 스테인리스 연속주조 설비 상업운전…150mm 후판 제품화 추진</b></a><span class="badge high">High</span></div>
+<div class="rank"><a href="#20261224-2"><b>2. 도요타, 모토마치공장 전면 개편 결정…2033년 재가동과 AI·로봇 도입 추진</b></a><span class="badge medium">Medium</span></div>
+<div class="rank"><a href="#20261224-3"><b>3. NTT데이터 선단기술, 숙련자 암묵지의 AI 활용 효과를 2개월간 평가하는 서비스 출시</b></a><span class="badge medium">Medium</span></div>
+<div class="rank"><a href="#20261224-4"><b>4. 나브테스코, 선박 추진 제어와 AI 항로 최적화 연계…기존 선박 적용 사례 공개</b></a><span class="badge medium">Medium</span></div>
+<div class="rank"><a href="#20261224-5"><b>5. 탐론, 냉각장치 없는 내열 메타표면 근적외선 광원 샘플 공급 개시</b></a><span class="badge medium">Medium</span></div>
+<div class="rank"><a href="#20261224-6"><b>6. 보쉬·마이크로소프트, 차량 AI 협업을 자동주차·운전지원까지 확대</b></a><span class="badge low">Low</span></div>
+<div class="rank"><a href="#20261224-7"><b>7. 니치아·인피니언 마이크로 LED, 렉서스 ES 양산 헤드램프에 채택</b></a><span class="badge low">Low</span></div><p class="meta">High는 우선 사업 검토·PoC 또는 핵심 경쟁 동향 점검, Medium은 공개 이정표 추적, Low는 적용성 확인 뒤 재검토를 뜻함. 투자 집행 추천이 아님.</p></section>
+<section class="box none"><h2>조사 범위 내 신규 기사 미확인 분야</h2><p>이차전지: 셀·축전지·전고체·LFP·LMR·NCM·양극재·음극재·전해질·분리막·제조장치·리사이클의 신규 적합 기사 미확인임.</p><p>AI·로보틱스·AX: 제조 AX와 차량 AI 외, 휴머노이드·모바일 매니퓰레이터·머신비전의 신규 현장 실증은 미확인임.</p><p>GX·전력인프라: 선박 에너지 효율화 외, CCUS·수소·암모니아·SAF·e-Fuel·페로브스카이트·전력망·ESS의 신규 적합 기사 미확인임.</p><p>항공우주·방산·첨단기술: 후판·광원 관련 기사 외, 항공우주·방산 전용 소재·핵융합·양자의 신규 적합 기사 미확인임.</p></section>
+<details class="box scope"><summary>조사 범위·출처 확인 기준</summary><p>12월 23일 브리핑 검색 마감 이후 공개된 신규 6건을 수록했음. 직전 마감 전 미수록된 렉서스 ES 양산 광원 채택 기사 1건(12월 23일 07:30 JST)은 실제 공개 시각과 함께 누락 보완했음.</p><p>MONOist 최신·12월 기사 목록, 분야별 키워드 웹 검색 결과와 기사 원문을 대조했음. 배터리 셀·축전지·전고체·LFP·LMR·NCM·소재·제조장치·리사이클, 산업 AI·로봇·휴머노이드·모바일 매니퓰레이터·머신비전·AX, GX·CCUS·수소·암모니아·SAF·e-Fuel·페로브스카이트·전력망·ESS, 항공우주·방산소재·핵융합·양자·첨단소재와 일본 스타트업·PoC를 조사했음.</p><p>기수록 및 기사 모음·연간 순위·퀴즈·광고·리콜·일반 기술해설과 새 사업 이정표가 없는 전망·디자인 사례는 제외했음. 선박 기사는 장치별 공급 단계 및 실선 적용 근거가 제시돼 포함했음.</p><p class="scope-note">신규 적합 기사가 미확인된 경우는 해당 분야에서 실제 사업 활동이 없음을 뜻하지 않음.</p><p class="meta"><a href="https://monoist.itmedia.co.jp/">MONOist 최신 기사</a> · <a href="https://monoist.itmedia.co.jp/mn/subtop/archive/">월간 기사 목록</a></p></details>
+<footer><a href="../index.html">← 뉴스 아카이브</a> · 기사 공개일과 기업 발표일을 구분했음.</footer></main>
+<script>(()=>{const cards=Array.from(document.querySelectorAll("article.card"));document.querySelectorAll("[data-stat]").forEach(el=>{const k=el.dataset.stat;el.textContent=String(k==="all"?cards.length:cards.filter(a=>a.dataset.priority===k).length);});const filters={priority:"",coverage:"",category:""};const query=document.getElementById("query");function apply(){let n=0;cards.forEach(a=>{const match=Object.keys(filters).every(k=>!filters[k]||filters[k]===a.dataset[k])&&a.textContent.toLowerCase().includes(query.value.trim().toLowerCase());a.hidden=!match;if(match)n++});document.getElementById("empty").hidden=n>0;document.getElementById("resultCount").textContent="전체 "+cards.length+"건 중 "+n+"건 표시";}document.querySelectorAll(".filters").forEach(group=>{group.querySelectorAll("button").forEach(button=>button.addEventListener("click",()=>{filters[group.dataset.group]=button.dataset.value;group.querySelectorAll("button").forEach(b=>{const active=b===button;b.classList.toggle("active",active);b.setAttribute("aria-pressed",String(active));});apply();}));});query.addEventListener("input",apply);document.getElementById("reset").addEventListener("click",()=>{query.value="";document.querySelectorAll(".filters").forEach(g=>{filters[g.dataset.group]="";g.querySelectorAll("button").forEach(b=>{const active=b.dataset.value==="";b.classList.toggle("active",active);b.setAttribute("aria-pressed",String(active));});});apply();});apply();})();</script>
+<script type="application/json" id="report-data">{"report_date":"2026-12-24","generated_at":"2026-12-24T08:17:50+09:00","search_window":{"start":"2026-12-23T08:47:29+09:00","end":"2026-12-24T08:15:33+09:00","timezone":"Asia/Tokyo","note":"12월 23일 브리핑 검색 마감 이후 공개된 신규 6건을 수록했음. 직전 마감 전 미수록된 렉서스 ES 양산 광원 채택 기사 1건(12월 23일 07:30 JST)은 실제 공개 시각과 함께 누락 보완했음.","scope":"MONOist 최신·12월 기사 목록, 분야별 키워드 웹 검색 결과와 기사 원문을 대조했음. 배터리 셀·축전지·전고체·LFP·LMR·NCM·소재·제조장치·리사이클, 산업 AI·로봇·휴머노이드·모바일 매니퓰레이터·머신비전·AX, GX·CCUS·수소·암모니아·SAF·e-Fuel·페로브스카이트·전력망·ESS, 항공우주·방산소재·핵융합·양자·첨단소재와 일본 스타트업·PoC를 조사했음.","exclusions":"기수록 및 기사 모음·연간 순위·퀴즈·광고·리콜·일반 기술해설과 새 사업 이정표가 없는 전망·디자인 사례는 제외했음. 선박 기사는 장치별 공급 단계 및 실선 적용 근거가 제시돼 포함했음.","sources":["https://monoist.itmedia.co.jp/","https://monoist.itmedia.co.jp/mn/subtop/archive/"]},"articles":[{"id":"20261224-1","category":"항공우주·방산·첨단기술","coverage_status":"신규","priority":"High","title":"일본제철, 야마구치 스테인리스 연속주조 설비 상업운전…150mm 후판 제품화 추진","published_at":"2026-12-23T14:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/22/news044.html","secondary_url":"https://www.nipponsteel.com/newsroom/news/2026/20261221_200.html","summary":["일본제철은 야마구치제철소 히카리의 신형 슬래브 연속주조 설비 ‘히카리 5CC’가 12월 21일 상업운전에 들어갔다고 발표했음. 투자액은 약 380억 엔, 설비 생산능력은 연 약 50만 톤이며 기존 설비를 대체해 공장의 현행 생산능력을 유지하는 계획임.","수직형 연속주조 설비로 대형 슬래브를 제조하고 표면·내부 품질 개선 장비를 도입했음. 이를 통해 150mm 두께 스테인리스 후판 제품화를 추진하고, 듀플렉스 스테인리스와 고합금 제품군을 확대할 계획임.","LNG·원자력·수소·암모니아 설비의 내식·내열 소재 수요를 겨냥했음. 5CC의 상업운전은 확인됐으나 150mm 후판의 판매, 강종별 고객 인증, 개별 프로젝트 수주가 확인된 것은 아님."],"core_technology":"대형 수직형 슬래브 연속주조, 표면·내부 품질 제어, 스테인리스 극후판·고합금 생산","commercialization_stage":"설비 상업운전 개시; 150mm 후판 제품화 추진, 개별 인증·수주 미확인","related_entities":"일본제철 야마구치제철소 히카리 5CC; 구체 고객·프로젝트는 기사에서 미확인임.","posco_implications":"[분석] 총량 증설보다는 극후판·고합금 공급 범위 확대가 경쟁 변수임. 일본 수요처에서 두께·단중·내식성 조건이 실제 규격과 공급처 선정 기준으로 연결되는지 확인할 필요가 있음.","follow_up":"제품 규격서 공개, 강종별 최대 폭·두께·단중, 고객 승인 시점과 첫 상업 납품을 추적할 필요가 있음."},{"id":"20261224-2","category":"AI·로보틱스·AX","coverage_status":"신규","priority":"Medium","title":"도요타, 모토마치공장 전면 개편 결정…2033년 재가동과 AI·로봇 도입 추진","published_at":"2026-12-23T13:30:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/23/news066.html","secondary_url":"https://global.toyota/jp/newsroom/corporate/45097942.html","summary":["도요타는 아이치현 모토마치공장 양산라인의 전면 개편을 12월 23일 결정했다고 발표했음. 생산은 2029년 중단하고 2033년 재개할 계획이며, 개편 기간에는 국내 다른 공장을 활용해 차량 공급을 유지할 방침임.","도요타 생산방식(TPS)과 숙련 작업을 바탕으로 AI·로봇을 결합하는 공장 자동화 구상 FA3.0 등을 적용할 계획임. 모토마치에서 구현한 기술을 다른 도요타 사업장으로 확산하는 역할도 제시했음.","모토마치는 복수 파워트레인 차종을 혼류 생산해 온 완성차 거점임. 이번 발표는 라인 개편 결정이며, 개편 후 생산 차종·로봇 공급업체·배터리 공정 또는 조달 변경은 기사에 명시되지 않았음."],"core_technology":"TPS 및 숙련 작업과 AI·로봇을 결합하는 FA3.0; 혼류 생산 라인 개편","commercialization_stage":"투자 방향 및 정지·재가동 일정 발표; 세부 장비 발주·현장 적용 성과 미확인","related_entities":"도요타자동차 모토마치공장 및 국내 대체 생산거점; 공급업체·공정별 PoC 미공개임.","posco_implications":"[분석] 일본 완성차 공장의 AI·로봇 채택 기준을 볼 사례임. 현재는 공급 재배치와 자동화 요구조건의 공개를 추적하는 단계이며, 배터리나 철강 수요가 늘어난다고 단정할 근거는 없음.","follow_up":"대체 공장·차종별 생산 이관, 로봇 적용 공정, 인력 개입·품질·사이클타임 목표 및 실제 검증 결과를 확인할 필요가 있음."},{"id":"20261224-3","category":"AI·로보틱스·AX","coverage_status":"신규","priority":"Medium","title":"NTT데이터 선단기술, 숙련자 암묵지의 AI 활용 효과를 2개월간 평가하는 서비스 출시","published_at":"2026-12-23T15:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/23/news060.html","secondary_url":"https://www.intellilink.co.jp/topics/news_letter/2026/122200","summary":["NTT데이터 선단기술은 숙련자의 경험·판단 기준을 AI에서 활용할 수 있는지 검증하는 평가 서비스를 출시했음. 약 2개월은 서비스에서 제시한 검증 기간이며, 고객사의 업무 개선 실적을 뜻하지 않음.","대상 업무를 정한 뒤 기존 자료와 숙련자 인터뷰로 판단 근거와 예외 대응 정보를 정리함. AI가 해당 지식을 참조했을 때와 참조하지 않았을 때의 답변을 비교해 숙련자 판단 재현 수준을 정량·정성으로 평가하는 방식임.","고객이 검증 환경을 직접 사용하는 필드 테스트와 본도입 과제를 담은 결과 보고서를 제공함. 본도입은 평가 이후의 별도 결정이며, 이 서비스의 명명 고객과 현장 개선 수치는 기사에서 확인되지 않았음."],"core_technology":"암묵지 구조화, 지식 참조 여부 비교 평가, 고객 필드 테스트","commercialization_stage":"평가 서비스 제공 개시; 고객별 본도입 및 운영 성과 미확인","related_entities":"NTT데이터 선단기술; 제조업 등 대상, 실명 고객·개별 PoC 결과 미공개임.","posco_implications":"[분석] 설비 이상 시 초기 판단처럼 판단 기준은 있으나 문서화가 어려운 업무에서 비교 평가 구조를 참고할 수 있음. 정답률뿐 아니라 위험한 오답, 근거 추적 가능성, 담당자 승인 조건을 별도로 설정할 필요가 있음.","follow_up":"현장 적용 전 미학습 사례의 재현율·안전상 오답·검토시간과 원자료 통제 조건을 확인할 필요가 있음."},{"id":"20261224-4","category":"GX·전력인프라","coverage_status":"신규","priority":"Medium","title":"나브테스코, 선박 추진 제어와 AI 항로 최적화 연계…기존 선박 적용 사례 공개","published_at":"2026-12-23T09:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/23/news021.html","secondary_url":null,"summary":["나브테스코는 OXExpo에서 기존 주기관 원격조종에 선속·부하·연료 유량 제어를 더하는 TELEGRAPH AGENT를 설명했음. 신조선뿐 아니라 기존선에도 추가 설치할 수 있으며, 내항 로로선 ‘제2호쿠렌마루’의 탑재 사례를 소개했음.","이전에 이스턴카라이너의 자동차운반선 MALAYSIA GRACE에서 같은 속도 조건으로 장치 사용·미사용을 교차 비교한 결과, 평균 3.4%의 연비 개선을 보고했음. 이는 특정 선박의 TELEGRAPH AGENT 시험값이며, 항로 최적화를 결합한 NEXUS의 일반 절감률이 아님.","TELEGRAPH NEXUS는 Deep Sea Technologies의 Pythia 항로·선속 계획과 선상 추진 제어를 연결하며, 선상 책임자가 계획을 확인하고 승인하는 방식임. 공급은 시작됐으나 통합 솔루션의 충분한 연비 실적은 아직 확보되지 않았다고 회사가 설명했음."],"core_technology":"선박 추진 피드백 제어, AI 기반 항로·선속 최적화, 선상 책임자 승인, 기존선 추가 설치","commercialization_stage":"AGENT의 실선 적용·검증 사례 확인; NEXUS 공급 초기, 충분한 연비 실적 미확인","related_entities":"나브테스코, Deep Sea Technologies, 일본우선, 이스턴카라이너; MALAYSIA GRACE는 AGENT 실증선임.","posco_implications":"[분석] 장거리 원료·제품 운송의 연료비와 배출 저감에 활용할 수 있는 수단임. 용선 구조에 따라 장비 투자 주체와 연료비 절감 수혜자가 다르므로 계측된 효과와 비용 분담을 함께 확인해야 함.","follow_up":"항속·항로·해상 조건을 통제한 NEXUS 실측, 설치·휴항 비용, 연료비 절감 귀속과 회수기간을 확인할 필요가 있음."},{"id":"20261224-5","category":"항공우주·방산·첨단기술","coverage_status":"신규","priority":"Medium","title":"탐론, 냉각장치 없는 내열 메타표면 근적외선 광원 샘플 공급 개시","published_at":"2026-12-23T16:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/23/news063.html","secondary_url":"https://www.tamron.com/jp/news/detail/20261211143413.html","summary":["탐론은 12월 18일 금속–절연체–금속(MIM) 메타표면 기반 칩형 근적외선 광원의 상업용 샘플 제공을 시작했음. 앞서 오사카대와의 연구가 기술 구현을 다뤘다면, 이번 발표는 고객이 평가할 샘플 공급을 시작한 점이 새로움.","나노 구조가 필요한 파장대에 열복사를 집중시키며, 유리 몰드 렌즈에서 축적한 열관리와 진공 밀봉 구조를 적용해 열화와 외부 표면 온도 상승을 줄였음. 업체 제시 사양은 파장 1.0~2.7μm이며, 발광면 500℃ 조건 연속 점등시험은 4,000시간을 넘겨 진행 중임.","5mm 각형 면광원은 소형 비파괴 분광검사기의 광원으로 제안됐음. 식품 성분·인프라 열화 진단 등은 표적 용도이며, 개별 장비 채택·현장 정확도나 양산 납품은 기사에서 확인되지 않았음."],"core_technology":"MIM 메타표면 파장선택 열복사, 진공 밀봉·열관리, 소형 근적외선 분광 광원","commercialization_stage":"상업용 샘플 공급 개시; 연속 점등시험 진행, 양산 고객·장비 인증 미확인","related_entities":"탐론, 오사카대(선행 공동연구); 샘플 평가처 및 산업 현장 PoC 미공개임.","posco_implications":"[분석] 휴대형 분광 센서가 필요한 비금속 피복·구조물 점검의 부품 후보임. 해당 광원은 강재 내부 결함을 검출하는 검증된 솔루션이 아니므로 기존 센서 대비 분류 정확도와 현장 환경 적합성을 먼저 볼 필요가 있음.","follow_up":"장비업체 샘플 채택, 분광기 전체 전력·S/N 및 온도·분진·진동 조건을 확인할 필요가 있음."},{"id":"20261224-6","category":"AI·로보틱스·AX","coverage_status":"신규","priority":"Low","title":"보쉬·마이크로소프트, 차량 AI 협업을 자동주차·운전지원까지 확대","published_at":"2026-12-24T06:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/24/news055.html","secondary_url":"https://www.bosch.co.jp/press/group-2612-01/","summary":["보쉬와 마이크로소프트는 차량 내 업무 기능 중심으로 시작한 기존 협업을 운전지원·주차·내비게이션으로 확대한다고 12월 17일 발표했음. 보쉬의 Ally.Cockpit 기반 공동 개발 내용을 CES 2027에서 공개할 계획임.","보쉬의 차량용 소형 언어모델과 마이크로소프트의 클라우드 언어모델·에이전트를 연결하는 분산형 구성을 제시했음. 차량에서 빠른 응답이 필요한 기능을 처리하고, 계산량이 큰 작업과 외부 서비스 연동은 클라우드에 맡기는 구상임.","음성 명령을 주변 인식 및 주차 지원과 연결하는 예를 제시했음. 이는 협업 방향과 기능 예시로, 일본 완성차의 양산 채택이나 공도 성능 실적을 확인한 것은 아님."],"core_technology":"차량 내 SLM·클라우드 LLM 분산 처리, 차량 인식·운전지원 인터페이스","commercialization_stage":"기존 협업의 범위 확대·CES 공개 예정; 채택 차종 및 양산 일정 미공개","related_entities":"보쉬, 마이크로소프트; 구체 완성차 고객·공개 PoC 없음.","posco_implications":"[분석] 음성 인터페이스와 실제 차량 제어의 연결이 어떻게 분리·검증되는지 볼 비교 사례임. 제철 공정이나 강재·배터리 발주와 직접 연결할 근거는 없으므로 동향 모니터링 대상으로 한정함.","follow_up":"공개 시연에서 자동화 범위, 통신 단절 시 동작과 사용자 승인 방식 및 고객 양산 채택 여부를 확인할 필요가 있음."},{"id":"20261224-7","category":"항공우주·방산·첨단기술","coverage_status":"누락 보완","priority":"Low","title":"니치아·인피니언 마이크로 LED, 렉서스 ES 양산 헤드램프에 채택","published_at":"2026-12-23T07:30:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/23/news056.html","secondary_url":"https://www.nichia.co.jp/jp/newsroom/2026/2026_122201.html","summary":["니치아화학공업과 인피니언은 공동개발한 마이크로 LED 광원 μPLS가 고이토제작소의 고해상도 가변 상향등에 채택됐다고 12월 22일 발표했음. 적용 차량은 2026년 6월 출시한 신형 렉서스 ES로, 이번 발표는 부품 채택을 확인한 것이지 새 차의 출시 발표가 아님.","니치아의 마이크로 LED와 인피니언의 제어용 ASIC을 3차원으로 집적하고, 총 16,384개 픽셀의 광량을 개별 제어하는 구조임. 대향·선행 차량 방향의 조사 범위를 줄이면서 나머지 부분의 시야를 확보하는 고해상도 배광에 활용함.","차량 양산 채택은 확인됐지만 부품의 공급 물량·계약 금액과 다른 차종의 채택 여부는 공개되지 않았음. 본 기사는 직전 마감 전 공개분의 미수록 사례로 실제 공개 시각을 표기했음."],"core_technology":"마이크로 LED·구동 ASIC 3차원 집적, 픽셀 단위 가변 배광, 온도 추정","commercialization_stage":"양산 차종 채택 확인; 적용 트림·부품 공급 물량·추가 차종 미확인","related_entities":"니치아화학공업, 인피니언, 고이토제작소, 도요타자동차 렉서스 ES.","posco_implications":"[분석] 소재·칩·모듈 기업이 분담해 양산 자동차에 진입한 사례임. 포스코그룹 사업 관점에서 적용할 신규 소재 품목이나 거래는 확인되지 않아 참고 동향으로 분류했음.","follow_up":"적용 트림과 후속 차종, 모듈 신뢰성 기준 및 방열 부품의 실제 소재 요구가 공개되는지 확인할 필요가 있음."}],"key_insights":[{"title":"일본제철 스테인리스: 증설이 아닌 고부가 제품군 확대","insight":"신설 5CC는 기존 설비를 대체하며 상업운전을 시작했음. 150mm 후판은 아직 제품화 목표이므로, 일본 고합금·극후판 공급 경쟁은 고객 승인과 첫 납품 시점으로 판단할 필요가 있음."},{"title":"제조 AX: 라인 개편과 현장 판단 검증을 구분","insight":"도요타는 AI·로봇을 포함한 공장 개편 계획을, NTT데이터 선단기술은 숙련자 판단을 비교하는 평가 서비스를 공개했음. 자동화 성과를 전제로 하지 말고 공정별 예외 대응과 사람의 승인 기준을 먼저 확인해야 함."},{"title":"선박 효율: 실선 시험값을 통합 제품에 그대로 적용할 수 없음","insight":"나브테스코의 3.4%는 특정 선박에서 AGENT를 시험한 과거 결과임. 통합 제품 NEXUS는 공급 초기로, 장거리 항로의 실측·설치 비용·절감 수혜자까지 확인해야 사업성을 판단할 수 있음."}],"priority_ranking":[{"id":"20261224-1","title":"일본제철, 야마구치 스테인리스 연속주조 설비 상업운전…150mm 후판 제품화 추진","priority":"High"},{"id":"20261224-2","title":"도요타, 모토마치공장 전면 개편 결정…2033년 재가동과 AI·로봇 도입 추진","priority":"Medium"},{"id":"20261224-3","title":"NTT데이터 선단기술, 숙련자 암묵지의 AI 활용 효과를 2개월간 평가하는 서비스 출시","priority":"Medium"},{"id":"20261224-4","title":"나브테스코, 선박 추진 제어와 AI 항로 최적화 연계…기존 선박 적용 사례 공개","priority":"Medium"},{"id":"20261224-5","title":"탐론, 냉각장치 없는 내열 메타표면 근적외선 광원 샘플 공급 개시","priority":"Medium"},{"id":"20261224-6","title":"보쉬·마이크로소프트, 차량 AI 협업을 자동주차·운전지원까지 확대","priority":"Low"},{"id":"20261224-7","title":"니치아·인피니언 마이크로 LED, 렉서스 ES 양산 헤드램프에 채택","priority":"Low"}],"no_new_articles_categories":["이차전지"],"category_findings":["이차전지: 셀·축전지·전고체·LFP·LMR·NCM·양극재·음극재·전해질·분리막·제조장치·리사이클의 신규 적합 기사 미확인임.","AI·로보틱스·AX: 제조 AX와 차량 AI 외, 휴머노이드·모바일 매니퓰레이터·머신비전의 신규 현장 실증은 미확인임.","GX·전력인프라: 선박 에너지 효율화 외, CCUS·수소·암모니아·SAF·e-Fuel·페로브스카이트·전력망·ESS의 신규 적합 기사 미확인임.","항공우주·방산·첨단기술: 후판·광원 관련 기사 외, 항공우주·방산 전용 소재·핵융합·양자의 신규 적합 기사 미확인임."]}</script>
+</body></html>
