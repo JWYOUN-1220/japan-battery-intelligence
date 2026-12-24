@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MONOist 신사업 뉴스 | 2026.12.25</title><style>
+:root{
+  --navy:#102a43;
+  --blue:#1d4ed8;
+  --green:#047857;
+  --red:#b91c1c;
+  --orange:#b45309;
+  --gray:#64748b;
+  --bg:#f4f6f8;
+  --line:#e2e8f0;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg);
+  color:#1f2937;
+  font:14px/1.75 -apple-system,BlinkMacSystemFont,
+       "Segoe UI","Noto Sans KR",sans-serif;
+}
+.wrap{max-width:1100px;margin:auto;padding:0 18px}
+header{
+  background:linear-gradient(135deg,var(--navy),var(--blue));
+  color:#fff;
+  padding:36px 0;
+}
+header h1{font-size:29px;margin:5px 0}
+header p{margin:4px 0;color:#dbeafe}
+main{padding:22px 0 50px}
+.box,.card{
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:22px;
+  margin:16px 0;
+}
+h2,h3{color:var(--navy)}
+.top{
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  align-items:flex-start;
+}
+.tag,.badge{
+  display:inline-block;
+  padding:4px 9px;
+  border-radius:18px;
+  font-size:12px;
+  font-weight:700;
+  margin:2px;
+}
+.tag{background:#eff6ff;color:var(--blue)}
+.missed{background:#fef3c7;color:#92400e}
+.high{background:#fef2f2;color:var(--red)}
+.medium{background:#fff7ed;color:var(--orange)}
+.low{background:#f1f5f9;color:#475569}
+.meta{color:var(--gray);font-size:13px}
+.summary{
+  background:#f8fafc;
+  padding:16px;
+  border-radius:9px;
+  margin:14px 0;
+}
+.summary p{margin:8px 0}
+.posco{
+  background:#ecfdf5;
+  border-left:4px solid var(--green);
+  padding:15px;
+  border-radius:8px;
+  margin:14px 0;
+}
+.link{
+  display:inline-block;
+  background:var(--navy);
+  color:#fff;
+  padding:8px 13px;
+  border-radius:7px;
+  text-decoration:none;
+  font-weight:700;
+}
+.insight,.rank{
+  padding:11px 0;
+  border-bottom:1px solid var(--line);
+}
+.none span{
+  display:inline-block;
+  background:#f1f5f9;
+  padding:5px 8px;
+  margin:3px;
+  border-radius:7px;
+  font-size:12px;
+}
+.filters{display:flex;flex-wrap:wrap;gap:7px;margin:15px 0}
+.filters button{
+  border:1px solid #cbd5e1;
+  background:#fff;
+  border-radius:8px;
+  padding:7px 12px;
+  cursor:pointer;
+}
+.filters button.active{
+  background:var(--navy);
+  color:#fff;
+  border-color:var(--navy);
+}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.stat{
+  background:rgba(255,255,255,.13);
+  padding:9px 14px;
+  border-radius:8px;
+}
+.stat strong{font-size:21px;display:block}
+@media(max-width:650px){
+  .top{display:block}
+  header h1{font-size:23px}
+  .box,.card{padding:16px}
+}
+
+/* Archive briefing layout */
+body{font-size:14px}main.wrap{padding-top:4px}
+h2{font-size:22px;line-height:1.45;margin:12px 0 16px}
+.summary p{margin:9px 0}.summary b{margin-right:6px}
+.top>div{min-width:0}.top>.badge{flex-shrink:0}
+dd{margin:0}dl{display:grid;grid-template-columns:140px 1fr;gap:9px;margin:18px 0}
+dt{font-weight:700;color:#334155}
+.link.secondary{background:#eff6ff;color:var(--blue)}
+.card-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}
+.scope{margin-top:22px;padding:16px 20px}
+.scope summary{font-weight:700;cursor:pointer;color:var(--navy)}
+.scope p{margin:9px 0}.scope-note{font-size:12px}
+.toolbar{padding:16px 0 2px}.filters{margin:10px 0}
+.filter-label{color:var(--gray);font-size:12px;width:65px;align-self:center}
+.search-row{display:flex;gap:8px;margin:10px 0;align-items:center}
+.search-row input{font:inherit;flex:1;min-width:0;border:1px solid #cbd5e1;border-radius:8px;padding:10px 12px;background:white}
+.search-row button{font:inherit;border:1px solid #cbd5e1;border-radius:8px;padding:10px 12px;background:#fff;cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #60a5fa;outline-offset:3px}
+[hidden]{display:none!important}
+#resultCount{margin:4px 0;color:var(--gray);font-size:13px}
+.empty{text-align:center;padding:28px;border:1px dashed #cbd5e1;background:white;border-radius:12px}
+.rank{display:flex;gap:12px;align-items:center;justify-content:space-between}
+.rank a{color:var(--navy);text-decoration:none}.rank a:hover{text-decoration:underline}
+footer{color:var(--gray);padding:18px 0;font-size:12px}footer a{color:var(--blue)}
+@media(max-width:650px){dl{display:block}dt{margin-top:10px}h2{font-size:20px}.rank{align-items:flex-start}.filter-label{width:100%}.top>.badge{margin-top:8px}.scope{padding:14px}.stats{gap:7px}.stat{flex:1;min-width:64px;padding:8px 11px}.filters button{padding:7px 10px}}
+@media print{header{background:#fff;color:#102a43;padding:15px 0}header p{color:#334155}.stat{border:1px solid #cbd5e1}.toolbar{display:none}.card{break-inside:avoid}body{background:#fff}.scope{display:none}}
+</style></head>
+<body><header><div class="wrap"><p>MONOist · 일본 신사업 인텔리전스</p><h1>일본 신사업 뉴스 브리핑 | 2026.12.25</h1><p>검색 범위: 2026-12-24 08:15:33 JST 이후 ~ 2026-12-25 08:42:52 JST · 신규 9건 · 누락 보완 1건</p><div class="stats"><div class="stat"><strong data-stat="all">10</strong>전체</div><div class="stat"><strong data-stat="High">2</strong>High</div><div class="stat"><strong data-stat="Medium">4</strong>Medium</div><div class="stat"><strong data-stat="Low">4</strong>Low</div></div></div></header>
+<main class="wrap">
+<section class="box"><h2>오늘의 핵심 시사점</h2><div class="insight"><b>휴머노이드: 부품 공동설계와 현장 도입은 별개 이정표</b><br>르네사스·아톰은 제어 반도체와 공장 활용을 검토하는 기본합의 단계임. 도넛로보틱스의 한정 리스는 초기 상업 조건이지만, 제조 현장 판단에는 투입 후 가동률·정비·안전 대응과 작업 단가가 필요함.</div>
+<div class="insight"><b>GX 소재 연구: 효율뿐 아니라 내구성과 공정 재현성</b><br>교토대·히타치는 물 분해 광촉매와 무연 페로브스카이트의 연구 데이터를 연결하기로 했음. 실증 전 단계이므로 효율 수치가 나온 뒤에도 면적·열화·양산공정의 재현성을 따로 확인해야 함.</div>
+<div class="insight"><b>소재 고객 진입: 현지 제조·기술지원과 승인 일정</b><br>도레이·AEMC는 대만 합작을 통해 반도체용 폴리이미드의 현지 공급을 추진함. 현지화 합의가 공급 실적은 아니며, 신규 고객 공급 시점은 공정 인증과 생산설비 진행으로 판단할 필요가 있음.</div></section>
+<nav class="toolbar" aria-label="기사 필터"><div class="filters" data-group="priority"><span class="filter-label">우선순위</span><button type="button" data-value="" aria-pressed="true" class="active">전체</button><button type="button" data-value="High" aria-pressed="false" class="">High</button><button type="button" data-value="Medium" aria-pressed="false" class="">Medium</button><button type="button" data-value="Low" aria-pressed="false" class="">Low</button></div><div class="filters" data-group="coverage"><span class="filter-label">기사 구분</span><button type="button" data-value="" aria-pressed="true" class="active">전체</button><button type="button" data-value="신규" aria-pressed="false" class="">신규</button><button type="button" data-value="누락 보완" aria-pressed="false" class="">누락 보완</button></div><div class="filters" data-group="category"><span class="filter-label">분야</span><button type="button" data-value="" aria-pressed="true" class="active">전체</button><button type="button" data-value="이차전지" aria-pressed="false" class="">이차전지</button><button type="button" data-value="AI·로보틱스·AX" aria-pressed="false" class="">AI·로보틱스·AX</button><button type="button" data-value="GX·전력인프라" aria-pressed="false" class="">GX·전력인프라</button><button type="button" data-value="항공우주·방산·첨단기술" aria-pressed="false" class="">항공우주·방산·첨단기술</button></div><div class="search-row"><input id="query" type="search" aria-label="기업·기술·본문 검색" placeholder="기업명·기술 키워드·기사 본문 검색"><button id="reset" type="button">초기화</button></div><p id="resultCount" aria-live="polite">전체 10건 중 10건 표시</p></nav>
+<p id="empty" class="empty" aria-live="polite" hidden>검색 조건에 맞는 기사가 없음. 필터나 검색어를 변경하거나 초기화할 수 있음.</p>
+<article class="card" id="20261225-1" data-category="AI·로보틱스·AX" data-priority="High" data-coverage="신규">
+<div class="top"><div><span class="tag">신규</span><span class="tag">AI·로보틱스·AX</span><h2>르네사스·아톰, 휴머노이드용 반도체와 반도체 공장 적용을 공동 검토</h2><div class="meta">실제 공개일: <time datetime="2026-12-24T17:30:00+09:00">2026-12-24 17:30:00 JST</time></div></div><span class="badge high">High</span></div>
+<div class="summary"><p><b>1.</b> 르네사스 일렉트로닉스와 일본 로봇 스타트업 아톰은 12월 24일 휴머노이드용 반도체 개발, 기체 적용·양산 검토, 반도체 공장 활용을 위한 기본합의를 발표했음. 앞서 보도된 DNP·아톰 협업과는 상대방과 개발 범위가 다른 별도 발표임.</p><p><b>2.</b> 아톰은 초기 사용자로 기체 요구사항과 평가 결과를 제공하고, 르네사스는 제어용 MPU, 관절 제어용 MCU·전력반도체의 기존 제품 최적화와 신규 개발을 검토함. 기체에서 응답 지연·전력·발열·연속 가동 등을 검증할 계획이며, 2027년 평가 키트 투입은 르네사스의 계획임.</p><p><b>3.</b> 반도체 공장에서는 부재 운반과 설비 점검을 후보 업무로 설정했음. 클린룸 청정도·정전기·작업자 안전을 검토할 예정이며, 실제 클린룸 투입이나 양산 계약이 확인된 것은 아님.</p></div>
+<dl><dt>핵심 기술</dt><dd>휴머노이드 제어용 MPU·MCU, 액추에이터 전력반도체, 센서·전원 관리</dd><dt>사업화 단계</dt><dd>기본합의 체결; 실기 적용 평가와 제조 현장 시험 도입 계획</dd><dt>관련 기업·고객·PoC</dt><dd>르네사스 일렉트로닉스, 아톰; 평가 후보는 르네사스 반도체 생산거점임.</dd><dt>Follow-up</dt><dd>평가 키트 출시와 칩 채택 범위, 투입 거점·업무, 청정도와 정전기 기준이 포함된 실증 결과를 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 부품업체이자 최초 수요처가 될 수 있는 기업이 직접 로봇 요구사항을 정하는 사례임. 소재·공장 자동화 관점에서는 시범 시연보다 현장 환경에서 가동률과 유지보수성이 확인되는지 우선 추적할 필요가 있음.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/24/news082.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div></article>
+<article class="card" id="20261225-2" data-category="AI·로보틱스·AX" data-priority="High" data-coverage="누락 보완">
+<div class="top"><div><span class="tag missed">누락 보완</span><span class="tag">AI·로보틱스·AX</span><h2>도넛로보틱스, 휴머노이드 월 25만 엔 리스 개시…니시마쓰건설과 실증</h2><div class="meta">실제 공개일: <time datetime="2026-12-24T07:30:00+09:00">2026-12-24 07:30:00 JST</time></div></div><span class="badge high">High</span></div>
+<div class="summary"><p><b>1.</b> 일본 스타트업 도넛로보틱스는 12월 2일 신형 이족보행 휴머노이드 cinnamon 2 실기를 공개했음. 건설 검사·경비용 모델은 50대 한정으로 월 25만 엔 리스를 시작했으며, 제시 가격은 실제 가동 비용이나 작업자 대체 효과가 아님.</p><p><b>2.</b> 니시마쓰건설과는 12월 22일 자본·업무 제휴를 발표했음. 기존 건설기계를 개조하지 않는 작업 보조 방식을 시험 중이며, 기술자 지시에 따른 초기 시연과 현장 무인 운용은 다른 단계임.</p><p><b>3.</b> 공개한 엣지 추론용 donut Gamma chip은 FPGA 시제품의 동작을 확인한 단계임. 양산 SoC 성능과 실제 기체 탑재는 아직 미확인이며, 2029년 2분기 양산은 목표임.</p></div>
+<dl><dt>핵심 기술</dt><dd>이족보행 플랫폼, 동작 인식, 현장 원격·반자율 검증, 엣지 추론용 FPGA 시제품</dd><dt>사업화 단계</dt><dd>검사·경비 모델 한정 리스 개시; 건설 PoC 진행, 칩은 FPGA 단계</dd><dt>관련 기업·고객·PoC</dt><dd>도넛로보틱스, 니시마쓰건설; 검사·경비 모델의 실제 계약 대수는 미확인임.</dd><dt>Follow-up</dt><dd>리스 출하·갱신률, 현장 개입 빈도, 중단률·가동률, 사고 시 정지·책임 조건 및 건설 실증 결과를 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 기존 장비를 활용하는 방식은 공정 변경 비용을 줄일 수 있으나, 장비 가격만으로 사업성이 입증되지는 않음. 작업자 감독·재시도·정비와 안전 책임을 포함한 작업 1회당 비용을 기존 원격장비나 전용 자동화와 비교해야 함.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/24/news047.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a><a class="link secondary" href="https://www.nishimatsu.co.jp/news/2026/ai_2.html" target="_blank" rel="noopener noreferrer">공개 발표 ↗</a></div></article>
+<article class="card" id="20261225-3" data-category="GX·전력인프라" data-priority="Medium" data-coverage="신규">
+<div class="top"><div><span class="tag">신규</span><span class="tag">GX·전력인프라</span><h2>교토대·히타치, 태양광 수소와 무연 페로브스카이트용 AI 연구 기반 구축 착수</h2><div class="meta">실제 공개일: <time datetime="2026-12-24T14:00:00+09:00">2026-12-24 14:00:00 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> 교토대와 히타치는 12월 23일 물 분해 광촉매와 납을 쓰지 않는 페로브스카이트 태양전지를 대상으로 AI 연구 기반을 구축한다고 발표했음. 신규 소재 성능이나 상업 설비 가동을 발표한 것은 아님.</p><p><b>2.</b> 공통 기반 AI4LEC에서 소재 합성·계측·계산 데이터를 연결할 계획임. AI가 후보 물질, 합성 조건 또는 다음 실험을 제안하고 연구자가 판단·검증한 결과를 다시 반영하는 구조임.</p><p><b>3.</b> 광촉매는 물 분해 반응에 필요한 소재와 계면을, 태양전지는 계면뿐 아니라 공정 적합성과 장기 안정성을 함께 검토함. 연구 초기부터 내구성과 제조 재현성을 평가하는 Lab to Fab 접근이며, 실증 파트너나 실물 모듈 사양은 공개되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>광촉매 물 분해, 무연 페로브스카이트 계면, 소재 인포매틱스·사람 참여 반복 검증</dd><dt>사업화 단계</dt><dd>공동 연구·데이터 기반 구축 착수; 현장 실증 및 양산 미확인</dd><dt>관련 기업·고객·PoC</dt><dd>교토대·히타치제작소; 외부 실증 업체와 구매 고객 미공개임.</dd><dt>Follow-up</dt><dd>광촉매의 태양광-수소 변환효율·지속시간, 태양전지의 면적·효율·안정성, 파일럿 재현 데이터를 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 태양광 수소·태양전지를 단기 구매 기회로 보기보다는 소재 선별부터 열화·공정 조건을 함께 평가하는 방법의 벤치마크로 볼 사안임. 공동 연구 검토 시 데이터 권리와 시료별 제조 편차를 먼저 확인할 필요가 있음.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/24/news033.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a><a class="link secondary" href="https://www.t.kyoto-u.ac.jp/ja/news-events/news/admg/arise" target="_blank" rel="noopener noreferrer">공개 발표 ↗</a></div></article>
+<article class="card" id="20261225-4" data-category="AI·로보틱스·AX" data-priority="Medium" data-coverage="신규">
+<div class="top"><div><span class="tag">신규</span><span class="tag">AI·로보틱스·AX</span><h2>다케나카공무점, 시공 사진·숙련자 지식을 검색하는 사내 AI 운영 개시</h2><div class="meta">실제 공개일: <time datetime="2026-12-24T12:00:00+09:00">2026-12-24 12:00:00 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> 다케나카공무점은 현장 순회 기록을 활용하는 사내 AI 채팅 ‘AI 기술책임자’를 자체 개발해 2026년 11월부터 운용했다고 12월 22일 밝혔음. 대상은 젊은·중견 시공기술자이며, 외부 판매 제품은 아님.</p><p><b>2.</b> 2004년부터 축적한 시공 사진과 지도 의견을 검색 가능한 형태로 정리했음. 검색증강생성(RAG)으로 과거 사례를 사진과 함께 보여주고, 별도 TakeRAG 시스템과 연계해 표준·지침도 함께 찾아줌.</p><p><b>3.</b> 시스템은 AWS에서 내부 인력이 개발했으며 현장 질문을 향후 교육에 활용할 계획임. 운영 개시는 실제 이정표이나 답변 정확도·안전 개선·시간 절감의 정량 수치는 기사에서 공개되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>사진·텍스트 기반 RAG, 사내 기술표준 검색 연동, AWS 내부 개발</dd><dt>사업화 단계</dt><dd>사내 운용 개시; 외부 상용화 및 정량 성과 미확인</dd><dt>관련 기업·고객·PoC</dt><dd>다케나카공무점, AWS; 내부 시공기술자가 초기 사용자임.</dd><dt>Follow-up</dt><dd>근거 사진·문서 일치율, 최신 기준 반영, 유사 현장 오인 비율 및 교육·검토시간 절감을 추적할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] EPC·정비 현장에서 과거 사례와 최신 절차를 함께 제공하는 비교 사례임. 표준 문서의 개정 일자와 사례 적용 범위를 분리하고 안전·품질 판단은 담당자가 승인하도록 해야 함.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/24/news061.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a><a class="link secondary" href="https://www.takenaka.co.jp/news/2026/12/10/" target="_blank" rel="noopener noreferrer">공개 발표 ↗</a></div></article>
+<article class="card" id="20261225-5" data-category="항공우주·방산·첨단기술" data-priority="Medium" data-coverage="신규">
+<div class="top"><div><span class="tag">신규</span><span class="tag">항공우주·방산·첨단기술</span><h2>도레이·AEMC, 대만에서 반도체용 폴리이미드를 생산할 합작사 설립 합의</h2><div class="meta">실제 공개일: <time datetime="2026-12-24T16:00:00+09:00">2026-12-24 16:00:00 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> 도레이와 대만 AEMC는 12월 21일 반도체 공정용 폴리이미드를 현지 생산·판매하는 합작사를 설립하기로 합의했음. TORAY AEMC의 지분은 도레이 51%, AEMC 49%로 제시됐음.</p><p><b>2.</b> 도레이의 소재·고분자 설계 기술과 AEMC의 현지 생산·품질관리 및 고객 대응 경험을 결합할 방침임. 고객과 가까운 곳에서 기술지원과 공정 요구 반영을 신속하게 하겠다는 계획임.</p><p><b>3.</b> 합작사 설립 합의와 이후의 생산·고객 인증은 별도 단계임. 생산 용량, 개시 시점, 특정 반도체 고객, 장기 공급 계약은 기사에 제시되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>반도체용 폴리이미드 코팅 소재, 현지 제조·품질관리·고객 기술지원</dd><dt>사업화 단계</dt><dd>JV 설립 합의; 양산·고객 공정 인증 미확인</dd><dt>관련 기업·고객·PoC</dt><dd>도레이, Advanced Echem Materials(AEMC); 대만 반도체 고객 미공개임.</dd><dt>Follow-up</dt><dd>현지 공장 계획, 품목별 공정 인증 주체·기간, 양산 개시와 최초 공급 계약을 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 고객 인접 생산과 응용기술지원을 함께 확보하는 소재 공급 모델의 사례임. 반도체 공정용 폴리이미드와 전지용 바인더는 인증 요건이 달라 소재명이 같다는 이유로 직접 사업 기회로 볼 수 없음.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/24/news056.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a><a class="link secondary" href="https://www.toray.co.jp/news/article.html?contentId=yw4h8q34" target="_blank" rel="noopener noreferrer">공개 발표 ↗</a></div></article>
+<article class="card" id="20261225-6" data-category="항공우주·방산·첨단기술" data-priority="Medium" data-coverage="신규">
+<div class="top"><div><span class="tag">신규</span><span class="tag">항공우주·방산·첨단기술</span><h2>다카라스탠더드·JAXA, 달 표토를 법랑 유약으로 쓰는 공동연구 계약</h2><div class="meta">실제 공개일: <time datetime="2026-12-24T16:30:00+09:00">2026-12-24 16:30:00 JST</time></div></div><span class="badge medium">Medium</span></div>
+<div class="summary"><p><b>1.</b> 다카라스탠더드는 12월 24일 JAXA와 달 표토(레골리스) 성분을 이용한 법랑 소재 공동연구 계약을 체결했다고 발표했음. 기존 주택설비의 금속 표면에 유리질층을 입히는 기술을 월면 건자재와 내장재로 확장하는 연구임.</p><p><b>2.</b> 달 표토를 현지 유약 원료로 활용할 수 있는지, 유약을 얻어 월면 조건에서 법랑이나 유리 코팅을 만들 수 있는지를 검증할 예정임. 자외선·열변화·미세먼지 등은 해결해야 할 조건이며, 실제 달 표토로 내구성을 확인했다는 발표는 아님.</p><p><b>3.</b> 회사는 2035년까지 우주사업 수익화, 2050년대 월면 법랑 제조기술 확립을 목표로 제시했음. 월면 시공, 고객 계약, 수익화 실적은 확인되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>달 표토 유약화, 금속·유리질 복합 코팅, 현지 자원 활용(ISRU)</dd><dt>사업화 단계</dt><dd>공동연구 계약·기초 성립성 검증 예정; 월면 시험 및 상용화 미확인</dd><dt>관련 기업·고객·PoC</dt><dd>다카라스탠더드, JAXA; 건축 수요처·납품 계획은 미공개임.</dd><dt>Follow-up</dt><dd>모사 표토의 조성 변동·유약화 수율, 접착 박리·열사이클 내구성, 시편 제작과 시험 공개를 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 법랑용 강판·코팅에서 열팽창 적합성과 박리 내구성을 보는 장기 사례임. 월면 소재 공급보다는 지상 극한 환경의 코팅 성능 검증과 공통으로 쓸 수 있는 기술에 한해 추적 가치가 있음.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/24/news079.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div></article>
+<article class="card" id="20261225-7" data-category="이차전지" data-priority="Low" data-coverage="신규">
+<div class="top"><div><span class="tag">신규</span><span class="tag">이차전지</span><h2>다이하쓰, 경차용 HEV 기술을 승용 BEV·전동 4WD로 확장 개발</h2><div class="meta">실제 공개일: <time datetime="2026-12-24T09:00:00+09:00">2026-12-24 09:00:00 JST</time></div></div><span class="badge low">Low</span></div>
+<div class="summary"><p><b>1.</b> 다이하쓰는 설명회에서 2세대 e-SMART HYBRID를 바탕으로 개발 중인 경승용 BEV 시스템과 전동 4WD 시스템을 공개했음. 앞서 수록한 경차용 HEV 발표를 반복하기보다, 이번 기사에 나온 별도 구동계 시제품과 확장 방향을 반영했음.</p><p><b>2.</b> 기존 경상용 BEV는 공동개발을 거쳐 이미 시장에 출시했으나, 해당 구동계를 활용할 경승용 BEV는 개발 단계임. 회사는 전동 4WD도 병행 개발하며 추가 소형화를 추진하고 있음.</p><p><b>3.</b> 차체는 슬라이딩 도어 차량까지 경량화를 확대하고 초고장력강과 구조·공법 최적화를 활용할 방침임. 신규 경승용 BEV의 출시일·배터리 사양·조달처나 초고장력강 적용 모델은 기사에서 확인되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>HEV 구동기술의 BEV 전개, 전동 4WD·공용화 검토, 초고장력강 적용 경량화</dd><dt>사업화 단계</dt><dd>개발 중인 BEV·4WD 시스템 공개; 신형 경승용 BEV 출시·발주 미확인</dd><dt>관련 기업·고객·PoC</dt><dd>다이하쓰공업; 기존 경상용 BEV는 CJPT 협업, 신규 팩·셀 업체는 미공개임.</dd><dt>Follow-up</dt><dd>경승용 BEV 차종·SOP, 팩 용량·냉각·조달 계획, 초고장력강 적용 부위와 승인 현황을 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 경승용·경상용의 팩 용량과 강판 사양은 구분해 추적할 필요가 있음. 기존 구동계의 공용화 구상을 배터리 플랫폼 공용화나 철강 수주로 해석하기는 어려움.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/24/news057.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div></article>
+<article class="card" id="20261225-8" data-category="항공우주·방산·첨단기술" data-priority="Low" data-coverage="신규">
+<div class="top"><div><span class="tag">신규</span><span class="tag">항공우주·방산·첨단기술</span><h2>스트라타시스, 대형 수지 적층장비 H550 시편과 제조용 치구 설계 도구 공개</h2><div class="meta">실제 공개일: <time datetime="2026-12-25T06:00:00+09:00">2026-12-25 06:00:00 JST</time></div></div><span class="badge low">Low</span></div>
+<div class="summary"><p><b>1.</b> 스트라타시스재팬은 TCT Japan에서 수지 적층장비 H550으로 제작한 자동차 펜더 시편을 공개했음. H550은 기존 모델 대비 조형 공간 용량을 약 80% 늘렸으며, 판매 시작은 2027년 2분기 예정임.</p><p><b>2.</b> 회사 설명에 따르면 전시된 폴리아미드12 펜더 시편은 한 번에 두 개 제작하는 데 16시간 30분이 소요됐음. 이는 전시 시편 조건의 조형 시간으로, 양산 택트·후처리·검사시간이나 고객 납품 실적은 아님.</p><p><b>3.</b> 부품 3D 모델을 이용한 고정 치구 설계와 수지 적층 경로를 반영한 강도 해석도 소개했음. 전시에서는 치구와 해석 시편을 제시했으며, H550의 특정 고객 구매나 제조라인 성과는 미확인임.</p></div>
+<dl><dt>핵심 기술</dt><dd>수지 분말 적층, 공정 치구 설계, FDM 조형 경로 기반 구조해석</dd><dt>사업화 단계</dt><dd>전시 시편 및 설계 도구 공개; H550 판매 예정, 현장 양산 성과 미확인</dd><dt>관련 기업·고객·PoC</dt><dd>스트라타시스재팬; H550의 일본 도입 고객 미공개임.</dd><dt>Follow-up</dt><dd>H550 첫 장비 납품, 후처리 포함 단가, 치구의 반복 하중·열변형 및 검증 절차를 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 비하중 치구나 단기 시험용 보호구부터 외주 절삭과 조형을 비교할 수 있음. 금속 구조재 대체보다 후처리·반복 내구성·조달 리드타임을 함께 검토할 사안임.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/25/news049.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div></article>
+<article class="card" id="20261225-9" data-category="항공우주·방산·첨단기술" data-priority="Low" data-coverage="신규">
+<div class="top"><div><span class="tag">신규</span><span class="tag">항공우주·방산·첨단기술</span><h2>3D시스템즈, 정밀 수지 시제품용 신형 MJP 300 공개…2027년 1분기 판매 계획</h2><div class="meta">실제 공개일: <time datetime="2026-12-24T13:00:00+09:00">2026-12-24 13:00:00 JST</time></div></div><span class="badge low">Low</span></div>
+<div class="summary"><p><b>1.</b> 3D시스템즈재팬은 TCT Japan에서 신형 멀티젯 적층장비 MJP 300과 조형 시편을 소개했음. 2026년 11월 발표한 장비의 후속 전시이며, 2027년 1분기 판매는 계획임.</p><p><b>2.</b> 최소 적층 피치 16μm를 지원하고 표면 품질·모서리 정밀도·속도에 따라 모드를 선택할 수 있음. 왁스 지지재를 가열해 제거하는 방식을 유지해 정밀 시제품의 손상과 후처리 부담을 줄인다는 설명임.</p><p><b>3.</b> 출력 횟수와 허용 장비를 제한하는 설계 데이터 관리 기능도 소개했음. 전시된 일본 고객사 시제품은 선행 장비 사례이며, 신형기의 신규 고객 채택·장기 운용 실적은 확인되지 않았음.</p></div>
+<dl><dt>핵심 기술</dt><dd>멀티젯 정밀 수지 적층, 가열 제거형 왁스 지지재, 설계 파일 이용 범위 관리</dd><dt>사업화 단계</dt><dd>신형 샘플 전시; 판매 예정, 전시된 국내 사용 사례는 선행 기종</dd><dt>관련 기업·고객·PoC</dt><dd>3D시스템즈재팬; 신규 기종 구매·PoC 고객 미공개임.</dd><dt>Follow-up</dt><dd>실제 판매 개시, 유효 치수 편차·후처리 공수, 소재별 반복 정밀도와 외부 위탁의 접근권한 운영을 확인할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 기능성 시제품 외주에서 도면 통제와 반복 생산의 균일성을 같이 보는 참고 사례임. 그룹 금속 부품의 양산 조건은 별도이며, 장비 사양만으로 도입 판단은 어려움.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/24/news026.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div></article>
+<article class="card" id="20261225-10" data-category="항공우주·방산·첨단기술" data-priority="Low" data-coverage="신규">
+<div class="top"><div><span class="tag">신규</span><span class="tag">항공우주·방산·첨단기술</span><h2>일본 금속 특허 지표에서 전기강판·저탄소 공정 기술 부각</h2><div class="meta">실제 공개일: <time datetime="2026-12-24T15:00:00+09:00">2026-12-24 15:00:00 JST</time></div></div><span class="badge low">Low</span></div>
+<div class="summary"><p><b>1.</b> 패턴트리절트는 12월 23일 철강·비철·금속제품 기업 특허 자산 평가를 발표했음. 2025년 4월부터 2026년 3월까지 등록된 특허를 자체 주목도 지표로 합산한 결과 일본제철, JFE스틸, 스미토모전공 순이었음.</p><p><b>2.</b> 일본제철 고득점 특허에는 변압기·모터용 전기강판, 자동차용 고강도 강판, 도금·표면처리가 다수 포함됐음. JFE는 열처리·압연 및 공정 제어와 함께 수소환원 등 저탄소 공정이 나타났음.</p><p><b>3.</b> 스미토모전공에서는 전력변환·저장, 광통신, 열관리와 비수전해질 전지용 리드선 등이 언급됐음. 특허 점수는 고객 채택, 양산 성능이나 시장 점유율을 나타내는 지표가 아님.</p></div>
+<dl><dt>핵심 기술</dt><dd>전기강판·도금, 고강도 강판·공정 제어, 전력변환·전지 리드 리서치</dd><dt>사업화 단계</dt><dd>등록 특허 기반 경쟁 지표; 제품화·납품 여부는 개별 확인 필요</dd><dt>관련 기업·고객·PoC</dt><dd>패턴트리절트, 일본제철, JFE스틸, 스미토모전공; 고객·PoC 미해당임.</dd><dt>Follow-up</dt><dd>전기강판 피막과 수소환원 관련 주요 특허군의 등록국·권리 상태와 별도 양산 발표를 대조할 필요가 있음.</dd></dl>
+<div class="posco"><b>POSCO그룹 시사점</b><br>[분석] 종합 순위보다 변압기용 전기강판과 저탄소 공정 등 우선 제품군의 청구범위와 출원국을 분리해 볼 가치가 있음. 권리 범위는 원 특허를 확인해야 하며 경쟁사의 기술 우위나 회피 설계 결론으로 바로 연결하지 않아야 함.</div>
+<div class="card-links"><a class="link" href="https://monoist.itmedia.co.jp/mn/articles/2612/24/news038.html" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div></article>
+<section class="box"><h2>우선순위 종합</h2><div class="rank"><a href="#20261225-1"><b>1. 르네사스·아톰, 휴머노이드용 반도체와 반도체 공장 적용을 공동 검토</b></a><span class="badge high">High</span></div>
+<div class="rank"><a href="#20261225-2"><b>2. 도넛로보틱스, 휴머노이드 월 25만 엔 리스 개시…니시마쓰건설과 실증</b></a><span class="badge high">High</span></div>
+<div class="rank"><a href="#20261225-3"><b>3. 교토대·히타치, 태양광 수소와 무연 페로브스카이트용 AI 연구 기반 구축 착수</b></a><span class="badge medium">Medium</span></div>
+<div class="rank"><a href="#20261225-4"><b>4. 다케나카공무점, 시공 사진·숙련자 지식을 검색하는 사내 AI 운영 개시</b></a><span class="badge medium">Medium</span></div>
+<div class="rank"><a href="#20261225-5"><b>5. 도레이·AEMC, 대만에서 반도체용 폴리이미드를 생산할 합작사 설립 합의</b></a><span class="badge medium">Medium</span></div>
+<div class="rank"><a href="#20261225-6"><b>6. 다카라스탠더드·JAXA, 달 표토를 법랑 유약으로 쓰는 공동연구 계약</b></a><span class="badge medium">Medium</span></div>
+<div class="rank"><a href="#20261225-7"><b>7. 다이하쓰, 경차용 HEV 기술을 승용 BEV·전동 4WD로 확장 개발</b></a><span class="badge low">Low</span></div>
+<div class="rank"><a href="#20261225-8"><b>8. 스트라타시스, 대형 수지 적층장비 H550 시편과 제조용 치구 설계 도구 공개</b></a><span class="badge low">Low</span></div>
+<div class="rank"><a href="#20261225-9"><b>9. 3D시스템즈, 정밀 수지 시제품용 신형 MJP 300 공개…2027년 1분기 판매 계획</b></a><span class="badge low">Low</span></div>
+<div class="rank"><a href="#20261225-10"><b>10. 일본 금속 특허 지표에서 전기강판·저탄소 공정 기술 부각</b></a><span class="badge low">Low</span></div><p class="meta">High는 우선 사업 검토·PoC 또는 핵심 경쟁 동향 점검, Medium은 공개 이정표 추적, Low는 적용성 확인 뒤 재검토를 뜻함. 투자 집행 추천이 아님.</p></section>
+<section class="box none"><h2>조사 범위 내 신규 기사 미확인 분야</h2><p>이차전지: 경승용 BEV 개발 동향 외, 신규 셀·전고체·LFP·LMR·NCM·양극재·음극재·전해질·분리막·제조장치·리사이클 사업 이정표는 미확인임.</p><p>AI·로보틱스·AX: 휴머노이드·시공 AX 외, 독립적 모바일 매니퓰레이터·머신비전의 신규 현장 실증은 미확인임.</p><p>GX·전력인프라: 수소·무연 페로브스카이트 연구 외, CCUS·암모니아·SAF·e-Fuel·전력망·ESS의 신규 실증·상용 사업은 미확인임.</p><p>항공우주·방산·첨단기술: 월면 소재·고분자·적층기술 외, 방산 전용 소재·핵융합·양자의 신규 적합 기사 미확인임.</p></section>
+<details class="box scope"><summary>조사 범위·출처 확인 기준</summary><p>직전 브리핑 검색 마감 이후 공개된 신규 9건을 수록했음. 직전 마감 전 미수록된 도넛로보틱스 기사 1건(12월 24일 07:30 JST)은 누락 보완으로 분리했음.</p><p>MONOist 홈페이지·12월 목록·주제별 웹 검색과 원문을 대조했음. 이차전지 셀·축전지·전고체·LFP·LMR·NCM·전극재·전해질·분리막·장비·리사이클, 산업 AI·로봇·휴머노이드·모바일 매니퓰레이터·머신비전·AX, GX·CCUS·수소·암모니아·SAF·e-Fuel·페로브스카이트·전력망·ESS, 항공우주·방산소재·핵융합·양자·첨단소재, 일본 딥테크 스타트업·PoC를 조사했음.</p><p>기수록 기사 및 재편집·광고·퀴즈·일반 전망과 조회수 순위는 제외했음. 맥셀 오노 증설은 의료용 일차전지가 중심이며 교토 전고체 사업의 신규 이정표가 없어 제외했음. 다이하쓰는 기수록 HEV 자체가 아니라 별도로 전개한 BEV·4WD 개발을, 금속 특허는 조회수 순위가 아닌 새 등록 특허 분석을 수록했음.</p><p class="scope-note">신규 적합 기사가 미확인된 경우는 해당 분야에서 실제 사업 활동이 없음을 뜻하지 않음.</p><p class="meta"><a href="https://monoist.itmedia.co.jp/">MONOist 최신 기사</a> · <a href="https://monoist.itmedia.co.jp/mn/subtop/archive/">월간 기사 목록</a></p></details>
+<footer><a href="../index.html">← 뉴스 아카이브</a> · 기사 공개일과 기업 발표일을 구분했음.</footer></main>
+<script>(()=>{const cards=Array.from(document.querySelectorAll("article.card"));document.querySelectorAll("[data-stat]").forEach(el=>{const k=el.dataset.stat;el.textContent=String(k==="all"?cards.length:cards.filter(a=>a.dataset.priority===k).length);});const filters={priority:"",coverage:"",category:""};const query=document.getElementById("query");function apply(){let n=0;cards.forEach(a=>{const match=Object.keys(filters).every(k=>!filters[k]||filters[k]===a.dataset[k])&&a.textContent.toLowerCase().includes(query.value.trim().toLowerCase());a.hidden=!match;if(match)n++});document.getElementById("empty").hidden=n>0;document.getElementById("resultCount").textContent="전체 "+cards.length+"건 중 "+n+"건 표시";}document.querySelectorAll(".filters").forEach(group=>{group.querySelectorAll("button").forEach(button=>button.addEventListener("click",()=>{filters[group.dataset.group]=button.dataset.value;group.querySelectorAll("button").forEach(b=>{const active=b===button;b.classList.toggle("active",active);b.setAttribute("aria-pressed",String(active));});apply();}));});query.addEventListener("input",apply);document.getElementById("reset").addEventListener("click",()=>{query.value="";document.querySelectorAll(".filters").forEach(g=>{filters[g.dataset.group]="";g.querySelectorAll("button").forEach(b=>{const active=b.dataset.value==="";b.classList.toggle("active",active);b.setAttribute("aria-pressed",String(active));});});apply();});apply();})();</script>
+<script type="application/json" id="report-data">{"report_date":"2026-12-25","generated_at":"2026-12-25T08:45:41+09:00","search_window":{"start":"2026-12-24T08:15:33+09:00","end":"2026-12-25T08:42:52+09:00","timezone":"Asia/Tokyo","note":"직전 브리핑 검색 마감 이후 공개된 신규 9건을 수록했음. 직전 마감 전 미수록된 도넛로보틱스 기사 1건(12월 24일 07:30 JST)은 누락 보완으로 분리했음.","scope":"MONOist 홈페이지·12월 목록·주제별 웹 검색과 원문을 대조했음. 이차전지 셀·축전지·전고체·LFP·LMR·NCM·전극재·전해질·분리막·장비·리사이클, 산업 AI·로봇·휴머노이드·모바일 매니퓰레이터·머신비전·AX, GX·CCUS·수소·암모니아·SAF·e-Fuel·페로브스카이트·전력망·ESS, 항공우주·방산소재·핵융합·양자·첨단소재, 일본 딥테크 스타트업·PoC를 조사했음.","exclusions":"기수록 기사 및 재편집·광고·퀴즈·일반 전망과 조회수 순위는 제외했음. 맥셀 오노 증설은 의료용 일차전지가 중심이며 교토 전고체 사업의 신규 이정표가 없어 제외했음. 다이하쓰는 기수록 HEV 자체가 아니라 별도로 전개한 BEV·4WD 개발을, 금속 특허는 조회수 순위가 아닌 새 등록 특허 분석을 수록했음.","sources":["https://monoist.itmedia.co.jp/","https://monoist.itmedia.co.jp/mn/subtop/archive/"]},"articles":[{"id":"20261225-1","category":"AI·로보틱스·AX","title":"르네사스·아톰, 휴머노이드용 반도체와 반도체 공장 적용을 공동 검토","published_at":"2026-12-24T17:30:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/24/news082.html","coverage_status":"신규","priority":"High","summary":["르네사스 일렉트로닉스와 일본 로봇 스타트업 아톰은 12월 24일 휴머노이드용 반도체 개발, 기체 적용·양산 검토, 반도체 공장 활용을 위한 기본합의를 발표했음. 앞서 보도된 DNP·아톰 협업과는 상대방과 개발 범위가 다른 별도 발표임.","아톰은 초기 사용자로 기체 요구사항과 평가 결과를 제공하고, 르네사스는 제어용 MPU, 관절 제어용 MCU·전력반도체의 기존 제품 최적화와 신규 개발을 검토함. 기체에서 응답 지연·전력·발열·연속 가동 등을 검증할 계획이며, 2027년 평가 키트 투입은 르네사스의 계획임.","반도체 공장에서는 부재 운반과 설비 점검을 후보 업무로 설정했음. 클린룸 청정도·정전기·작업자 안전을 검토할 예정이며, 실제 클린룸 투입이나 양산 계약이 확인된 것은 아님."],"core_technology":"휴머노이드 제어용 MPU·MCU, 액추에이터 전력반도체, 센서·전원 관리","commercialization_stage":"기본합의 체결; 실기 적용 평가와 제조 현장 시험 도입 계획","related_entities":"르네사스 일렉트로닉스, 아톰; 평가 후보는 르네사스 반도체 생산거점임.","posco_implications":"[분석] 부품업체이자 최초 수요처가 될 수 있는 기업이 직접 로봇 요구사항을 정하는 사례임. 소재·공장 자동화 관점에서는 시범 시연보다 현장 환경에서 가동률과 유지보수성이 확인되는지 우선 추적할 필요가 있음.","follow_up":"평가 키트 출시와 칩 채택 범위, 투입 거점·업무, 청정도와 정전기 기준이 포함된 실증 결과를 확인할 필요가 있음."},{"id":"20261225-2","category":"AI·로보틱스·AX","title":"도넛로보틱스, 휴머노이드 월 25만 엔 리스 개시…니시마쓰건설과 실증","published_at":"2026-12-24T07:30:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/24/news047.html","coverage_status":"누락 보완","priority":"High","summary":["일본 스타트업 도넛로보틱스는 12월 2일 신형 이족보행 휴머노이드 cinnamon 2 실기를 공개했음. 건설 검사·경비용 모델은 50대 한정으로 월 25만 엔 리스를 시작했으며, 제시 가격은 실제 가동 비용이나 작업자 대체 효과가 아님.","니시마쓰건설과는 12월 22일 자본·업무 제휴를 발표했음. 기존 건설기계를 개조하지 않는 작업 보조 방식을 시험 중이며, 기술자 지시에 따른 초기 시연과 현장 무인 운용은 다른 단계임.","공개한 엣지 추론용 donut Gamma chip은 FPGA 시제품의 동작을 확인한 단계임. 양산 SoC 성능과 실제 기체 탑재는 아직 미확인이며, 2029년 2분기 양산은 목표임."],"core_technology":"이족보행 플랫폼, 동작 인식, 현장 원격·반자율 검증, 엣지 추론용 FPGA 시제품","commercialization_stage":"검사·경비 모델 한정 리스 개시; 건설 PoC 진행, 칩은 FPGA 단계","related_entities":"도넛로보틱스, 니시마쓰건설; 검사·경비 모델의 실제 계약 대수는 미확인임.","posco_implications":"[분석] 기존 장비를 활용하는 방식은 공정 변경 비용을 줄일 수 있으나, 장비 가격만으로 사업성이 입증되지는 않음. 작업자 감독·재시도·정비와 안전 책임을 포함한 작업 1회당 비용을 기존 원격장비나 전용 자동화와 비교해야 함.","follow_up":"리스 출하·갱신률, 현장 개입 빈도, 중단률·가동률, 사고 시 정지·책임 조건 및 건설 실증 결과를 확인할 필요가 있음.","secondary_url":"https://www.nishimatsu.co.jp/news/2026/ai_2.html"},{"id":"20261225-3","category":"GX·전력인프라","title":"교토대·히타치, 태양광 수소와 무연 페로브스카이트용 AI 연구 기반 구축 착수","published_at":"2026-12-24T14:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/24/news033.html","coverage_status":"신규","priority":"Medium","summary":["교토대와 히타치는 12월 23일 물 분해 광촉매와 납을 쓰지 않는 페로브스카이트 태양전지를 대상으로 AI 연구 기반을 구축한다고 발표했음. 신규 소재 성능이나 상업 설비 가동을 발표한 것은 아님.","공통 기반 AI4LEC에서 소재 합성·계측·계산 데이터를 연결할 계획임. AI가 후보 물질, 합성 조건 또는 다음 실험을 제안하고 연구자가 판단·검증한 결과를 다시 반영하는 구조임.","광촉매는 물 분해 반응에 필요한 소재와 계면을, 태양전지는 계면뿐 아니라 공정 적합성과 장기 안정성을 함께 검토함. 연구 초기부터 내구성과 제조 재현성을 평가하는 Lab to Fab 접근이며, 실증 파트너나 실물 모듈 사양은 공개되지 않았음."],"core_technology":"광촉매 물 분해, 무연 페로브스카이트 계면, 소재 인포매틱스·사람 참여 반복 검증","commercialization_stage":"공동 연구·데이터 기반 구축 착수; 현장 실증 및 양산 미확인","related_entities":"교토대·히타치제작소; 외부 실증 업체와 구매 고객 미공개임.","posco_implications":"[분석] 태양광 수소·태양전지를 단기 구매 기회로 보기보다는 소재 선별부터 열화·공정 조건을 함께 평가하는 방법의 벤치마크로 볼 사안임. 공동 연구 검토 시 데이터 권리와 시료별 제조 편차를 먼저 확인할 필요가 있음.","follow_up":"광촉매의 태양광-수소 변환효율·지속시간, 태양전지의 면적·효율·안정성, 파일럿 재현 데이터를 확인할 필요가 있음.","secondary_url":"https://www.t.kyoto-u.ac.jp/ja/news-events/news/admg/arise"},{"id":"20261225-4","category":"AI·로보틱스·AX","title":"다케나카공무점, 시공 사진·숙련자 지식을 검색하는 사내 AI 운영 개시","published_at":"2026-12-24T12:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/24/news061.html","coverage_status":"신규","priority":"Medium","summary":["다케나카공무점은 현장 순회 기록을 활용하는 사내 AI 채팅 ‘AI 기술책임자’를 자체 개발해 2026년 11월부터 운용했다고 12월 22일 밝혔음. 대상은 젊은·중견 시공기술자이며, 외부 판매 제품은 아님.","2004년부터 축적한 시공 사진과 지도 의견을 검색 가능한 형태로 정리했음. 검색증강생성(RAG)으로 과거 사례를 사진과 함께 보여주고, 별도 TakeRAG 시스템과 연계해 표준·지침도 함께 찾아줌.","시스템은 AWS에서 내부 인력이 개발했으며 현장 질문을 향후 교육에 활용할 계획임. 운영 개시는 실제 이정표이나 답변 정확도·안전 개선·시간 절감의 정량 수치는 기사에서 공개되지 않았음."],"core_technology":"사진·텍스트 기반 RAG, 사내 기술표준 검색 연동, AWS 내부 개발","commercialization_stage":"사내 운용 개시; 외부 상용화 및 정량 성과 미확인","related_entities":"다케나카공무점, AWS; 내부 시공기술자가 초기 사용자임.","posco_implications":"[분석] EPC·정비 현장에서 과거 사례와 최신 절차를 함께 제공하는 비교 사례임. 표준 문서의 개정 일자와 사례 적용 범위를 분리하고 안전·품질 판단은 담당자가 승인하도록 해야 함.","follow_up":"근거 사진·문서 일치율, 최신 기준 반영, 유사 현장 오인 비율 및 교육·검토시간 절감을 추적할 필요가 있음.","secondary_url":"https://www.takenaka.co.jp/news/2026/12/10/"},{"id":"20261225-5","category":"항공우주·방산·첨단기술","title":"도레이·AEMC, 대만에서 반도체용 폴리이미드를 생산할 합작사 설립 합의","published_at":"2026-12-24T16:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/24/news056.html","coverage_status":"신규","priority":"Medium","summary":["도레이와 대만 AEMC는 12월 21일 반도체 공정용 폴리이미드를 현지 생산·판매하는 합작사를 설립하기로 합의했음. TORAY AEMC의 지분은 도레이 51%, AEMC 49%로 제시됐음.","도레이의 소재·고분자 설계 기술과 AEMC의 현지 생산·품질관리 및 고객 대응 경험을 결합할 방침임. 고객과 가까운 곳에서 기술지원과 공정 요구 반영을 신속하게 하겠다는 계획임.","합작사 설립 합의와 이후의 생산·고객 인증은 별도 단계임. 생산 용량, 개시 시점, 특정 반도체 고객, 장기 공급 계약은 기사에 제시되지 않았음."],"core_technology":"반도체용 폴리이미드 코팅 소재, 현지 제조·품질관리·고객 기술지원","commercialization_stage":"JV 설립 합의; 양산·고객 공정 인증 미확인","related_entities":"도레이, Advanced Echem Materials(AEMC); 대만 반도체 고객 미공개임.","posco_implications":"[분석] 고객 인접 생산과 응용기술지원을 함께 확보하는 소재 공급 모델의 사례임. 반도체 공정용 폴리이미드와 전지용 바인더는 인증 요건이 달라 소재명이 같다는 이유로 직접 사업 기회로 볼 수 없음.","follow_up":"현지 공장 계획, 품목별 공정 인증 주체·기간, 양산 개시와 최초 공급 계약을 확인할 필요가 있음.","secondary_url":"https://www.toray.co.jp/news/article.html?contentId=yw4h8q34"},{"id":"20261225-6","category":"항공우주·방산·첨단기술","title":"다카라스탠더드·JAXA, 달 표토를 법랑 유약으로 쓰는 공동연구 계약","published_at":"2026-12-24T16:30:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/24/news079.html","coverage_status":"신규","priority":"Medium","summary":["다카라스탠더드는 12월 24일 JAXA와 달 표토(레골리스) 성분을 이용한 법랑 소재 공동연구 계약을 체결했다고 발표했음. 기존 주택설비의 금속 표면에 유리질층을 입히는 기술을 월면 건자재와 내장재로 확장하는 연구임.","달 표토를 현지 유약 원료로 활용할 수 있는지, 유약을 얻어 월면 조건에서 법랑이나 유리 코팅을 만들 수 있는지를 검증할 예정임. 자외선·열변화·미세먼지 등은 해결해야 할 조건이며, 실제 달 표토로 내구성을 확인했다는 발표는 아님.","회사는 2035년까지 우주사업 수익화, 2050년대 월면 법랑 제조기술 확립을 목표로 제시했음. 월면 시공, 고객 계약, 수익화 실적은 확인되지 않았음."],"core_technology":"달 표토 유약화, 금속·유리질 복합 코팅, 현지 자원 활용(ISRU)","commercialization_stage":"공동연구 계약·기초 성립성 검증 예정; 월면 시험 및 상용화 미확인","related_entities":"다카라스탠더드, JAXA; 건축 수요처·납품 계획은 미공개임.","posco_implications":"[분석] 법랑용 강판·코팅에서 열팽창 적합성과 박리 내구성을 보는 장기 사례임. 월면 소재 공급보다는 지상 극한 환경의 코팅 성능 검증과 공통으로 쓸 수 있는 기술에 한해 추적 가치가 있음.","follow_up":"모사 표토의 조성 변동·유약화 수율, 접착 박리·열사이클 내구성, 시편 제작과 시험 공개를 확인할 필요가 있음."},{"id":"20261225-7","category":"이차전지","title":"다이하쓰, 경차용 HEV 기술을 승용 BEV·전동 4WD로 확장 개발","published_at":"2026-12-24T09:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/24/news057.html","coverage_status":"신규","priority":"Low","summary":["다이하쓰는 설명회에서 2세대 e-SMART HYBRID를 바탕으로 개발 중인 경승용 BEV 시스템과 전동 4WD 시스템을 공개했음. 앞서 수록한 경차용 HEV 발표를 반복하기보다, 이번 기사에 나온 별도 구동계 시제품과 확장 방향을 반영했음.","기존 경상용 BEV는 공동개발을 거쳐 이미 시장에 출시했으나, 해당 구동계를 활용할 경승용 BEV는 개발 단계임. 회사는 전동 4WD도 병행 개발하며 추가 소형화를 추진하고 있음.","차체는 슬라이딩 도어 차량까지 경량화를 확대하고 초고장력강과 구조·공법 최적화를 활용할 방침임. 신규 경승용 BEV의 출시일·배터리 사양·조달처나 초고장력강 적용 모델은 기사에서 확인되지 않았음."],"core_technology":"HEV 구동기술의 BEV 전개, 전동 4WD·공용화 검토, 초고장력강 적용 경량화","commercialization_stage":"개발 중인 BEV·4WD 시스템 공개; 신형 경승용 BEV 출시·발주 미확인","related_entities":"다이하쓰공업; 기존 경상용 BEV는 CJPT 협업, 신규 팩·셀 업체는 미공개임.","posco_implications":"[분석] 경승용·경상용의 팩 용량과 강판 사양은 구분해 추적할 필요가 있음. 기존 구동계의 공용화 구상을 배터리 플랫폼 공용화나 철강 수주로 해석하기는 어려움.","follow_up":"경승용 BEV 차종·SOP, 팩 용량·냉각·조달 계획, 초고장력강 적용 부위와 승인 현황을 확인할 필요가 있음."},{"id":"20261225-8","category":"항공우주·방산·첨단기술","title":"스트라타시스, 대형 수지 적층장비 H550 시편과 제조용 치구 설계 도구 공개","published_at":"2026-12-25T06:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/25/news049.html","coverage_status":"신규","priority":"Low","summary":["스트라타시스재팬은 TCT Japan에서 수지 적층장비 H550으로 제작한 자동차 펜더 시편을 공개했음. H550은 기존 모델 대비 조형 공간 용량을 약 80% 늘렸으며, 판매 시작은 2027년 2분기 예정임.","회사 설명에 따르면 전시된 폴리아미드12 펜더 시편은 한 번에 두 개 제작하는 데 16시간 30분이 소요됐음. 이는 전시 시편 조건의 조형 시간으로, 양산 택트·후처리·검사시간이나 고객 납품 실적은 아님.","부품 3D 모델을 이용한 고정 치구 설계와 수지 적층 경로를 반영한 강도 해석도 소개했음. 전시에서는 치구와 해석 시편을 제시했으며, H550의 특정 고객 구매나 제조라인 성과는 미확인임."],"core_technology":"수지 분말 적층, 공정 치구 설계, FDM 조형 경로 기반 구조해석","commercialization_stage":"전시 시편 및 설계 도구 공개; H550 판매 예정, 현장 양산 성과 미확인","related_entities":"스트라타시스재팬; H550의 일본 도입 고객 미공개임.","posco_implications":"[분석] 비하중 치구나 단기 시험용 보호구부터 외주 절삭과 조형을 비교할 수 있음. 금속 구조재 대체보다 후처리·반복 내구성·조달 리드타임을 함께 검토할 사안임.","follow_up":"H550 첫 장비 납품, 후처리 포함 단가, 치구의 반복 하중·열변형 및 검증 절차를 확인할 필요가 있음."},{"id":"20261225-9","category":"항공우주·방산·첨단기술","title":"3D시스템즈, 정밀 수지 시제품용 신형 MJP 300 공개…2027년 1분기 판매 계획","published_at":"2026-12-24T13:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/24/news026.html","coverage_status":"신규","priority":"Low","summary":["3D시스템즈재팬은 TCT Japan에서 신형 멀티젯 적층장비 MJP 300과 조형 시편을 소개했음. 2026년 11월 발표한 장비의 후속 전시이며, 2027년 1분기 판매는 계획임.","최소 적층 피치 16μm를 지원하고 표면 품질·모서리 정밀도·속도에 따라 모드를 선택할 수 있음. 왁스 지지재를 가열해 제거하는 방식을 유지해 정밀 시제품의 손상과 후처리 부담을 줄인다는 설명임.","출력 횟수와 허용 장비를 제한하는 설계 데이터 관리 기능도 소개했음. 전시된 일본 고객사 시제품은 선행 장비 사례이며, 신형기의 신규 고객 채택·장기 운용 실적은 확인되지 않았음."],"core_technology":"멀티젯 정밀 수지 적층, 가열 제거형 왁스 지지재, 설계 파일 이용 범위 관리","commercialization_stage":"신형 샘플 전시; 판매 예정, 전시된 국내 사용 사례는 선행 기종","related_entities":"3D시스템즈재팬; 신규 기종 구매·PoC 고객 미공개임.","posco_implications":"[분석] 기능성 시제품 외주에서 도면 통제와 반복 생산의 균일성을 같이 보는 참고 사례임. 그룹 금속 부품의 양산 조건은 별도이며, 장비 사양만으로 도입 판단은 어려움.","follow_up":"실제 판매 개시, 유효 치수 편차·후처리 공수, 소재별 반복 정밀도와 외부 위탁의 접근권한 운영을 확인할 필요가 있음."},{"id":"20261225-10","category":"항공우주·방산·첨단기술","title":"일본 금속 특허 지표에서 전기강판·저탄소 공정 기술 부각","published_at":"2026-12-24T15:00:00+09:00","url":"https://monoist.itmedia.co.jp/mn/articles/2612/24/news038.html","coverage_status":"신규","priority":"Low","summary":["패턴트리절트는 12월 23일 철강·비철·금속제품 기업 특허 자산 평가를 발표했음. 2025년 4월부터 2026년 3월까지 등록된 특허를 자체 주목도 지표로 합산한 결과 일본제철, JFE스틸, 스미토모전공 순이었음.","일본제철 고득점 특허에는 변압기·모터용 전기강판, 자동차용 고강도 강판, 도금·표면처리가 다수 포함됐음. JFE는 열처리·압연 및 공정 제어와 함께 수소환원 등 저탄소 공정이 나타났음.","스미토모전공에서는 전력변환·저장, 광통신, 열관리와 비수전해질 전지용 리드선 등이 언급됐음. 특허 점수는 고객 채택, 양산 성능이나 시장 점유율을 나타내는 지표가 아님."],"core_technology":"전기강판·도금, 고강도 강판·공정 제어, 전력변환·전지 리드 리서치","commercialization_stage":"등록 특허 기반 경쟁 지표; 제품화·납품 여부는 개별 확인 필요","related_entities":"패턴트리절트, 일본제철, JFE스틸, 스미토모전공; 고객·PoC 미해당임.","posco_implications":"[분석] 종합 순위보다 변압기용 전기강판과 저탄소 공정 등 우선 제품군의 청구범위와 출원국을 분리해 볼 가치가 있음. 권리 범위는 원 특허를 확인해야 하며 경쟁사의 기술 우위나 회피 설계 결론으로 바로 연결하지 않아야 함.","follow_up":"전기강판 피막과 수소환원 관련 주요 특허군의 등록국·권리 상태와 별도 양산 발표를 대조할 필요가 있음."}],"key_insights":[{"title":"휴머노이드: 부품 공동설계와 현장 도입은 별개 이정표","insight":"르네사스·아톰은 제어 반도체와 공장 활용을 검토하는 기본합의 단계임. 도넛로보틱스의 한정 리스는 초기 상업 조건이지만, 제조 현장 판단에는 투입 후 가동률·정비·안전 대응과 작업 단가가 필요함."},{"title":"GX 소재 연구: 효율뿐 아니라 내구성과 공정 재현성","insight":"교토대·히타치는 물 분해 광촉매와 무연 페로브스카이트의 연구 데이터를 연결하기로 했음. 실증 전 단계이므로 효율 수치가 나온 뒤에도 면적·열화·양산공정의 재현성을 따로 확인해야 함."},{"title":"소재 고객 진입: 현지 제조·기술지원과 승인 일정","insight":"도레이·AEMC는 대만 합작을 통해 반도체용 폴리이미드의 현지 공급을 추진함. 현지화 합의가 공급 실적은 아니며, 신규 고객 공급 시점은 공정 인증과 생산설비 진행으로 판단할 필요가 있음."}],"priority_ranking":[{"id":"20261225-1","title":"르네사스·아톰, 휴머노이드용 반도체와 반도체 공장 적용을 공동 검토","priority":"High"},{"id":"20261225-2","title":"도넛로보틱스, 휴머노이드 월 25만 엔 리스 개시…니시마쓰건설과 실증","priority":"High"},{"id":"20261225-3","title":"교토대·히타치, 태양광 수소와 무연 페로브스카이트용 AI 연구 기반 구축 착수","priority":"Medium"},{"id":"20261225-4","title":"다케나카공무점, 시공 사진·숙련자 지식을 검색하는 사내 AI 운영 개시","priority":"Medium"},{"id":"20261225-5","title":"도레이·AEMC, 대만에서 반도체용 폴리이미드를 생산할 합작사 설립 합의","priority":"Medium"},{"id":"20261225-6","title":"다카라스탠더드·JAXA, 달 표토를 법랑 유약으로 쓰는 공동연구 계약","priority":"Medium"},{"id":"20261225-7","title":"다이하쓰, 경차용 HEV 기술을 승용 BEV·전동 4WD로 확장 개발","priority":"Low"},{"id":"20261225-8","title":"스트라타시스, 대형 수지 적층장비 H550 시편과 제조용 치구 설계 도구 공개","priority":"Low"},{"id":"20261225-9","title":"3D시스템즈, 정밀 수지 시제품용 신형 MJP 300 공개…2027년 1분기 판매 계획","priority":"Low"},{"id":"20261225-10","title":"일본 금속 특허 지표에서 전기강판·저탄소 공정 기술 부각","priority":"Low"}],"no_new_articles_categories":[],"category_findings":["이차전지: 경승용 BEV 개발 동향 외, 신규 셀·전고체·LFP·LMR·NCM·양극재·음극재·전해질·분리막·제조장치·리사이클 사업 이정표는 미확인임.","AI·로보틱스·AX: 휴머노이드·시공 AX 외, 독립적 모바일 매니퓰레이터·머신비전의 신규 현장 실증은 미확인임.","GX·전력인프라: 수소·무연 페로브스카이트 연구 외, CCUS·암모니아·SAF·e-Fuel·전력망·ESS의 신규 실증·상용 사업은 미확인임.","항공우주·방산·첨단기술: 월면 소재·고분자·적층기술 외, 방산 전용 소재·핵융합·양자의 신규 적합 기사 미확인임."]}</script>
+</body></html>
